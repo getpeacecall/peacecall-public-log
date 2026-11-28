@@ -1,4 +1,17 @@
 date_jst,platform,url,platform_post_id,platform_time_utc,time_source
+2026-11-28,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3epw2o2ev24,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3epw2o2ev24,2026-11-28T12:39:32Z,Bluesky API
+2026-11-28,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3dkqyk65h2s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3dkqyk65h2s,2026-11-28T01:34:32Z,Bluesky API
+2026-11-28,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3dheagct322,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3dheagct322,2026-11-28T00:33:43Z,Bluesky API
+2026-11-28,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3dgasei6g25,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3dgasei6g25,2026-11-28T00:13:56Z,Bluesky API
+2026-11-28,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3de2tz42k2x,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3de2tz42k2x,2026-11-27T23:34:49Z,Bluesky API
+2026-11-28,Facebook,https://www.facebook.com/reel/1567853918435736/,1567853918435736,2026-11-27T23:41:32Z,Facebook API
+2026-11-28,Facebook,https://www.facebook.com/reel/1752138662999142/,1752138662999142,2026-11-28T01:41:23Z,Facebook API
+2026-11-28,Facebook,https://www.facebook.com/reel/1502093958480762/,1502093958480762,2026-11-28T13:38:09Z,Facebook API
+2026-11-28,Instagram,https://www.instagram.com/reel/DgQ4hjHN43j/,18661457473017924,2026-11-27T23:41:27Z,Instagram API
+2026-11-28,Instagram,https://www.instagram.com/reel/DgRGOcuOHeY/,17897189532437804,2026-11-28T01:41:17Z,Instagram API
+2026-11-28,Instagram,https://www.instagram.com/reel/DgSYcdIpkOK/,18109633421327877,2026-11-28T13:39:56Z,Instagram API
+2026-11-28,YouTube,https://www.youtube.com/watch?v=ri7Y4HuDjoA,ri7Y4HuDjoA,2026-11-28T10:25:49Z,YouTube API
+2026-11-28,YouTube,https://www.youtube.com/watch?v=ZGohD7g0NQ0,ZGohD7g0NQ0,2026-11-28T04:28:07Z,YouTube API
 2026-11-27,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3azwkxagj2n,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3azwkxagj2n,2026-11-27T01:28:06Z,Bluesky API
 2026-11-27,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3awwt7imc2u,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3awwt7imc2u,2026-11-27T00:34:17Z,Bluesky API
 2026-11-27,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3awhdo6f724,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3awhdo6f724,2026-11-27T00:25:55Z,Bluesky API
@@ -419,7 +432,7 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-10-28,Calaméo,https://www.calameo.com/books/0083217156c63b004cad7,,,our log only
 2026-10-28,CodePen,https://codepen.io/getpeacecall/pen/jEBvaxy,,,our log only
 2026-10-28,Dev.to,https://dev.to/getpeacecall/missed-call-text-back-for-dental-offices-16-scripts-2026-45lo,4931749,2026-10-28T03:17:59Z,Dev.to API
-2026-10-28,Facebook,https://www.facebook.com/reel/2379288779485965/,2379288779485965,2026-10-28T01:48:27Z,Facebook API
+2026-10-28,Facebook,https://www.facebook.com/reel/2379288779485965/,,,our log only
 2026-10-28,GitHub,https://github.com/getpeacecall/highlevel-agency-templates/commit/661b66b,,,our log only
 2026-10-28,HackMD,https://hackmd.io/@peacecall/BywFMqAnfx,,,our log only
 2026-10-28,Hatena,https://getpeacecall.hatenablog.com/entry/2026/10/28/122224,,,our log only
@@ -456,14 +469,13 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-10-27,CodePen,https://codepen.io/getpeacecall/pen/EaWeVvL,,,our log only
 2026-10-27,CodePen,https://codepen.io/getpeacecall,,,our log only
 2026-10-27,Dev.to,https://dev.to/getpeacecall/law-firm-after-hours-answering-intake-script-2026-gl8,4925318,2026-10-27T03:20:22Z,Dev.to API
-2026-10-27,Facebook,https://www.facebook.com/reel/947573994778449/,947573994778449,2026-10-27T11:54:38Z,Facebook API
-2026-10-27,Facebook,https://www.facebook.com/reel/4429409170658124/,4429409170658124,2026-10-27T06:45:41Z,Facebook API
+2026-10-27,Facebook,https://www.facebook.com/reel/947573994778449/,,,our log only
 2026-10-27,GitHub,https://github.com/getpeacecall/highlevel-agency-templates/commit/796676e,,,our log only
 2026-10-27,HackMD,https://hackmd.io/@peacecall/B1vfbS6nzl,,,our log only
 2026-10-27,Hatena,https://getpeacecall.hatenablog.com/entry/2026/10/27/122438,,,our log only
 2026-10-27,Instagram,https://www.instagram.com/reel/De_y-rvitis/,18113720870132555,2026-10-27T11:54:33Z,Instagram API
-2026-10-27,Instagram,https://www.instagram.com/reel/De-tYQCEmli/,17915864229499027,2026-10-27T01:46:22Z,Instagram API
 2026-10-27,Instagram,https://www.instagram.com/reel/De_PofuDTWq/,18128120131884484,2026-10-27T06:45:34Z,Instagram API
+2026-10-27,Instagram,https://www.instagram.com/reel/De-tYQCEmli/,17915864229499027,2026-10-27T01:46:22Z,Instagram API
 2026-10-27,Internet Archive,https://archive.org/details/peacecall-2026-10-27-gohighlevel-saas-mode,,,our log only
 2026-10-27,Mastodon,https://mstdn.jp/@peacecall/117509252106890228,,,our log only
 2026-10-27,Mataroa,https://getpeacecall.mataroa.blog/blog/why-highlevel-texts-fail-before-theyre-ever-sent-a-plain-summary-of-a2p-10dlc/,,,our log only
@@ -553,7 +565,6 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-10-25,X,https://x.com/getpeacecall,,,our log only
 2026-10-25,YouTube,https://www.youtube.com/@GetPeaceCall,,,our log only
 2026-10-25,YouTube,https://www.youtube.com/watch?v=7bQMy3qkaaU,7bQMy3qkaaU,2026-10-25T11:57:10Z,YouTube API
-2026-10-25,YouTube,https://www.youtube.com/watch?v=Qp2Zv8qmaBA,Qp2Zv8qmaBA,2026-10-25T07:00:09Z,YouTube API
 2026-10-25,YouTube,https://www.youtube.com/watch?v=NvhFA95z2Ms,NvhFA95z2Ms,2026-10-25T01:05:00Z,YouTube API
 2026-10-25,buttondown.com,https://buttondown.com/getpeacecall,,,our log only
 2026-10-25,figma.com,https://www.figma.com/@getpeacecall,,,our log only
