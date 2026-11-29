@@ -21,13 +21,13 @@ Times: `_utc` columns are UTC; `_jst` and `date_jst` are Japan time (UTC+9).
 
 - **Bluesky:** OK: 187 posts (public API, createdAt)
 - **YouTube:** OK: 121 public videos (publishedAt; private/scheduled left out)
-- **Instagram:** OK: 76 media
-- **Facebook:** OK: 61 reels (Page feed posts need a permission we do not have)
+- **Instagram:** OK: 77 media
+- **Facebook:** OK: 62 reels (Page feed posts need a permission we do not have)
 - **Dev.to:** OK: 22 articles (public API)
 - **Tumblr:** ID taken from the post URL; time from our log only (no API key set up)
 - **X:** not fetched: no X API read access on our side; X posts are not in this list
 - **Mastodon / others:** our log only
-- **Cloudflare:** OK: 559 Worker versions; deployment ids for the 10 most recent deployments (the API only lists recent ones)
+- **Cloudflare:** OK: 561 Worker versions; deployment ids for the 10 most recent deployments (the API only lists recent ones)
 - **Search Console:** OK: 54 days with data (read-only API, Search Analytics by date)
 
 More: https://getpeacecall.com/verify/
