@@ -544,15 +544,17 @@ version_number,version_id,deployment_id,created_utc,created_jst,build_log_same_d
 543,416515dc-da79-4d2b-ab4f-f41d5aa35e7a,,2026-11-28T13:39:08Z,2026-11-28 22:39,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,4d1b3df 7cfa8d3
 544,defd22ae-6336-43d5-ab1e-5b579f02d633,,2026-11-28T13:42:44Z,2026-11-28 22:42,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,4d1b3df 7cfa8d3
 545,78a117cc-3d90-4202-b631-bf1d49158674,,2026-11-28T13:53:23Z,2026-11-28 22:53,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,4d1b3df 7cfa8d3
-546,acb5df87-9846-4c22-8492-2344c66e7cb7,,2026-11-28T23:38:47Z,2026-11-29 08:38,We fixed our video count. Ready stock is still 0,
-547,55f754cb-ae12-448d-8f92-96a2a3c0c1f7,,2026-11-28T23:58:13Z,2026-11-29 08:58,We fixed our video count. Ready stock is still 0,
-548,7671fb53-4bf7-4fc3-9a44-f33f8aeec4bb,d630fba1-690c-4e44-80e7-374b364b9ccf,2026-11-29T00:11:26Z,2026-11-29 09:11,We fixed our video count. Ready stock is still 0,
-549,ffde5b67-d05b-4ee3-9ac8-1aa14db43174,e5476cc4-4bd6-47b1-931f-07218cdced0f,2026-11-29T00:34:36Z,2026-11-29 09:34,We fixed our video count. Ready stock is still 0,
-550,b3870005-f2a7-4ba3-b268-7bdd8c4003de,59100a71-044a-427c-a93b-f5531e63bcb1,2026-11-29T00:50:10Z,2026-11-29 09:50,We fixed our video count. Ready stock is still 0,
-551,f55386af-cf9c-4f28-a85b-5fba1c82750d,eb979d92-88ee-4a7c-aa1f-9f635f3c4317,2026-11-29T01:34:04Z,2026-11-29 10:34,We fixed our video count. Ready stock is still 0,
-552,081332e8-5b05-4cad-b1df-d58c7ceb6624,fdc02477-a2fc-47c1-b9a1-d4bad4dd3b09,2026-11-29T01:40:06Z,2026-11-29 10:40,We fixed our video count. Ready stock is still 0,
-553,12fd25f0-420d-4166-90d0-f02571871a95,01ce0f8f-8d18-46dc-b955-0a85b6a8d6b0,2026-11-29T03:55:56Z,2026-11-29 12:55,We fixed our video count. Ready stock is still 0,
-554,e40e5a93-5fe2-4c25-ae96-c4beb8466927,50e79509-d410-4f22-99aa-337bdc10f316,2026-11-29T04:23:14Z,2026-11-29 13:23,We fixed our video count. Ready stock is still 0,
-555,4656dfec-0642-46c7-bc7f-dc95036bee14,011a7ba3-90ee-44d1-aec6-a11d826fcdd9,2026-11-29T09:35:55Z,2026-11-29 18:35,We fixed our video count. Ready stock is still 0,
-556,15b46926-ffc2-4c01-a587-d82bb4bf2657,6e2e3599-9fd0-421b-86e8-5f334ad52594,2026-11-29T10:24:03Z,2026-11-29 19:24,We fixed our video count. Ready stock is still 0,
-557,5fb73cec-ccd3-4acb-831c-af3c1f090121,29e97ec2-02c7-4861-8256-ad55f5320f5d,2026-11-29T11:42:45Z,2026-11-29 20:42,We fixed our video count. Ready stock is still 0,
+546,acb5df87-9846-4c22-8492-2344c66e7cb7,,2026-11-28T23:38:47Z,2026-11-29 08:38,We fixed our video count. Ready stock is still 0 | Our AI deleted 4 Facebook reels it was told to keep,8793ffa
+547,55f754cb-ae12-448d-8f92-96a2a3c0c1f7,,2026-11-28T23:58:13Z,2026-11-29 08:58,We fixed our video count. Ready stock is still 0 | Our AI deleted 4 Facebook reels it was told to keep,8793ffa
+548,7671fb53-4bf7-4fc3-9a44-f33f8aeec4bb,,2026-11-29T00:11:26Z,2026-11-29 09:11,We fixed our video count. Ready stock is still 0 | Our AI deleted 4 Facebook reels it was told to keep,8793ffa
+549,ffde5b67-d05b-4ee3-9ac8-1aa14db43174,,2026-11-29T00:34:36Z,2026-11-29 09:34,We fixed our video count. Ready stock is still 0 | Our AI deleted 4 Facebook reels it was told to keep,8793ffa
+550,b3870005-f2a7-4ba3-b268-7bdd8c4003de,59100a71-044a-427c-a93b-f5531e63bcb1,2026-11-29T00:50:10Z,2026-11-29 09:50,We fixed our video count. Ready stock is still 0 | Our AI deleted 4 Facebook reels it was told to keep,8793ffa
+551,f55386af-cf9c-4f28-a85b-5fba1c82750d,eb979d92-88ee-4a7c-aa1f-9f635f3c4317,2026-11-29T01:34:04Z,2026-11-29 10:34,We fixed our video count. Ready stock is still 0 | Our AI deleted 4 Facebook reels it was told to keep,8793ffa
+552,081332e8-5b05-4cad-b1df-d58c7ceb6624,fdc02477-a2fc-47c1-b9a1-d4bad4dd3b09,2026-11-29T01:40:06Z,2026-11-29 10:40,We fixed our video count. Ready stock is still 0 | Our AI deleted 4 Facebook reels it was told to keep,8793ffa
+553,12fd25f0-420d-4166-90d0-f02571871a95,01ce0f8f-8d18-46dc-b955-0a85b6a8d6b0,2026-11-29T03:55:56Z,2026-11-29 12:55,We fixed our video count. Ready stock is still 0 | Our AI deleted 4 Facebook reels it was told to keep,8793ffa
+554,e40e5a93-5fe2-4c25-ae96-c4beb8466927,50e79509-d410-4f22-99aa-337bdc10f316,2026-11-29T04:23:14Z,2026-11-29 13:23,We fixed our video count. Ready stock is still 0 | Our AI deleted 4 Facebook reels it was told to keep,8793ffa
+555,4656dfec-0642-46c7-bc7f-dc95036bee14,011a7ba3-90ee-44d1-aec6-a11d826fcdd9,2026-11-29T09:35:55Z,2026-11-29 18:35,We fixed our video count. Ready stock is still 0 | Our AI deleted 4 Facebook reels it was told to keep,8793ffa
+556,15b46926-ffc2-4c01-a587-d82bb4bf2657,6e2e3599-9fd0-421b-86e8-5f334ad52594,2026-11-29T10:24:03Z,2026-11-29 19:24,We fixed our video count. Ready stock is still 0 | Our AI deleted 4 Facebook reels it was told to keep,8793ffa
+557,5fb73cec-ccd3-4acb-831c-af3c1f090121,29e97ec2-02c7-4861-8256-ad55f5320f5d,2026-11-29T11:42:45Z,2026-11-29 20:42,We fixed our video count. Ready stock is still 0 | Our AI deleted 4 Facebook reels it was told to keep,8793ffa
+558,ecb36338-2c3b-4b18-8379-455e73e664e4,1c155a60-9a42-4e20-a8e7-c4c46c87fd60,2026-11-29T11:44:00Z,2026-11-29 20:44,We fixed our video count. Ready stock is still 0 | Our AI deleted 4 Facebook reels it was told to keep,8793ffa
+559,24425d51-e8af-4640-95f4-28fd417d11f9,42dc351b-4ef1-4379-b303-ee1636edb936,2026-11-29T12:39:18Z,2026-11-29 21:39,We fixed our video count. Ready stock is still 0 | Our AI deleted 4 Facebook reels it was told to keep,8793ffa
