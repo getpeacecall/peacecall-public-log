@@ -531,15 +531,28 @@ version_number,version_id,deployment_id,created_utc,created_jst,build_log_same_d
 530,1025bf5d-1795-4a7e-b55b-651cce631e31,,2026-11-27T09:31:10Z,2026-11-27 18:31,Two comparison pages still showed an old Jobber price,3e90c3f
 531,248434e8-0da6-473c-b635-13f22ce9b400,,2026-11-27T14:39:09Z,2026-11-27 23:39,Two comparison pages still showed an old Jobber price,3e90c3f
 532,27201ebf-3b82-477e-98ef-f69b81e1e285,,2026-11-27T14:40:09Z,2026-11-27 23:40,Two comparison pages still showed an old Jobber price,3e90c3f
-533,6eb86f96-a33a-4e89-9ad5-6010c394ebf1,,2026-11-27T22:40:14Z,2026-11-28 07:40,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,7cfa8d3
-534,c61e0bc2-b985-4b8b-887f-7b194bd3f22e,,2026-11-27T23:56:18Z,2026-11-28 08:56,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,7cfa8d3
-535,e9b59328-07a6-4680-9ecb-ebd9944786c5,ce8548c0-9dde-4218-965c-c9e25358c374,2026-11-28T00:31:12Z,2026-11-28 09:31,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,7cfa8d3
-536,e4d588d1-478a-48f0-8aba-cc260e2fb0c8,14408d74-81e1-4abc-be20-f3e31d719571,2026-11-28T00:53:26Z,2026-11-28 09:53,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,7cfa8d3
-537,76dafcc0-0414-43e9-970f-6a13289849e9,0f3bac5f-8aab-4fc8-a100-79162f1b5c52,2026-11-28T01:43:23Z,2026-11-28 10:43,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,7cfa8d3
-538,f723fb56-7aaf-4137-a069-f115191721cb,9eb6f02b-f2da-4aba-b6d2-7c31a8b04803,2026-11-28T04:28:48Z,2026-11-28 13:28,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,7cfa8d3
-539,11fb3148-7fbb-456f-a319-fa856b0d6bc5,b0d4c1bf-c94e-4d9c-8406-bf453b6a1398,2026-11-28T10:26:27Z,2026-11-28 19:26,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,7cfa8d3
-540,d04f5427-d3e2-4a55-9ca4-6e526f3ee71d,c1066831-9dba-4e18-9b92-1bf7359ec80b,2026-11-28T11:43:23Z,2026-11-28 20:43,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,7cfa8d3
-541,e6f8fc76-0be7-4cd7-ab40-92f3b35df22f,28a448c8-e18e-436b-a09b-a060d00a50b1,2026-11-28T12:39:55Z,2026-11-28 21:39,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,7cfa8d3
-542,08d103d3-31d5-42c4-9774-cf990252eadc,cefb9fec-da33-4139-937f-7f9ae3b1fefa,2026-11-28T13:39:07Z,2026-11-28 22:39,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,7cfa8d3
-543,416515dc-da79-4d2b-ab4f-f41d5aa35e7a,9dd7c69e-514f-4e7a-854c-ae72a4c9d1e3,2026-11-28T13:39:08Z,2026-11-28 22:39,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,7cfa8d3
-544,defd22ae-6336-43d5-ab1e-5b579f02d633,5cd00f4c-0e99-40fb-8232-b3d1c924796a,2026-11-28T13:42:44Z,2026-11-28 22:42,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,7cfa8d3
+533,6eb86f96-a33a-4e89-9ad5-6010c394ebf1,,2026-11-27T22:40:14Z,2026-11-28 07:40,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,4d1b3df 7cfa8d3
+534,c61e0bc2-b985-4b8b-887f-7b194bd3f22e,,2026-11-27T23:56:18Z,2026-11-28 08:56,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,4d1b3df 7cfa8d3
+535,e9b59328-07a6-4680-9ecb-ebd9944786c5,,2026-11-28T00:31:12Z,2026-11-28 09:31,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,4d1b3df 7cfa8d3
+536,e4d588d1-478a-48f0-8aba-cc260e2fb0c8,,2026-11-28T00:53:26Z,2026-11-28 09:53,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,4d1b3df 7cfa8d3
+537,76dafcc0-0414-43e9-970f-6a13289849e9,,2026-11-28T01:43:23Z,2026-11-28 10:43,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,4d1b3df 7cfa8d3
+538,f723fb56-7aaf-4137-a069-f115191721cb,,2026-11-28T04:28:48Z,2026-11-28 13:28,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,4d1b3df 7cfa8d3
+539,11fb3148-7fbb-456f-a319-fa856b0d6bc5,,2026-11-28T10:26:27Z,2026-11-28 19:26,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,4d1b3df 7cfa8d3
+540,d04f5427-d3e2-4a55-9ca4-6e526f3ee71d,,2026-11-28T11:43:23Z,2026-11-28 20:43,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,4d1b3df 7cfa8d3
+541,e6f8fc76-0be7-4cd7-ab40-92f3b35df22f,,2026-11-28T12:39:55Z,2026-11-28 21:39,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,4d1b3df 7cfa8d3
+542,08d103d3-31d5-42c4-9774-cf990252eadc,,2026-11-28T13:39:07Z,2026-11-28 22:39,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,4d1b3df 7cfa8d3
+543,416515dc-da79-4d2b-ab4f-f41d5aa35e7a,,2026-11-28T13:39:08Z,2026-11-28 22:39,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,4d1b3df 7cfa8d3
+544,defd22ae-6336-43d5-ab1e-5b579f02d633,,2026-11-28T13:42:44Z,2026-11-28 22:42,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,4d1b3df 7cfa8d3
+545,78a117cc-3d90-4202-b631-bf1d49158674,,2026-11-28T13:53:23Z,2026-11-28 22:53,Our night video run thought we had 3 videos ready. We had 0 | Our nightly Bluesky build log skipped Day 39,4d1b3df 7cfa8d3
+546,acb5df87-9846-4c22-8492-2344c66e7cb7,,2026-11-28T23:38:47Z,2026-11-29 08:38,We fixed our video count. Ready stock is still 0,
+547,55f754cb-ae12-448d-8f92-96a2a3c0c1f7,,2026-11-28T23:58:13Z,2026-11-29 08:58,We fixed our video count. Ready stock is still 0,
+548,7671fb53-4bf7-4fc3-9a44-f33f8aeec4bb,d630fba1-690c-4e44-80e7-374b364b9ccf,2026-11-29T00:11:26Z,2026-11-29 09:11,We fixed our video count. Ready stock is still 0,
+549,ffde5b67-d05b-4ee3-9ac8-1aa14db43174,e5476cc4-4bd6-47b1-931f-07218cdced0f,2026-11-29T00:34:36Z,2026-11-29 09:34,We fixed our video count. Ready stock is still 0,
+550,b3870005-f2a7-4ba3-b268-7bdd8c4003de,59100a71-044a-427c-a93b-f5531e63bcb1,2026-11-29T00:50:10Z,2026-11-29 09:50,We fixed our video count. Ready stock is still 0,
+551,f55386af-cf9c-4f28-a85b-5fba1c82750d,eb979d92-88ee-4a7c-aa1f-9f635f3c4317,2026-11-29T01:34:04Z,2026-11-29 10:34,We fixed our video count. Ready stock is still 0,
+552,081332e8-5b05-4cad-b1df-d58c7ceb6624,fdc02477-a2fc-47c1-b9a1-d4bad4dd3b09,2026-11-29T01:40:06Z,2026-11-29 10:40,We fixed our video count. Ready stock is still 0,
+553,12fd25f0-420d-4166-90d0-f02571871a95,01ce0f8f-8d18-46dc-b955-0a85b6a8d6b0,2026-11-29T03:55:56Z,2026-11-29 12:55,We fixed our video count. Ready stock is still 0,
+554,e40e5a93-5fe2-4c25-ae96-c4beb8466927,50e79509-d410-4f22-99aa-337bdc10f316,2026-11-29T04:23:14Z,2026-11-29 13:23,We fixed our video count. Ready stock is still 0,
+555,4656dfec-0642-46c7-bc7f-dc95036bee14,011a7ba3-90ee-44d1-aec6-a11d826fcdd9,2026-11-29T09:35:55Z,2026-11-29 18:35,We fixed our video count. Ready stock is still 0,
+556,15b46926-ffc2-4c01-a587-d82bb4bf2657,6e2e3599-9fd0-421b-86e8-5f334ad52594,2026-11-29T10:24:03Z,2026-11-29 19:24,We fixed our video count. Ready stock is still 0,
+557,5fb73cec-ccd3-4acb-831c-af3c1f090121,29e97ec2-02c7-4861-8256-ad55f5320f5d,2026-11-29T11:42:45Z,2026-11-29 20:42,We fixed our video count. Ready stock is still 0,
