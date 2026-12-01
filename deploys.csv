@@ -561,13 +561,26 @@ version_number,version_id,deployment_id,created_utc,created_jst,build_log_same_d
 560,2b917e31-092e-4754-82cd-eb12a1c25b66,,2026-11-29T13:41:49Z,2026-11-29 22:41,We fixed our video count. Ready stock is still 0 | Our AI deleted 4 Facebook reels it was told to keep,14b32ae 1ef5cc2 8793ffa
 561,01319376-7549-4fb7-8320-e0b4a20a0ea2,,2026-11-29T13:51:32Z,2026-11-29 22:51,We fixed our video count. Ready stock is still 0 | Our AI deleted 4 Facebook reels it was told to keep,14b32ae 1ef5cc2 8793ffa
 562,5bd5d1b6-0745-4b45-8293-52bf424be38d,,2026-11-29T13:58:01Z,2026-11-29 22:58,We fixed our video count. Ready stock is still 0 | Our AI deleted 4 Facebook reels it was told to keep,14b32ae 1ef5cc2 8793ffa
-563,62cf12f4-8cfd-4083-a569-9e2ccbf0a281,7a8643fb-be4b-45da-a663-784cb3d39886,2026-11-29T23:43:03Z,2026-11-30 08:43,Our scheduled X post went out with only its last line,1181bb0 c25e2fe
-564,ed3d09e0-511d-4eda-a6cd-37a0292c269a,5d89a010-0a29-488b-ada9-7344bac762c4,2026-11-30T00:23:11Z,2026-11-30 09:23,Our scheduled X post went out with only its last line,1181bb0 c25e2fe
-565,4b3c09e7-3c9e-4b7b-bfea-626530551a13,b3081d34-d086-4c93-969a-a2fe098fbae4,2026-11-30T00:56:44Z,2026-11-30 09:56,Our scheduled X post went out with only its last line,1181bb0 c25e2fe
-566,e9018e88-880c-4d83-b3c6-cfb2256476c4,140475e0-2360-4b0a-9578-0e80384ce5e2,2026-11-30T01:40:37Z,2026-11-30 10:40,Our scheduled X post went out with only its last line,1181bb0 c25e2fe
-567,0e90c60a-4b45-4f55-9f08-9cdbd40d18c5,e6b565e3-8c6f-40c4-ad18-3c44b50889cc,2026-11-30T01:47:21Z,2026-11-30 10:47,Our scheduled X post went out with only its last line,1181bb0 c25e2fe
-568,6041fe7f-b8ca-4443-b1b7-4ecae87b1b02,84458ace-8f70-49e0-8124-61208a4e1859,2026-11-30T01:48:06Z,2026-11-30 10:48,Our scheduled X post went out with only its last line,1181bb0 c25e2fe
-569,0bda6873-da82-4fdf-807c-f6f8c051a42a,8cf1a30f-8f68-4b15-adc4-691d7800e85c,2026-11-30T04:24:11Z,2026-11-30 13:24,Our scheduled X post went out with only its last line,1181bb0 c25e2fe
-570,3627a8bd-4f5d-4147-922a-8ffdb5ac917f,62545dc1-81a1-4442-af6b-d701d3124055,2026-11-30T09:34:38Z,2026-11-30 18:34,Our scheduled X post went out with only its last line,1181bb0 c25e2fe
-571,cb3c277c-a7dc-493e-a56f-d0513483288a,d231f420-cd9d-47bb-a5ab-7a3971f10e8b,2026-11-30T10:28:48Z,2026-11-30 19:28,Our scheduled X post went out with only its last line,1181bb0 c25e2fe
-572,f49c16c8-9a5c-4fa0-90b2-8f32d3b47f5a,95da4162-d3c3-4ff4-bd20-b1df07c0831a,2026-11-30T11:45:09Z,2026-11-30 20:45,Our scheduled X post went out with only its last line,1181bb0 c25e2fe
+563,62cf12f4-8cfd-4083-a569-9e2ccbf0a281,,2026-11-29T23:43:03Z,2026-11-30 08:43,Our scheduled X post went out with only its last line,1181bb0 c25e2fe
+564,ed3d09e0-511d-4eda-a6cd-37a0292c269a,,2026-11-30T00:23:11Z,2026-11-30 09:23,Our scheduled X post went out with only its last line,1181bb0 c25e2fe
+565,4b3c09e7-3c9e-4b7b-bfea-626530551a13,,2026-11-30T00:56:44Z,2026-11-30 09:56,Our scheduled X post went out with only its last line,1181bb0 c25e2fe
+566,e9018e88-880c-4d83-b3c6-cfb2256476c4,,2026-11-30T01:40:37Z,2026-11-30 10:40,Our scheduled X post went out with only its last line,1181bb0 c25e2fe
+567,0e90c60a-4b45-4f55-9f08-9cdbd40d18c5,,2026-11-30T01:47:21Z,2026-11-30 10:47,Our scheduled X post went out with only its last line,1181bb0 c25e2fe
+568,6041fe7f-b8ca-4443-b1b7-4ecae87b1b02,,2026-11-30T01:48:06Z,2026-11-30 10:48,Our scheduled X post went out with only its last line,1181bb0 c25e2fe
+569,0bda6873-da82-4fdf-807c-f6f8c051a42a,,2026-11-30T04:24:11Z,2026-11-30 13:24,Our scheduled X post went out with only its last line,1181bb0 c25e2fe
+570,3627a8bd-4f5d-4147-922a-8ffdb5ac917f,,2026-11-30T09:34:38Z,2026-11-30 18:34,Our scheduled X post went out with only its last line,1181bb0 c25e2fe
+571,cb3c277c-a7dc-493e-a56f-d0513483288a,,2026-11-30T10:28:48Z,2026-11-30 19:28,Our scheduled X post went out with only its last line,1181bb0 c25e2fe
+572,f49c16c8-9a5c-4fa0-90b2-8f32d3b47f5a,,2026-11-30T11:45:09Z,2026-11-30 20:45,Our scheduled X post went out with only its last line,1181bb0 c25e2fe
+573,fd0d6726-dcbf-4d89-a624-e012497c2523,,2026-11-30T13:43:05Z,2026-11-30 22:43,Our scheduled X post went out with only its last line,1181bb0 c25e2fe
+574,f8486753-8007-4fa5-bed6-7a17a014bdd6,,2026-11-30T13:44:37Z,2026-11-30 22:44,Our scheduled X post went out with only its last line,1181bb0 c25e2fe
+575,a2a2a8cf-a3f3-46ae-bb80-159628a2a26c,,2026-11-30T23:48:16Z,2026-12-01 08:48,Our daily X log post went out whole again | Our visits nearly doubled to 35. 26 came in two single minutes,9e4028b
+576,dc770cbf-d77b-4518-b9bd-6c7aa5c0ee15,6e6cc4d8-6c45-4bf0-94fd-eb5a12db6b9c,2026-12-01T00:27:54Z,2026-12-01 09:27,Our daily X log post went out whole again | Our visits nearly doubled to 35. 26 came in two single minutes,9e4028b
+577,ce4f1291-1739-4768-8c4e-86cda7e4b74f,03a40bfc-eee3-4d26-8488-3f6a0f7fc986,2026-12-01T00:56:17Z,2026-12-01 09:56,Our daily X log post went out whole again | Our visits nearly doubled to 35. 26 came in two single minutes,9e4028b
+578,174a5b41-62db-4af1-bd11-98dd47d280ae,14f357db-2c54-4069-8135-f53adb149355,2026-12-01T01:35:29Z,2026-12-01 10:35,Our daily X log post went out whole again | Our visits nearly doubled to 35. 26 came in two single minutes,9e4028b
+579,79f005a1-0bcd-4701-9fa3-fffb7e1f508a,249647c9-946a-435d-a3c4-45628d98de6b,2026-12-01T01:40:53Z,2026-12-01 10:40,Our daily X log post went out whole again | Our visits nearly doubled to 35. 26 came in two single minutes,9e4028b
+580,482cc3bd-a1b0-4d17-ba45-c1e42678b57a,1b23977e-36e8-494d-896e-1b941bea7bef,2026-12-01T01:43:57Z,2026-12-01 10:43,Our daily X log post went out whole again | Our visits nearly doubled to 35. 26 came in two single minutes,9e4028b
+581,8aa4285a-4172-4d94-b114-9f152a39d26b,e48df9f5-9747-4d2f-9fe4-defb96609f15,2026-12-01T04:24:32Z,2026-12-01 13:24,Our daily X log post went out whole again | Our visits nearly doubled to 35. 26 came in two single minutes,9e4028b
+582,1a316990-5cfc-4f31-888e-75ec01483ca8,5e7492e4-ef84-4b6f-9f26-213151eb40e7,2026-12-01T09:31:43Z,2026-12-01 18:31,Our daily X log post went out whole again | Our visits nearly doubled to 35. 26 came in two single minutes,9e4028b
+583,5b1c5e32-a553-4c42-85e8-0b38d1d2e13b,73a46781-7932-4081-8974-8edb48e28b3e,2026-12-01T10:20:42Z,2026-12-01 19:20,Our daily X log post went out whole again | Our visits nearly doubled to 35. 26 came in two single minutes,9e4028b
+584,ea867a51-4e24-49e0-9d66-79ca66fba808,6463f18f-a2a7-465d-a011-5215450df17d,2026-12-01T11:37:18Z,2026-12-01 20:37,Our daily X log post went out whole again | Our visits nearly doubled to 35. 26 came in two single minutes,9e4028b
+585,b582db41-a4d3-4e5f-81b9-e37a68af3405,b1a30346-9b59-49a6-89b6-88c39df7d381,2026-12-01T12:42:16Z,2026-12-01 21:42,Our daily X log post went out whole again | Our visits nearly doubled to 35. 26 came in two single minutes,9e4028b
