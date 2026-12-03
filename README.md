@@ -28,6 +28,6 @@ Times: `_utc` columns are UTC; `_jst` and `date_jst` are Japan time (UTC+9).
 - **X:** not fetched: no X API read access on our side; X posts are not in this list
 - **Mastodon / others:** our log only
 - **Cloudflare:** OK: 597 Worker versions; deployment ids for the 10 most recent deployments (the API only lists recent ones)
-- **Search Console:** failed: TimeoutError
+- **Search Console:** OK: 57 days with data (read-only API, Search Analytics by date)
 
 More: https://getpeacecall.com/verify/
