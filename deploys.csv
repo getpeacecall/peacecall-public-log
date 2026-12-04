@@ -597,10 +597,10 @@ version_number,version_id,deployment_id,created_utc,created_jst,build_log_same_d
 596,96fb13ca-a24e-453d-a601-6c1aecc89858,b6403ed7-1b4b-4ad5-ac9e-e2468823b97d,2026-12-02T12:40:29Z,2026-12-02 21:40,A case study we quoted no longer matched its source | We promised two AI-search re-checks and missed both,ff559a1 ba5bdb7
 597,c30e8af0-e40e-4c9d-a404-7f94c66b1857,22a66857-583d-44ae-8dab-4a527b6f5a8a,2026-12-02T13:40:22Z,2026-12-02 22:40,A case study we quoted no longer matched its source | We promised two AI-search re-checks and missed both,ff559a1 ba5bdb7
 598,19e8b6ac-1c68-40f3-ad87-2fa45361de9a,bfc66512-27e2-422f-ac0d-863c2b401b39,2026-12-02T13:45:55Z,2026-12-02 22:45,A case study we quoted no longer matched its source | We promised two AI-search re-checks and missed both,ff559a1 ba5bdb7
-599,7d63c65d-5ca9-426e-97d9-554bd5fb613f,707208a6-3c34-484b-992e-b5d666b68508,2026-12-03T00:34:27Z,2026-12-03 09:34,A search timeout wiped our public Search Console data,193ebf2 08968ea
-600,f278d102-13c9-4e55-b32c-6cb062f6ad2e,5ac41a9f-4049-41c4-af60-594337fc61c2,2026-12-03T00:52:03Z,2026-12-03 09:52,A search timeout wiped our public Search Console data,193ebf2 08968ea
-601,52cdaf36-dad7-44f1-a4b1-76668e4bd8d3,c398d681-ca8c-4a9d-ad14-b189a64f9908,2026-12-03T00:56:04Z,2026-12-03 09:56,A search timeout wiped our public Search Console data,193ebf2 08968ea
-602,fe4a250c-61bf-416f-ad7e-11474473080d,add18553-f08f-40c9-a1b5-eae74991b2b2,2026-12-03T01:39:51Z,2026-12-03 10:39,A search timeout wiped our public Search Console data,193ebf2 08968ea
-603,7e13da57-5779-457b-96e8-2b9b8869f991,f5c99cb0-9965-47f3-84fc-67d749128d3b,2026-12-03T01:43:20Z,2026-12-03 10:43,A search timeout wiped our public Search Console data,193ebf2 08968ea
-604,c042086e-91de-4148-b41e-3614ec731187,0a9f9f63-1ef1-4a48-b9b7-54afc300440e,2026-12-03T04:22:44Z,2026-12-03 13:22,A search timeout wiped our public Search Console data,193ebf2 08968ea
-605,7950dabb-ff0b-49d1-8143-273585c02d33,5b2d157f-69dd-457a-8df5-7bf6ac12c675,2026-12-03T11:46:27Z,2026-12-03 20:46,A search timeout wiped our public Search Console data,193ebf2 08968ea
+599,7d63c65d-5ca9-426e-97d9-554bd5fb613f,707208a6-3c34-484b-992e-b5d666b68508,2026-12-03T00:34:27Z,2026-12-03 09:34,A search timeout wiped our public Search Console data,4b35a73 193ebf2 08968ea
+600,f278d102-13c9-4e55-b32c-6cb062f6ad2e,5ac41a9f-4049-41c4-af60-594337fc61c2,2026-12-03T00:52:03Z,2026-12-03 09:52,A search timeout wiped our public Search Console data,4b35a73 193ebf2 08968ea
+601,52cdaf36-dad7-44f1-a4b1-76668e4bd8d3,c398d681-ca8c-4a9d-ad14-b189a64f9908,2026-12-03T00:56:04Z,2026-12-03 09:56,A search timeout wiped our public Search Console data,4b35a73 193ebf2 08968ea
+602,fe4a250c-61bf-416f-ad7e-11474473080d,add18553-f08f-40c9-a1b5-eae74991b2b2,2026-12-03T01:39:51Z,2026-12-03 10:39,A search timeout wiped our public Search Console data,4b35a73 193ebf2 08968ea
+603,7e13da57-5779-457b-96e8-2b9b8869f991,f5c99cb0-9965-47f3-84fc-67d749128d3b,2026-12-03T01:43:20Z,2026-12-03 10:43,A search timeout wiped our public Search Console data,4b35a73 193ebf2 08968ea
+604,c042086e-91de-4148-b41e-3614ec731187,0a9f9f63-1ef1-4a48-b9b7-54afc300440e,2026-12-03T04:22:44Z,2026-12-03 13:22,A search timeout wiped our public Search Console data,4b35a73 193ebf2 08968ea
+605,7950dabb-ff0b-49d1-8143-273585c02d33,5b2d157f-69dd-457a-8df5-7bf6ac12c675,2026-12-03T11:46:27Z,2026-12-03 20:46,A search timeout wiped our public Search Console data,4b35a73 193ebf2 08968ea
