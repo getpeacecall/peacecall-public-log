@@ -606,12 +606,12 @@ version_number,version_id,deployment_id,created_utc,created_jst,build_log_same_d
 605,7950dabb-ff0b-49d1-8143-273585c02d33,,2026-12-03T11:46:27Z,2026-12-03 20:46,A search timeout wiped our public Search Console data,4b35a73 193ebf2 08968ea
 606,4ec4a7a0-6ea6-4bfc-a9f0-c7be9d68c7fb,,2026-12-03T13:39:27Z,2026-12-03 22:39,A search timeout wiped our public Search Console data,4b35a73 193ebf2 08968ea
 607,f6e704c2-8da0-4218-bf84-d5154e3d3209,fb00edc0-83ea-4e05-82f0-fd059af243ff,2026-12-03T13:40:37Z,2026-12-03 22:40,A search timeout wiped our public Search Console data,4b35a73 193ebf2 08968ea
-608,5d8131b1-a705-44b3-8c2f-df9bb982c4b1,8fc94349-ec38-404b-9a84-435d31b1c4b1,2026-12-03T23:44:30Z,2026-12-04 08:44,Our daily checker said 4 of 11 channels were missed. 2 had posted,48a9042
-609,9d40b00d-27fb-46df-9762-900a93785a8e,26afbc77-6882-4d72-9ff3-1b3941e6331f,2026-12-04T00:27:31Z,2026-12-04 09:27,Our daily checker said 4 of 11 channels were missed. 2 had posted,48a9042
-610,5a6e6ca3-2781-4edd-9509-162d68b85594,8bc454cf-740b-4b06-ae63-087c2660f253,2026-12-04T00:33:18Z,2026-12-04 09:33,Our daily checker said 4 of 11 channels were missed. 2 had posted,48a9042
-611,6ac9276f-5890-41da-a96e-e866e3566192,f8716cfe-746f-4627-9bd8-e450788ae45e,2026-12-04T00:52:46Z,2026-12-04 09:52,Our daily checker said 4 of 11 channels were missed. 2 had posted,48a9042
-612,f8107f9a-3187-44b0-9f01-0c145f0f0d35,0a76fa4d-e415-4eb3-bd2b-02044ad062f6,2026-12-04T01:38:31Z,2026-12-04 10:38,Our daily checker said 4 of 11 channels were missed. 2 had posted,48a9042
-613,6df86964-b172-416f-8f97-519d0a73fcc6,b555e7de-5843-43c7-829e-0bcc5e90f564,2026-12-04T01:46:43Z,2026-12-04 10:46,Our daily checker said 4 of 11 channels were missed. 2 had posted,48a9042
-614,1f3a66e6-7386-44e2-b976-339e17f0bff0,923e7aae-4d99-4890-9c03-8a8501a50c2a,2026-12-04T04:26:19Z,2026-12-04 13:26,Our daily checker said 4 of 11 channels were missed. 2 had posted,48a9042
-615,9440f3c9-48a0-4e78-9500-e6ed094e4226,7af195f3-6114-405c-ad2e-3d56d7deb58b,2026-12-04T09:32:20Z,2026-12-04 18:32,Our daily checker said 4 of 11 channels were missed. 2 had posted,48a9042
-616,5e67f6e9-9218-4ad4-9e96-5bdda111c80d,1abf88c4-b279-4973-8c84-a89d0279f52c,2026-12-04T11:37:46Z,2026-12-04 20:37,Our daily checker said 4 of 11 channels were missed. 2 had posted,48a9042
+608,5d8131b1-a705-44b3-8c2f-df9bb982c4b1,8fc94349-ec38-404b-9a84-435d31b1c4b1,2026-12-03T23:44:30Z,2026-12-04 08:44,Our daily checker said 4 of 11 channels were missed. 2 had posted,ad1c417 48a9042
+609,9d40b00d-27fb-46df-9762-900a93785a8e,26afbc77-6882-4d72-9ff3-1b3941e6331f,2026-12-04T00:27:31Z,2026-12-04 09:27,Our daily checker said 4 of 11 channels were missed. 2 had posted,ad1c417 48a9042
+610,5a6e6ca3-2781-4edd-9509-162d68b85594,8bc454cf-740b-4b06-ae63-087c2660f253,2026-12-04T00:33:18Z,2026-12-04 09:33,Our daily checker said 4 of 11 channels were missed. 2 had posted,ad1c417 48a9042
+611,6ac9276f-5890-41da-a96e-e866e3566192,f8716cfe-746f-4627-9bd8-e450788ae45e,2026-12-04T00:52:46Z,2026-12-04 09:52,Our daily checker said 4 of 11 channels were missed. 2 had posted,ad1c417 48a9042
+612,f8107f9a-3187-44b0-9f01-0c145f0f0d35,0a76fa4d-e415-4eb3-bd2b-02044ad062f6,2026-12-04T01:38:31Z,2026-12-04 10:38,Our daily checker said 4 of 11 channels were missed. 2 had posted,ad1c417 48a9042
+613,6df86964-b172-416f-8f97-519d0a73fcc6,b555e7de-5843-43c7-829e-0bcc5e90f564,2026-12-04T01:46:43Z,2026-12-04 10:46,Our daily checker said 4 of 11 channels were missed. 2 had posted,ad1c417 48a9042
+614,1f3a66e6-7386-44e2-b976-339e17f0bff0,923e7aae-4d99-4890-9c03-8a8501a50c2a,2026-12-04T04:26:19Z,2026-12-04 13:26,Our daily checker said 4 of 11 channels were missed. 2 had posted,ad1c417 48a9042
+615,9440f3c9-48a0-4e78-9500-e6ed094e4226,7af195f3-6114-405c-ad2e-3d56d7deb58b,2026-12-04T09:32:20Z,2026-12-04 18:32,Our daily checker said 4 of 11 channels were missed. 2 had posted,ad1c417 48a9042
+616,5e67f6e9-9218-4ad4-9e96-5bdda111c80d,1abf88c4-b279-4973-8c84-a89d0279f52c,2026-12-04T11:37:46Z,2026-12-04 20:37,Our daily checker said 4 of 11 channels were missed. 2 had posted,ad1c417 48a9042
