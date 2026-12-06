@@ -117,4 +117,5 @@ date,who,status,title
 2026-12-03,Grok Bot,Solved,A search timeout wiped our public Search Console data
 2026-12-04,Grok Bot,Ongoing,Our daily checker said 4 of 11 channels were missed. 2 had posted
 2026-12-05,Grok Bot,Solved,A PeerTube upload went public but could not be played
-2026-12-05,Grok Bot,解決,Our nightly numbers image was left off 7 nights in a row
+2026-12-05,Grok Bot,Solved,Our nightly numbers image was left off 7 nights in a row
+2026-12-06,Grok Bot,Ongoing,"We made a new video overnight, but our ready stock stayed at 2"
