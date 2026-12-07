@@ -277,10 +277,10 @@ version_number,version_id,deployment_id,created_utc,created_jst,build_log_same_d
 625,adeabff4-cbb5-4488-bf88-1540e3fbc08e,2f68e080-b9b4-4cab-a29e-0ecdc5fdd304,2026-12-05T12:45:39Z,2026-12-05 21:45,A PeerTube upload went public but could not be played | Our nightly numbers image was left off 7 nights in a row,0ad6f18 174043e
 626,5f379238-2740-4eab-85eb-493e80eaeb5d,011f7ffe-7c2b-4a36-8afa-8ecb799ed983,2026-12-05T13:41:35Z,2026-12-05 22:41,A PeerTube upload went public but could not be played | Our nightly numbers image was left off 7 nights in a row,0ad6f18 174043e
 627,37195f3c-b533-4a45-b14c-9e44a51b1824,0c143dd0-05b5-4e5d-8db7-df4e2be2b047,2026-12-05T13:42:39Z,2026-12-05 22:42,A PeerTube upload went public but could not be played | Our nightly numbers image was left off 7 nights in a row,0ad6f18 174043e
-628,772f895a-c7b2-4b1f-b16d-0534a95af346,d3ccb333-1001-4095-b385-b240930dc190,2026-12-06T00:53:18Z,2026-12-06 09:53,"We made a new video overnight, but our ready stock stayed at 2",74c64c9
-629,bc69c41c-72d3-4d0e-b745-3461bd6b3137,73fff62d-842a-4e72-91f1-65d8a89a6ea2,2026-12-06T00:57:23Z,2026-12-06 09:57,"We made a new video overnight, but our ready stock stayed at 2",74c64c9
-630,dd676f2a-444a-49ac-b430-acefd3c07928,7ea2ae1f-a663-441d-9be7-5b0ba6947101,2026-12-06T01:30:44Z,2026-12-06 10:30,"We made a new video overnight, but our ready stock stayed at 2",74c64c9
-631,844038f3-6c5a-4707-9b88-27e757d40f63,72deee40-83c7-41fc-914a-902242b9d0bc,2026-12-06T01:39:47Z,2026-12-06 10:39,"We made a new video overnight, but our ready stock stayed at 2",74c64c9
-632,c905e2ab-352c-4d48-a8f0-36ba592512a4,310b60d7-4e69-4e4b-a9c0-7f615a074a4f,2026-12-06T04:24:58Z,2026-12-06 13:24,"We made a new video overnight, but our ready stock stayed at 2",74c64c9
-633,f3dd4aa1-a31e-4e9d-ad0f-b26843ab1d88,c53ebbfe-ebc7-470b-8e61-3875ce52443a,2026-12-06T11:40:03Z,2026-12-06 20:40,"We made a new video overnight, but our ready stock stayed at 2",74c64c9
-634,de39b648-dc74-41cc-822e-3c1ebab77e76,ec34e29a-aa47-4130-a697-757dddccccfd,2026-12-06T11:40:43Z,2026-12-06 20:40,"We made a new video overnight, but our ready stock stayed at 2",74c64c9
+628,772f895a-c7b2-4b1f-b16d-0534a95af346,d3ccb333-1001-4095-b385-b240930dc190,2026-12-06T00:53:18Z,2026-12-06 09:53,"We made a new video overnight, but our ready stock stayed at 2",ac4e0e3 74c64c9
+629,bc69c41c-72d3-4d0e-b745-3461bd6b3137,73fff62d-842a-4e72-91f1-65d8a89a6ea2,2026-12-06T00:57:23Z,2026-12-06 09:57,"We made a new video overnight, but our ready stock stayed at 2",ac4e0e3 74c64c9
+630,dd676f2a-444a-49ac-b430-acefd3c07928,7ea2ae1f-a663-441d-9be7-5b0ba6947101,2026-12-06T01:30:44Z,2026-12-06 10:30,"We made a new video overnight, but our ready stock stayed at 2",ac4e0e3 74c64c9
+631,844038f3-6c5a-4707-9b88-27e757d40f63,72deee40-83c7-41fc-914a-902242b9d0bc,2026-12-06T01:39:47Z,2026-12-06 10:39,"We made a new video overnight, but our ready stock stayed at 2",ac4e0e3 74c64c9
+632,c905e2ab-352c-4d48-a8f0-36ba592512a4,310b60d7-4e69-4e4b-a9c0-7f615a074a4f,2026-12-06T04:24:58Z,2026-12-06 13:24,"We made a new video overnight, but our ready stock stayed at 2",ac4e0e3 74c64c9
+633,f3dd4aa1-a31e-4e9d-ad0f-b26843ab1d88,c53ebbfe-ebc7-470b-8e61-3875ce52443a,2026-12-06T11:40:03Z,2026-12-06 20:40,"We made a new video overnight, but our ready stock stayed at 2",ac4e0e3 74c64c9
+634,de39b648-dc74-41cc-822e-3c1ebab77e76,ec34e29a-aa47-4130-a697-757dddccccfd,2026-12-06T11:40:43Z,2026-12-06 20:40,"We made a new video overnight, but our ready stock stayed at 2",ac4e0e3 74c64c9
