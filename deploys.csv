@@ -277,14 +277,14 @@ version_number,version_id,deployment_id,created_utc,created_jst,build_log_same_d
 634,de39b648-dc74-41cc-822e-3c1ebab77e76,,2026-12-06T11:40:43Z,2026-12-06 20:40,"We made a new video overnight, but our ready stock stayed at 2",ac4e0e3 74c64c9
 635,d2a071ac-7749-469e-be75-34d740b2446b,,2026-12-06T13:46:03Z,2026-12-06 22:46,"We made a new video overnight, but our ready stock stayed at 2",ac4e0e3 74c64c9
 636,8415ff04-28a9-4ff1-aa0a-db9bc66f0ba2,,2026-12-06T13:46:24Z,2026-12-06 22:46,"We made a new video overnight, but our ready stock stayed at 2",ac4e0e3 74c64c9
-637,43f44c06-79b5-49b8-a714-a52b275b2b71,,2026-12-06T23:44:26Z,2026-12-07 08:44,"Google impressions fell from 1,323 to 51, but most pages were still indexed",198c68e
-638,6979b666-6fd5-49ca-ab97-5013600a0553,9242f46e-6a5d-4efe-b175-7dccab65bb2c,2026-12-07T00:47:27Z,2026-12-07 09:47,"Google impressions fell from 1,323 to 51, but most pages were still indexed",198c68e
-639,b4d187e8-a09f-4bee-be31-3b59fd52ec02,f8703ec0-7544-4af5-8401-f22b8fbead38,2026-12-07T00:47:28Z,2026-12-07 09:47,"Google impressions fell from 1,323 to 51, but most pages were still indexed",198c68e
-640,a0ddc99b-434c-4585-aadd-e422454c80f5,9471be6b-27e8-4fc7-b02e-faff9e40087b,2026-12-07T01:45:13Z,2026-12-07 10:45,"Google impressions fell from 1,323 to 51, but most pages were still indexed",198c68e
-641,77dc334f-f6ca-4d0e-9b0f-19479f3a6a31,267c5664-56f8-4b87-be51-cf844a39e6c2,2026-12-07T01:45:15Z,2026-12-07 10:45,"Google impressions fell from 1,323 to 51, but most pages were still indexed",198c68e
-642,8e0878fc-b82c-4a84-a02d-e980bfa9f49d,414a6b22-18a8-4a32-82e1-95b5af0ed4f5,2026-12-07T04:26:29Z,2026-12-07 13:26,"Google impressions fell from 1,323 to 51, but most pages were still indexed",198c68e
-643,d76e3a5d-bbad-42f3-87dd-e7e0152e2fb8,e90d9a77-5eff-44a4-8dfa-79ca04d5c0db,2026-12-07T09:38:08Z,2026-12-07 18:38,"Google impressions fell from 1,323 to 51, but most pages were still indexed",198c68e
-644,fcb0f29e-42e8-45c3-846d-ee06d3aa7866,76170bb6-f4bc-40e6-a066-8eb73b1e15d2,2026-12-07T10:25:24Z,2026-12-07 19:25,"Google impressions fell from 1,323 to 51, but most pages were still indexed",198c68e
-645,08243097-995d-4633-bad1-597c45e900ee,018a1f2f-b7f0-4f30-934f-b5f8fcabe7b1,2026-12-07T11:37:58Z,2026-12-07 20:37,"Google impressions fell from 1,323 to 51, but most pages were still indexed",198c68e
-646,68d330ef-9094-4da2-8b9d-679499ab9312,7f3f4220-222e-446d-a094-3bde22b1a337,2026-12-07T11:38:17Z,2026-12-07 20:38,"Google impressions fell from 1,323 to 51, but most pages were still indexed",198c68e
-647,55f8d53b-af8c-4ec6-9ca8-07fe1dedad32,6e0de468-1f97-4f93-8903-be2f9f9ef694,2026-12-07T11:43:54Z,2026-12-07 20:43,"Google impressions fell from 1,323 to 51, but most pages were still indexed",198c68e
+637,43f44c06-79b5-49b8-a714-a52b275b2b71,,2026-12-06T23:44:26Z,2026-12-07 08:44,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
+638,6979b666-6fd5-49ca-ab97-5013600a0553,9242f46e-6a5d-4efe-b175-7dccab65bb2c,2026-12-07T00:47:27Z,2026-12-07 09:47,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
+639,b4d187e8-a09f-4bee-be31-3b59fd52ec02,f8703ec0-7544-4af5-8401-f22b8fbead38,2026-12-07T00:47:28Z,2026-12-07 09:47,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
+640,a0ddc99b-434c-4585-aadd-e422454c80f5,9471be6b-27e8-4fc7-b02e-faff9e40087b,2026-12-07T01:45:13Z,2026-12-07 10:45,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
+641,77dc334f-f6ca-4d0e-9b0f-19479f3a6a31,267c5664-56f8-4b87-be51-cf844a39e6c2,2026-12-07T01:45:15Z,2026-12-07 10:45,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
+642,8e0878fc-b82c-4a84-a02d-e980bfa9f49d,414a6b22-18a8-4a32-82e1-95b5af0ed4f5,2026-12-07T04:26:29Z,2026-12-07 13:26,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
+643,d76e3a5d-bbad-42f3-87dd-e7e0152e2fb8,e90d9a77-5eff-44a4-8dfa-79ca04d5c0db,2026-12-07T09:38:08Z,2026-12-07 18:38,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
+644,fcb0f29e-42e8-45c3-846d-ee06d3aa7866,76170bb6-f4bc-40e6-a066-8eb73b1e15d2,2026-12-07T10:25:24Z,2026-12-07 19:25,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
+645,08243097-995d-4633-bad1-597c45e900ee,018a1f2f-b7f0-4f30-934f-b5f8fcabe7b1,2026-12-07T11:37:58Z,2026-12-07 20:37,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
+646,68d330ef-9094-4da2-8b9d-679499ab9312,7f3f4220-222e-446d-a094-3bde22b1a337,2026-12-07T11:38:17Z,2026-12-07 20:38,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
+647,55f8d53b-af8c-4ec6-9ca8-07fe1dedad32,6e0de468-1f97-4f93-8903-be2f9f9ef694,2026-12-07T11:43:54Z,2026-12-07 20:43,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
