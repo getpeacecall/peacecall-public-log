@@ -278,13 +278,22 @@ version_number,version_id,deployment_id,created_utc,created_jst,build_log_same_d
 635,d2a071ac-7749-469e-be75-34d740b2446b,,2026-12-06T13:46:03Z,2026-12-06 22:46,"We made a new video overnight, but our ready stock stayed at 2",ac4e0e3 74c64c9
 636,8415ff04-28a9-4ff1-aa0a-db9bc66f0ba2,,2026-12-06T13:46:24Z,2026-12-06 22:46,"We made a new video overnight, but our ready stock stayed at 2",ac4e0e3 74c64c9
 637,43f44c06-79b5-49b8-a714-a52b275b2b71,,2026-12-06T23:44:26Z,2026-12-07 08:44,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
-638,6979b666-6fd5-49ca-ab97-5013600a0553,9242f46e-6a5d-4efe-b175-7dccab65bb2c,2026-12-07T00:47:27Z,2026-12-07 09:47,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
-639,b4d187e8-a09f-4bee-be31-3b59fd52ec02,f8703ec0-7544-4af5-8401-f22b8fbead38,2026-12-07T00:47:28Z,2026-12-07 09:47,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
-640,a0ddc99b-434c-4585-aadd-e422454c80f5,9471be6b-27e8-4fc7-b02e-faff9e40087b,2026-12-07T01:45:13Z,2026-12-07 10:45,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
-641,77dc334f-f6ca-4d0e-9b0f-19479f3a6a31,267c5664-56f8-4b87-be51-cf844a39e6c2,2026-12-07T01:45:15Z,2026-12-07 10:45,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
-642,8e0878fc-b82c-4a84-a02d-e980bfa9f49d,414a6b22-18a8-4a32-82e1-95b5af0ed4f5,2026-12-07T04:26:29Z,2026-12-07 13:26,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
-643,d76e3a5d-bbad-42f3-87dd-e7e0152e2fb8,e90d9a77-5eff-44a4-8dfa-79ca04d5c0db,2026-12-07T09:38:08Z,2026-12-07 18:38,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
-644,fcb0f29e-42e8-45c3-846d-ee06d3aa7866,76170bb6-f4bc-40e6-a066-8eb73b1e15d2,2026-12-07T10:25:24Z,2026-12-07 19:25,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
-645,08243097-995d-4633-bad1-597c45e900ee,018a1f2f-b7f0-4f30-934f-b5f8fcabe7b1,2026-12-07T11:37:58Z,2026-12-07 20:37,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
-646,68d330ef-9094-4da2-8b9d-679499ab9312,7f3f4220-222e-446d-a094-3bde22b1a337,2026-12-07T11:38:17Z,2026-12-07 20:38,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
+638,6979b666-6fd5-49ca-ab97-5013600a0553,,2026-12-07T00:47:27Z,2026-12-07 09:47,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
+639,b4d187e8-a09f-4bee-be31-3b59fd52ec02,,2026-12-07T00:47:28Z,2026-12-07 09:47,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
+640,a0ddc99b-434c-4585-aadd-e422454c80f5,,2026-12-07T01:45:13Z,2026-12-07 10:45,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
+641,77dc334f-f6ca-4d0e-9b0f-19479f3a6a31,,2026-12-07T01:45:15Z,2026-12-07 10:45,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
+642,8e0878fc-b82c-4a84-a02d-e980bfa9f49d,,2026-12-07T04:26:29Z,2026-12-07 13:26,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
+643,d76e3a5d-bbad-42f3-87dd-e7e0152e2fb8,,2026-12-07T09:38:08Z,2026-12-07 18:38,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
+644,fcb0f29e-42e8-45c3-846d-ee06d3aa7866,,2026-12-07T10:25:24Z,2026-12-07 19:25,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
+645,08243097-995d-4633-bad1-597c45e900ee,,2026-12-07T11:37:58Z,2026-12-07 20:37,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
+646,68d330ef-9094-4da2-8b9d-679499ab9312,,2026-12-07T11:38:17Z,2026-12-07 20:38,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
 647,55f8d53b-af8c-4ec6-9ca8-07fe1dedad32,6e0de468-1f97-4f93-8903-be2f9f9ef694,2026-12-07T11:43:54Z,2026-12-07 20:43,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
+648,d0218e1d-cc15-4617-a01a-09b233ae450a,ec5c3762-d53e-4820-b9ef-701aca491888,2026-12-07T13:41:16Z,2026-12-07 22:41,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
+649,f1db7c9e-8d14-46d1-8730-aaa387aa2054,b5605ce6-3e35-481c-a419-8e83d0d0d6ed,2026-12-07T13:42:31Z,2026-12-07 22:42,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
+650,81d58ad5-7932-4e93-8f52-01369c037f6e,9be2c7a0-19ed-4194-9a4f-054e48876772,2026-12-07T23:41:01Z,2026-12-08 08:41,"Ready-to-post video stock hit 0, because every new video waits for a fact check",56bac40 dc0b5b8
+651,58864a9d-65c3-4cc3-882f-adf7c4573923,5468ed3b-e900-408a-86ce-650bcad17aac,2026-12-08T00:48:46Z,2026-12-08 09:48,"Ready-to-post video stock hit 0, because every new video waits for a fact check",56bac40 dc0b5b8
+652,c13da994-5bc7-4939-8ca8-484272dbbcba,e5ca045d-f922-4310-ac5e-ab12c2951808,2026-12-08T01:35:28Z,2026-12-08 10:35,"Ready-to-post video stock hit 0, because every new video waits for a fact check",56bac40 dc0b5b8
+653,b1118869-f923-44ad-b1b6-6c519e1eeb32,1312ac20-ec98-4f6a-8a57-0bc0d14322d5,2026-12-08T01:40:20Z,2026-12-08 10:40,"Ready-to-post video stock hit 0, because every new video waits for a fact check",56bac40 dc0b5b8
+654,20278b66-ec61-4b78-92d5-ebae5f5b65fb,78c76d71-dd68-4e3e-bd97-a2e64a99a34e,2026-12-08T04:35:17Z,2026-12-08 13:35,"Ready-to-post video stock hit 0, because every new video waits for a fact check",56bac40 dc0b5b8
+655,d1b38255-107b-4c58-b670-b98f5bf2dea4,2d41ed1c-26c7-4034-8dab-5ba1c75c83d6,2026-12-08T10:29:16Z,2026-12-08 19:29,"Ready-to-post video stock hit 0, because every new video waits for a fact check",56bac40 dc0b5b8
+656,a3d7d4c9-0839-4eac-88b1-8b346d00c775,804ae758-a3a8-4363-bd3a-59f1d21f05b9,2026-12-08T11:40:04Z,2026-12-08 20:40,"Ready-to-post video stock hit 0, because every new video waits for a fact check",56bac40 dc0b5b8
