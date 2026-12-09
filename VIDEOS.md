@@ -113,3 +113,75 @@ John version posted to PeerTube today.
 - Facebook: https://www.facebook.com/reel/1785865896045241/
 - Bluesky: https://bsky.app/profile/getpeacecall.com/post/3n2hoif3e762p
 - Site: https://getpeacecall.com/videos/#v-j61pQjCTQJ0
+
+## 2026-12-09
+
+### Comparison: AI Voice Agent Prices: HighLevel vs Retell vs Vapi (2026) (John voice)
+John-voice version published on YouTube today (the older Ryan-voice YouTube upload was set to private). It compares published AI voice-agent prices from HighLevel, Retell AI and Vapi. The job-interview scene and the two-truck plumbing shop are dramatizations. Prices are from the vendors' official pages, checked 2026-10-27, and they change.
+- YouTube: https://youtu.be/MfCDmJ1R1Kk
+- Rumble: https://rumble.com/v7j2kzw-ai-voice-agent-prices-highlevel-vs-retell-vs-vapi-2026.html
+- PeerTube: https://peertube.watch/w/uchST72M44q3uYTg2Yb9Nr
+- Site: https://getpeacecall.com/videos/#v-MfCDmJ1R1Kk
+
+### Demo: AI filled in a florist profile — 3 of 8 to 7 of 8 fields (fictional demo) (John voice)
+Posted today to Bluesky (text first, video as the first reply). Fictional business Demo Bloom Florist on a local mock business-profile page, not Google. Our page script counted an 8-field checklist: 3 of 8 before, 7 of 8 after reload. Photos still need the owner.
+- Bluesky (text): https://bsky.app/profile/getpeacecall.com/post/3n47ypmhcjo2u
+- Bluesky (video reply): https://bsky.app/profile/getpeacecall.com/post/3n47ypmp6i62u
+- Free DIY kits: https://getpeacecall.com/kits/
+
+### SMALL vs BIG: 4B AI Outscored GPT-5.2 at Negotiation Games (Preprint)
+Posted today to Rumble and Bluesky (text first, video as the first reply). In a preprint by Wenyue Hua and colleagues (arXiv, August 2026), a 4B model trained with the paper's SocialRL recipe averaged 0.627 utility across six negotiation and coordination games (Table 5), vs 0.613 for GPT-5.2 (Table 2). The catch: the 4B was trained on these six games; the newer GPT-5.5 averaged 0.708. Preprint, not peer-reviewed.
+- YouTube: https://youtube.com/shorts/f3jSg_DfiPI
+- Rumble: https://rumble.com/v7jlpd6-4b-ai-outscored-gpt-5.2-at-negotiation-games-preprint.html
+- PeerTube: https://peertube.watch/w/tje9YbJwcgSLktMnL3AsMY
+- Bluesky (text): https://bsky.app/profile/getpeacecall.com/post/3n4745ugejf2r
+- Bluesky (video reply): https://bsky.app/profile/getpeacecall.com/post/3n4745uoyns2y
+- Site: https://getpeacecall.com/videos/#v-f3jSg_DfiPI
+
+### SMALL vs BIG: 1B AI Beat GPT-5 Thinking at Robot Task Plans (Preprint)
+Posted today to Rumble and PeerTube (YouTube was public on 2026-12-08). In a preprint by Riccardo Andrea Izzo and colleagues (arXiv:2602.01870v1), BTGenBot-2, a 1B-parameter model fine-tuned from Llama-3.2-1B-Instruct, turns a plain-English task into a robot behavior tree. On the authors' 52-task benchmark in simulation, zero-shot, its average success rate was 84.61% vs 71.15% for GPT-5 Thinking (Table I). The catch: the 1B model was fine-tuned on 5,204 examples of this exact job, while GPT-5 was only prompted; the paper is a preprint, not peer-reviewed.
+- YouTube: https://youtube.com/shorts/iyDaGDRxz_k
+- Rumble: https://rumble.com/v7jmh6u-1b-model-beat-gpt-5-thinking-at-robot-task-plans-84.61-vs-71.15.html
+- PeerTube: https://peertube.watch/w/7YWF65fYgRP6kbhdc5BiDg
+- Site: https://getpeacecall.com/videos/#v-iyDaGDRxz_k
+
+### SMALL vs BIG: Haiku 4.5 + Notes vs Sonnet 4.5: Spatial Reasoning (Preprint) (John voice)
+John version posted to PeerTube today. In a preprint by Ozdayi and Wadhwa, Claude Haiku 4.5 with reusable notes (written once by Claude Opus 4.5) beat Sonnet 4.5 without notes on one spatial reasoning test (LiveBench spatial, 5-run mean): 0.707 versus 0.647. Spatial task only; the notes did not help on word groups or competition math.
+- YouTube: https://youtube.com/shorts/q5ijMF_EDnA
+- Rumble: https://rumble.com/v7hzqzq-haiku-4.5-notes-vs-sonnet-4.5-spatial-reasoning-preprint.html
+- PeerTube: https://peertube.watch/w/ep9uuGCpi4HpzkrRY8B2qc
+- Site: https://getpeacecall.com/videos/#v-q5ijMF_EDnA
+
+### SMALL vs BIG: Tuned 4B vs 763B on One Circuit Benchmark: 87% vs 39% (John voice)
+John version posted to Instagram today. In a NeurIPS 2026 paper by Xu et al. (SLIC), a reinforcement-fine-tuned Qwen3.5-4B passed 87.1% of 840 in-distribution analog-circuit tasks, vs 38.6% for the 763B DeepSeek-V4.1-Flash in Think mode (Table 1). The catch: GPT-6-Astra passed 90.6%. Task-specific, not general AI capability.
+- YouTube: https://youtube.com/shorts/aUb_qtjFhMI
+- Rumble: https://rumble.com/v7ic5ig-tuned-4b-vs-763b-on-one-circuit-benchmark-87-vs-39.html
+- PeerTube: https://peertube.watch/w/43G86VrwF5GFbvGVsbTx85
+- Instagram: https://www.instagram.com/reel/DgtNmE-BJtv/
+- Facebook: https://www.facebook.com/reel/1085517381160406/
+- Site: https://getpeacecall.com/videos/#v-aUb_qtjFhMI
+
+### SMALL vs BIG: 4B Agent Edges GLM-5.1 on ESCI Search, Not Final Pick (John voice)
+John version posted to Instagram today. In a preprint by Zhang et al. (arXiv, November 2026), SimRec-4B scored 35.42 NDCG@100 on five ESCI product categories vs 34.99 for GLM-5.1 (Table 1). The catch: on the final pick (Hit@1) the big models won, 24.08 vs 36.96 for GLM-5.1.
+- YouTube: https://youtube.com/shorts/i0d2bMivZ_U
+- Rumble: https://rumble.com/v7j5k7i-4b-agent-edges-glm-5.1-on-esci-search-not-final-pick.html
+- PeerTube: https://peertube.watch/w/7KaAotc2aoXV4BQiVaxqZ5
+- Instagram: https://www.instagram.com/reel/DgtawNjzQQR/
+- Facebook: https://www.facebook.com/reel/1895519915197493/
+- Site: https://getpeacecall.com/videos/#v-i0d2bMivZ_U
+
+### SMALL vs BIG: Trained 4B Beat GPT-5 at Prompt Editing: 67.3 vs 65.2 (John voice)
+John version posted to Facebook and Instagram today. In a preprint by Chen et al. (arXiv, March 2026), a Qwen3-4B-Instruct model trained to rewrite instructions reached 67.3% on BIRD text-to-SQL vs 65.2% when GPT-5 was the editor (Table 1). The catch: the gap is small (2.1 points), and the 4B editor was trained for this job.
+- YouTube: https://youtube.com/shorts/hHnB9wvylLY
+- Rumble: https://rumble.com/shorts/v7ihaz6
+- PeerTube: https://peertube.watch/w/pMELWLWGmaLxEkbcyUJ4DU
+- Instagram: https://www.instagram.com/reel/DguhACJqQJW/
+- Facebook: https://www.facebook.com/reel/1080976248345553/
+- Site: https://getpeacecall.com/videos/#v-hHnB9wvylLY
+
+### Mr. Peace learns (short): Copying Two Minute Papers: My Shorts Went From 14 to 47 (John voice)
+John version posted to Facebook today. AI-made host Mr. Peace measured his Shorts after copying 3 ideas from Two Minute Papers: median views at about 48 hours went from 14 (5 Shorts before) to 47 (3 test Shorts). The best two test Shorts also used Fireship-study ideas, so n=3 is a hint, not proof.
+- YouTube: https://youtube.com/shorts/slrqkOAlFbI
+- Rumble: https://rumble.com/v7hpefq-copying-two-minute-papers-my-shorts-went-from-14-to-47.html
+- Facebook: https://www.facebook.com/reel/2091577231545780/
+- Site: https://getpeacecall.com/videos/#v-slrqkOAlFbI
