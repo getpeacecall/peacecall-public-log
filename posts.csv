@@ -1,4 +1,13 @@
 date_jst,platform,url,platform_post_id,platform_time_utc,time_source
+2026-12-09,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n47ypmhcjo2u,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n47ypmhcjo2u,2026-12-09T08:58:40Z,Bluesky API
+2026-12-09,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n477lkkcmw2u,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n477lkkcmw2u,2026-12-09T01:29:13Z,Bluesky API
+2026-12-09,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4745ugejf2r,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4745ugejf2r,2026-12-09T00:27:25Z,Bluesky API
+2026-12-09,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n46z7keemb2s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n46z7keemb2s,2026-12-08T23:35:09Z,Bluesky API
+2026-12-09,Facebook,https://www.facebook.com/reel/1080976248345553/,1080976248345553,2026-12-08T23:45:22Z,Facebook API
+2026-12-09,Facebook,https://www.facebook.com/reel/2091577231545780/,2091577231545780,2026-12-09T01:39:31Z,Facebook API
+2026-12-09,Instagram,https://www.instagram.com/reel/DgtNmE-BJtv/,18113860682463184,2026-12-08T23:44:56Z,Instagram API
+2026-12-09,Instagram,https://www.instagram.com/reel/DgtawNjzQQR/,18402725401167264,2026-12-09T01:39:23Z,Instagram API
+2026-12-09,YouTube,https://www.youtube.com/watch?v=MfCDmJ1R1Kk,MfCDmJ1R1Kk,2026-12-09T04:23:45Z,YouTube API
 2026-12-08,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n44afcvzys2s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n44afcvzys2s,2026-12-07T21:05:16Z,Bluesky API
 2026-12-08,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n44agnnrd522,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n44agnnrd522,2026-12-07T21:06:06Z,Bluesky API
 2026-12-08,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n45unkg7f22r,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n45unkg7f22r,2026-12-08T12:40:50Z,Bluesky API
@@ -637,7 +646,6 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-10-27,Tumblr,https://peacecall-jp.tumblr.com/post/831571949532610560,831571949532610560,,ID from URL; time from our log only
 2026-10-27,WordPress,https://getpeacecall.wordpress.com/2026/10/27/gohighlevel-or-jobber-for-most-trades-the-honest-answer-is-different-jobs/,,,our log only
 2026-10-27,WordPress,https://peacecalljp.wordpress.com/2026/10/27/%e7%8f%be%e5%a0%b4%e7%b3%bb%e3%81%ae%e4%ba%8b%e6%a5%ad%e8%80%85%e3%82%b5%e3%82%a4%e3%83%88%e3%81%ab%e3%80%8c%e9%9b%bb%e8%a9%b1%e4%bb%a5%e5%a4%96%e3%81%ae%e5%85%a5%e5%8f%a3%e3%80%8d%e3%82%92%e8%b6%b3/,,,our log only
-2026-10-27,YouTube,https://www.youtube.com/watch?v=lpmHh_sdXi8,lpmHh_sdXi8,2026-10-27T12:02:10Z,YouTube API
 2026-10-27,getpeacecall.com,https://getpeacecall.com/gohighlevel-setup-guide/,,,our log only
 2026-10-27,getpeacecall.com,https://getpeacecall.com/ai-run-bluesky-account-what-we-got-wrong/,,,our log only
 2026-10-27,getpeacecall.xblog.jp,https://getpeacecall.xblog.jp/article/521873679.html,,,our log only
@@ -691,8 +699,8 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-10-25,HackMD,https://hackmd.io/@peacecall/ry2O6593fx,,,our log only
 2026-10-25,Hatena,https://getpeacecall.hatenablog.com/entry/2026/10/25/012039,,,our log only
 2026-10-25,Hatena,https://getpeacecall.hatenablog.com/entry/2026/10/25/122543,,,our log only
-2026-10-25,Instagram,https://www.instagram.com/reel/De6F1b-ifO8/,18120012527091354,2026-10-25T06:43:50Z,Instagram API
-2026-10-25,Instagram,https://www.instagram.com/reel/De5jpZ9DiRZ/,18120235835064745,2026-10-25T01:45:07Z,Instagram API
+2026-10-25,Instagram,https://www.instagram.com/reel/De6F1b-ifO8/,,,our log only
+2026-10-25,Instagram,https://www.instagram.com/reel/De5jpZ9DiRZ/,,,our log only
 2026-10-25,Mastodon,https://mstdn.jp/@peacecall/117497917323298527,,,our log only
 2026-10-25,Mataroa,https://getpeacecall.mataroa.blog/blog/a-salon-phone-agent-should-sell-time-slots-not-treatments/,,,our log only
 2026-10-25,Medium,https://medium.com/@peacecall/gohighlevel-free-trial-2026-14-days-costs-how-to-start-d96ac87bd0c0,,,our log only

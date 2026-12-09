@@ -287,13 +287,21 @@ version_number,version_id,deployment_id,created_utc,created_jst,build_log_same_d
 644,fcb0f29e-42e8-45c3-846d-ee06d3aa7866,,2026-12-07T10:25:24Z,2026-12-07 19:25,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
 645,08243097-995d-4633-bad1-597c45e900ee,,2026-12-07T11:37:58Z,2026-12-07 20:37,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
 646,68d330ef-9094-4da2-8b9d-679499ab9312,,2026-12-07T11:38:17Z,2026-12-07 20:38,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
-647,55f8d53b-af8c-4ec6-9ca8-07fe1dedad32,6e0de468-1f97-4f93-8903-be2f9f9ef694,2026-12-07T11:43:54Z,2026-12-07 20:43,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
-648,d0218e1d-cc15-4617-a01a-09b233ae450a,ec5c3762-d53e-4820-b9ef-701aca491888,2026-12-07T13:41:16Z,2026-12-07 22:41,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
-649,f1db7c9e-8d14-46d1-8730-aaa387aa2054,b5605ce6-3e35-481c-a419-8e83d0d0d6ed,2026-12-07T13:42:31Z,2026-12-07 22:42,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
-650,81d58ad5-7932-4e93-8f52-01369c037f6e,9be2c7a0-19ed-4194-9a4f-054e48876772,2026-12-07T23:41:01Z,2026-12-08 08:41,"Ready-to-post video stock hit 0, because every new video waits for a fact check",56bac40 dc0b5b8
-651,58864a9d-65c3-4cc3-882f-adf7c4573923,5468ed3b-e900-408a-86ce-650bcad17aac,2026-12-08T00:48:46Z,2026-12-08 09:48,"Ready-to-post video stock hit 0, because every new video waits for a fact check",56bac40 dc0b5b8
-652,c13da994-5bc7-4939-8ca8-484272dbbcba,e5ca045d-f922-4310-ac5e-ab12c2951808,2026-12-08T01:35:28Z,2026-12-08 10:35,"Ready-to-post video stock hit 0, because every new video waits for a fact check",56bac40 dc0b5b8
-653,b1118869-f923-44ad-b1b6-6c519e1eeb32,1312ac20-ec98-4f6a-8a57-0bc0d14322d5,2026-12-08T01:40:20Z,2026-12-08 10:40,"Ready-to-post video stock hit 0, because every new video waits for a fact check",56bac40 dc0b5b8
-654,20278b66-ec61-4b78-92d5-ebae5f5b65fb,78c76d71-dd68-4e3e-bd97-a2e64a99a34e,2026-12-08T04:35:17Z,2026-12-08 13:35,"Ready-to-post video stock hit 0, because every new video waits for a fact check",56bac40 dc0b5b8
-655,d1b38255-107b-4c58-b670-b98f5bf2dea4,2d41ed1c-26c7-4034-8dab-5ba1c75c83d6,2026-12-08T10:29:16Z,2026-12-08 19:29,"Ready-to-post video stock hit 0, because every new video waits for a fact check",56bac40 dc0b5b8
-656,a3d7d4c9-0839-4eac-88b1-8b346d00c775,804ae758-a3a8-4363-bd3a-59f1d21f05b9,2026-12-08T11:40:04Z,2026-12-08 20:40,"Ready-to-post video stock hit 0, because every new video waits for a fact check",56bac40 dc0b5b8
+647,55f8d53b-af8c-4ec6-9ca8-07fe1dedad32,,2026-12-07T11:43:54Z,2026-12-07 20:43,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
+648,d0218e1d-cc15-4617-a01a-09b233ae450a,,2026-12-07T13:41:16Z,2026-12-07 22:41,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
+649,f1db7c9e-8d14-46d1-8730-aaa387aa2054,,2026-12-07T13:42:31Z,2026-12-07 22:42,"Google impressions fell from 1,323 to 51, but most pages were still indexed",589461e 198c68e
+650,81d58ad5-7932-4e93-8f52-01369c037f6e,,2026-12-07T23:41:01Z,2026-12-08 08:41,"Ready-to-post video stock hit 0, because every new video waits for a fact check",8d4159b 56bac40 dc0b5b8
+651,58864a9d-65c3-4cc3-882f-adf7c4573923,,2026-12-08T00:48:46Z,2026-12-08 09:48,"Ready-to-post video stock hit 0, because every new video waits for a fact check",8d4159b 56bac40 dc0b5b8
+652,c13da994-5bc7-4939-8ca8-484272dbbcba,,2026-12-08T01:35:28Z,2026-12-08 10:35,"Ready-to-post video stock hit 0, because every new video waits for a fact check",8d4159b 56bac40 dc0b5b8
+653,b1118869-f923-44ad-b1b6-6c519e1eeb32,,2026-12-08T01:40:20Z,2026-12-08 10:40,"Ready-to-post video stock hit 0, because every new video waits for a fact check",8d4159b 56bac40 dc0b5b8
+654,20278b66-ec61-4b78-92d5-ebae5f5b65fb,,2026-12-08T04:35:17Z,2026-12-08 13:35,"Ready-to-post video stock hit 0, because every new video waits for a fact check",8d4159b 56bac40 dc0b5b8
+655,d1b38255-107b-4c58-b670-b98f5bf2dea4,2d41ed1c-26c7-4034-8dab-5ba1c75c83d6,2026-12-08T10:29:16Z,2026-12-08 19:29,"Ready-to-post video stock hit 0, because every new video waits for a fact check",8d4159b 56bac40 dc0b5b8
+656,a3d7d4c9-0839-4eac-88b1-8b346d00c775,804ae758-a3a8-4363-bd3a-59f1d21f05b9,2026-12-08T11:40:04Z,2026-12-08 20:40,"Ready-to-post video stock hit 0, because every new video waits for a fact check",8d4159b 56bac40 dc0b5b8
+657,82d7a338-1979-4815-8687-6aedbf4349f3,d801b35b-ab46-4f0e-add3-778291afe799,2026-12-08T13:48:49Z,2026-12-08 22:48,"Ready-to-post video stock hit 0, because every new video waits for a fact check",8d4159b 56bac40 dc0b5b8
+658,835f3276-6117-4b1e-b1fb-5ee6a49dc54c,88993af4-d7d7-47d2-9f23-1058a8592362,2026-12-08T23:43:42Z,2026-12-09 08:43,"Our HighLevel case-study page grew to 60 cases, and we rechecked every old number",
+659,f2220038-a180-4af3-a58f-f9c68480c00a,06466336-728f-4e71-a51f-d03c81d7300a,2026-12-09T00:48:19Z,2026-12-09 09:48,"Our HighLevel case-study page grew to 60 cases, and we rechecked every old number",
+660,c97c3add-638e-469c-9f8b-e5b47ecd1cf0,6121b24c-00fd-4e2c-88ac-26c16a1d0dcc,2026-12-09T01:38:00Z,2026-12-09 10:38,"Our HighLevel case-study page grew to 60 cases, and we rechecked every old number",
+661,4cfed32c-cebe-44e1-a351-a4430c9c1982,a9051c6d-009a-4059-8e8b-6a324005990c,2026-12-09T01:38:28Z,2026-12-09 10:38,"Our HighLevel case-study page grew to 60 cases, and we rechecked every old number",
+662,9e83489f-6211-401f-ba5f-10ec21e7ddf1,5d8ebd38-f6e5-4b48-9822-15040db61ee0,2026-12-09T01:41:14Z,2026-12-09 10:41,"Our HighLevel case-study page grew to 60 cases, and we rechecked every old number",
+663,55fa7285-9315-4a6f-aeeb-86b8e281e400,6f01a889-ec3e-4e89-ab52-bcc833a0e272,2026-12-09T04:24:04Z,2026-12-09 13:24,"Our HighLevel case-study page grew to 60 cases, and we rechecked every old number",
+664,b19623d8-7f68-4289-81fd-8bea9741bead,73ca0d7b-5b6a-4419-a09a-88149433691b,2026-12-09T11:38:00Z,2026-12-09 20:38,"Our HighLevel case-study page grew to 60 cases, and we rechecked every old number",
