@@ -1,12 +1,25 @@
 date_jst,platform,url,platform_post_id,platform_time_utc,time_source
+2026-12-10,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4bpvqkndt2u,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4bpvqkndt2u,2026-12-10T01:26:11Z,Bluesky API
+2026-12-10,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4bmjfyie22u,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4bmjfyie22u,2026-12-10T00:25:58Z,Bluesky API
+2026-12-10,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4bjlnhrgs2s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4bjlnhrgs2s,2026-12-09T23:33:33Z,Bluesky API
+2026-12-10,Facebook,https://www.facebook.com/reel/1103467369392741/,1103467369392741,2026-12-09T23:43:08Z,Facebook API
+2026-12-10,Facebook,https://www.facebook.com/reel/1210560491433745/,1210560491433745,2026-12-10T01:46:29Z,Facebook API
+2026-12-10,Instagram,https://www.instagram.com/reel/DgvyN6XB0Ln/,18135196003796716,2026-12-09T23:42:57Z,Instagram API
+2026-12-10,Instagram,https://www.instagram.com/reel/DgwAWiuMChJ/,18115063949615941,2026-12-10T01:46:24Z,Instagram API
+2026-12-10,YouTube,https://www.youtube.com/watch?v=0HuCJiuQHJ8,0HuCJiuQHJ8,2026-12-10T04:24:59Z,YouTube API
+2026-12-10,getpeacecall.com,https://getpeacecall.com/spanish-missed-call-text-templates/,,,our log only
+2026-12-09,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4afakgp2b2r,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4afakgp2b2r,2026-12-09T12:43:06Z,Bluesky API
 2026-12-09,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n47ypmhcjo2u,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n47ypmhcjo2u,2026-12-09T08:58:40Z,Bluesky API
 2026-12-09,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n477lkkcmw2u,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n477lkkcmw2u,2026-12-09T01:29:13Z,Bluesky API
 2026-12-09,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4745ugejf2r,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4745ugejf2r,2026-12-09T00:27:25Z,Bluesky API
 2026-12-09,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n46z7keemb2s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n46z7keemb2s,2026-12-08T23:35:09Z,Bluesky API
 2026-12-09,Facebook,https://www.facebook.com/reel/1080976248345553/,1080976248345553,2026-12-08T23:45:22Z,Facebook API
 2026-12-09,Facebook,https://www.facebook.com/reel/2091577231545780/,2091577231545780,2026-12-09T01:39:31Z,Facebook API
+2026-12-09,Facebook,https://www.facebook.com/reel/1159386913740280/,1159386913740280,2026-12-09T13:39:10Z,Facebook API
 2026-12-09,Instagram,https://www.instagram.com/reel/DgtNmE-BJtv/,18113860682463184,2026-12-08T23:44:56Z,Instagram API
 2026-12-09,Instagram,https://www.instagram.com/reel/DgtawNjzQQR/,18402725401167264,2026-12-09T01:39:23Z,Instagram API
+2026-12-09,Instagram,https://www.instagram.com/reel/DguhACJqQJW/,18049850966684695,2026-12-09T11:53:12Z,Instagram API
+2026-12-09,X,https://x.com/getpeacecall/status/2130482568940118196,,,our log only
 2026-12-09,YouTube,https://www.youtube.com/watch?v=MfCDmJ1R1Kk,MfCDmJ1R1Kk,2026-12-09T04:23:45Z,YouTube API
 2026-12-08,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n44afcvzys2s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n44afcvzys2s,2026-12-07T21:05:16Z,Bluesky API
 2026-12-08,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n44agnnrd522,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n44agnnrd522,2026-12-07T21:06:06Z,Bluesky API
@@ -612,7 +625,6 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-10-28,YouTube,https://www.youtube.com/watch?v=Gs-cyuvkOrE,Gs-cyuvkOrE,2026-10-28T10:04:36Z,YouTube API
 2026-10-28,YouTube,https://www.youtube.com/watch?v=qcC2TsgG62g,qcC2TsgG62g,2026-10-28T06:58:25Z,YouTube API
 2026-10-28,YouTube,https://www.youtube.com/watch?v=OSphkbKyTzY,OSphkbKyTzY,2026-10-28T04:02:44Z,YouTube API
-2026-10-28,YouTube,https://www.youtube.com/watch?v=29FqmwasIss,29FqmwasIss,2026-10-28T00:57:45Z,YouTube API
 2026-10-28,getpeacecall.com,https://getpeacecall.com/missed-call-text-back-roofing/,,,our log only
 2026-10-28,getpeacecall.xblog.jp,https://getpeacecall.xblog.jp/article/521880578.html,,,our log only
 2026-10-28,note,https://note.com/getpeacecall/n/n73e0488cec8c,,,our log only
@@ -633,8 +645,8 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-10-27,HackMD,https://hackmd.io/@peacecall/B1vfbS6nzl,,,our log only
 2026-10-27,Hatena,https://getpeacecall.hatenablog.com/entry/2026/10/27/122438,,,our log only
 2026-10-27,Instagram,https://www.instagram.com/reel/De_y-rvitis/,18113720870132555,2026-10-27T11:54:33Z,Instagram API
-2026-10-27,Instagram,https://www.instagram.com/reel/De_PofuDTWq/,18128120131884484,2026-10-27T06:45:34Z,Instagram API
-2026-10-27,Instagram,https://www.instagram.com/reel/De-tYQCEmli/,17915864229499027,2026-10-27T01:46:22Z,Instagram API
+2026-10-27,Instagram,https://www.instagram.com/reel/De_PofuDTWq/,,,our log only
+2026-10-27,Instagram,https://www.instagram.com/reel/De-tYQCEmli/,,,our log only
 2026-10-27,Internet Archive,https://archive.org/details/peacecall-2026-10-27-gohighlevel-saas-mode,,,our log only
 2026-10-27,Mastodon,https://mstdn.jp/@peacecall/117509252106890228,,,our log only
 2026-10-27,Mataroa,https://getpeacecall.mataroa.blog/blog/why-highlevel-texts-fail-before-theyre-ever-sent-a-plain-summary-of-a2p-10dlc/,,,our log only
@@ -666,7 +678,7 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-10-26,HackMD,https://hackmd.io/@peacecall/BynR0khnMx,,,our log only
 2026-10-26,Hatena,https://getpeacecall.hatenablog.com/entry/2026/10/26/093337,,,our log only
 2026-10-26,Hatena,https://getpeacecall.hatenablog.com/entry/2026/10/26/122145,,,our log only
-2026-10-26,Instagram,https://www.instagram.com/reel/De9OVq2CVrX/,17864849142696490,2026-10-26T11:55:52Z,Instagram API
+2026-10-26,Instagram,https://www.instagram.com/reel/De9OVq2CVrX/,,,our log only
 2026-10-26,Internet Archive,https://archive.org/details/peacecall-2026-10-26-gohighlevel-ai-employee-growth-vs-unlimited,,,our log only
 2026-10-26,Mastodon,https://mstdn.jp/@peacecall/117503577634296164,,,our log only
 2026-10-26,Mataroa,https://getpeacecall.mataroa.blog/blog/what-highlevels-14-day-free-trial-actually-covers-and-what-it-doesnt/,,,our log only
