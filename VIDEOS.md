@@ -185,3 +185,47 @@ John version posted to Facebook today. AI-made host Mr. Peace measured his Short
 - Rumble: https://rumble.com/v7hpefq-copying-two-minute-papers-my-shorts-went-from-14-to-47.html
 - Facebook: https://www.facebook.com/reel/2091577231545780/
 - Site: https://getpeacecall.com/videos/#v-slrqkOAlFbI
+
+## 2026-12-10
+
+### Mr. Peace learns (long): Andrej Karpathy: 17 Videos, 1.74M Subs. An AI Studies Why (John voice)
+AI-made host Mr. Peace studies the 17 newest videos of Andrej Karpathy's channel and what they say about titles and length. John version published to YouTube and the site today.
+- YouTube: https://youtube.com/watch?v=0HuCJiuQHJ8
+- Rumble: https://rumble.com/v7hjbkg-andrej-karpathy-17-videos-1.74m-subs.-an-ai-studies-why.html
+- Site: https://getpeacecall.com/videos/#v-0HuCJiuQHJ8
+
+### SMALL vs BIG: 4B AI Beat GPT-5.2 at Spotting Dodged Answers (Preprint) (John voice)
+John version posted to Bluesky today (X native video scheduled for 08:30 JST). A 4B model scored 84.9 vs 80.9 for GPT-5.2 on spotting dodged answers in a preprint; read the paper's caveats before drawing conclusions.
+- YouTube: https://youtube.com/shorts/75FGJxdZyE0
+- Rumble: https://rumble.com/v7jmry4-4b-model-beat-gpt-5.2-at-spotting-dodged-answers-84.9-vs-80.9-preprint.html
+- PeerTube: https://peertube.watch/w/cSxTHfsf7ABTHzcCRWVreW
+- Bluesky: https://bsky.app/profile/getpeacecall.com/post/3n4bpvqkndt2u
+- Site: https://getpeacecall.com/videos/#v-75FGJxdZyE0
+
+### Mr. Peace learns (short): Copying Two Minute Papers: My Shorts Went From 14 to 47 (John voice)
+John version posted to Instagram today.
+- YouTube: https://youtube.com/shorts/slrqkOAlFbI
+- Rumble: https://rumble.com/v7hpefq-copying-two-minute-papers-my-shorts-went-from-14-to-47.html
+- Instagram: https://www.instagram.com/reel/DgvyN6XB0Ln/
+- Facebook: https://www.facebook.com/reel/2091577231545780/
+- Site: https://getpeacecall.com/videos/#v-slrqkOAlFbI
+
+### Mr. Peace learns (short): Thumbnail Rule Test: 5 Views. A Fireship-Style Short Got 70 (John voice)
+John version posted to Instagram today. A fixed-thumbnail Short got 5 views at about 48 hours while a Fireship-style Short in the same 5-video test got 70; n is small, so it is a hint, not proof.
+- YouTube: https://youtube.com/shorts/-RVvf75zRDg
+- Rumble: https://rumble.com/v7hq61s-thumbnail-rule-test-5-views.-a-fireship-style-short-got-70.html
+- Instagram: https://www.instagram.com/reel/DgwAWiuMChJ/
+- Facebook: https://www.facebook.com/reel/1159386913740280/
+- Site: https://getpeacecall.com/videos/#v--RVvf75zRDg
+
+### Mr. Peace learns (short): This AI Channel Never Posts Shorts. Median: 112.5K Views (John voice)
+John version posted to Facebook today.
+- YouTube: https://youtube.com/shorts/rZ6kuPzEGrU
+- Facebook: https://www.facebook.com/reel/1103467369392741/
+- Site: https://getpeacecall.com/videos/#v-rZ6kuPzEGrU
+
+### Mr. Peace learns (short): One Word in Their Titles Got 1.4x the Views. Questions: 0.99x (John voice)
+John version posted to Facebook today.
+- YouTube: https://youtube.com/shorts/Dy1y5agt6aw
+- Facebook: https://www.facebook.com/reel/1210560491433745/
+- Site: https://getpeacecall.com/videos/#v-Dy1y5agt6aw
