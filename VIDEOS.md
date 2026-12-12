@@ -229,3 +229,32 @@ John version posted to Facebook today.
 - YouTube: https://youtube.com/shorts/Dy1y5agt6aw
 - Facebook: https://www.facebook.com/reel/1210560491433745/
 - Site: https://getpeacecall.com/videos/#v-Dy1y5agt6aw
+
+## 2026-12-12
+
+### Mr. Peace learns (short): AI Studies Karpathy: 10 of 17 Videos Run Over 1 Hour (John voice)
+John version published to YouTube today; it replaces the older version of the same Short.
+- YouTube: https://youtube.com/shorts/2dQurDEXIHE
+
+### SMALL vs BIG: Qwen3-4B + VASPGuard vs GPT-5.4: INCARBench (2026 Preprint) (John voice)
+John version uploaded to Rumble today.
+- Rumble: https://rumble.com/v7jsflc-qwen3-4b-vaspguard-vs-gpt-5.4-incarbench-2026-preprint.html
+- PeerTube: https://peertube.watch/videos/watch/5309a5c7-ea62-47f3-beda-03ff24661e0b
+
+### SMALL vs BIG: Haiku 4.5 + Notes vs Sonnet 4.5: Spatial Reasoning (Preprint) (John voice)
+John version uploaded to Rumble today.
+- Rumble: https://rumble.com/v7jro0i-haiku-4.5-notes-vs-sonnet-4.5-spatial-reasoning-preprint.html
+
+### SMALL vs BIG: 1B Model Beat GPT-5 Thinking at Robot Task Plans: 84.61% vs 71.15%
+Posted to Instagram today.
+- YouTube: https://youtube.com/shorts/iyDaGDRxz_k
+- Instagram: https://www.instagram.com/reel/Dg1JyMRBpDG/
+- Facebook: https://www.facebook.com/reel/1820703685900574/
+
+### Mr. Peace learns (short): AI Explained's 'Full' Titles Get 1.4x. Questions Get 0.99x (John voice)
+John version posted to Instagram today.
+- YouTube: https://youtube.com/shorts/Dy1y5agt6aw
+- Instagram: https://www.instagram.com/reel/Dg07S_AMrNU/
+- Facebook: https://www.facebook.com/reel/1210560491433745/
+
+PeerTube: no uploads today. The upload page says uploads are disabled for our account until an admin unlocks the quota (see https://getpeacecall.com/build-log/).
