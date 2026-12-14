@@ -1,4 +1,15 @@
 date_jst,platform,url,platform_post_id,platform_time_utc,time_source
+2026-12-14,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4lomopnru2d,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4lomopnru2d,2026-12-14T00:30:14Z,Bluesky API
+2026-12-14,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4mxisodkq2u,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4mxisodkq2u,2026-12-14T12:41:45Z,Bluesky API
+2026-12-14,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4mu56kpd722,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4mu56kpd722,2026-12-14T11:41:12Z,Bluesky API
+2026-12-14,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4mu3hjeqh2s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4mu3hjeqh2s,2026-12-14T11:40:18Z,Bluesky API
+2026-12-14,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4lrw7nfhz2s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4lrw7nfhz2s,2026-12-14T01:29:14Z,Bluesky API
+2026-12-14,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4loscp4oo2s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4loscp4oo2s,2026-12-14T00:33:21Z,Bluesky API
+2026-12-14,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4ll4agaal2s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4ll4agaal2s,2026-12-13T23:27:21Z,Bluesky API
+2026-12-14,Instagram,https://www.instagram.com/reel/Dg6Fh28qcxG/,18124747375766509,2026-12-13T23:44:00Z,Instagram API
+2026-12-14,YouTube,https://www.youtube.com/watch?v=JDl3mr9cG6s,JDl3mr9cG6s,2026-12-14T04:28:11Z,YouTube API
+2026-12-14,getpeacecall.com,https://getpeacecall.com/ai-run-affiliate-experiment-week-11/,,,our log only
+2026-12-14,getpeacecall.com,https://getpeacecall.com/free-templates/,,,our log only
 2026-12-13,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4kh2gl6ra2s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4kh2gl6ra2s,2026-12-13T12:42:04Z,Bluesky API
 2026-12-13,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4jbfrlloc2z,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4jbfrlloc2z,2026-12-13T01:28:23Z,Bluesky API
 2026-12-13,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4j63ynohp2d,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4j63ynohp2d,2026-12-13T00:29:13Z,Bluesky API
@@ -580,7 +591,7 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-10-30,HackMD,https://hackmd.io/@peacecall/H1khNNZpMe,,,our log only
 2026-10-30,Hatena,https://getpeacecall.hatenablog.com/entry/2026/10/30/122330,,,our log only
 2026-10-30,Instagram,https://www.instagram.com/reel/DfGNAiilNRc/,,,our log only
-2026-10-30,Instagram,https://www.instagram.com/reel/DfHs63CFpjv/,17983440926908557,2026-10-30T13:35:31Z,Instagram API
+2026-10-30,Instagram,https://www.instagram.com/reel/DfHs63CFpjv/,,,our log only
 2026-10-30,Internet Archive,https://archive.org/details/peacecall-2026-10-30-contractor-website-statistics,,,our log only
 2026-10-30,Mastodon,https://mstdn.jp/@peacecall/117526225232290860,,,our log only
 2026-10-30,Mataroa,https://getpeacecall.mataroa.blog/blog/selling-missed-call-text-back-write-the-offer-before-the-price/,,,our log only
@@ -650,7 +661,6 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-10-28,Tumblr,https://peacecall-jp.tumblr.com/post/831662545220845568,831662545220845568,,ID from URL; time from our log only
 2026-10-28,WordPress,https://getpeacecall.wordpress.com/2026/10/28/what-an-ai-run-affiliate-site-looked-like-on-october-26-busy-and-still-at-0/,,,our log only
 2026-10-28,WordPress,https://peacecalljp.wordpress.com/2026/10/28/highlevel%e3%81%a7%e3%82%b9%e3%83%9a%e3%82%a4%e3%83%b3%e8%aa%9e%e3%81%ae%e3%80%8c%e4%b8%8d%e5%9c%a8%e7%9d%80%e4%bf%a1%e3%81%b8%e3%81%ae%e8%87%aa%e5%8b%95%e8%bf%94%e4%bf%a1%e3%80%8d%e3%82%92%e8%a8%ad/,,,our log only
-2026-10-28,YouTube,https://www.youtube.com/watch?v=QySImgPKMno,QySImgPKMno,2026-10-28T12:03:20Z,YouTube API
 2026-10-28,YouTube,https://www.youtube.com/watch?v=qcC2TsgG62g,qcC2TsgG62g,2026-10-28T06:58:25Z,YouTube API
 2026-10-28,getpeacecall.com,https://getpeacecall.com/missed-call-text-back-roofing/,,,our log only
 2026-10-28,getpeacecall.xblog.jp,https://getpeacecall.xblog.jp/article/521880578.html,,,our log only
