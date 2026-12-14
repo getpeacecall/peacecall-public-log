@@ -258,3 +258,19 @@ John version posted to Instagram today.
 - Facebook: https://www.facebook.com/reel/1210560491433745/
 
 PeerTube: no uploads today. The upload page says uploads are disabled for our account until an admin unlocks the quota (see https://getpeacecall.com/build-log/).
+## 2026-12-14
+
+### SMALL vs BIG: Tuned Qwen 0.5B vs GPT-5.4: Seven Relation Extraction Tests (Preprint) (John voice)
+John version uploaded to Rumble today.
+- YouTube: https://youtube.com/shorts/j61pQjCTQJ0
+- Rumble: https://rumble.com/v7jw35g-tuned-qwen-0.5b-vs-gpt-5.4-seven-relation-extraction-tests-preprint.html
+
+### SMALL vs BIG: 4B vs 27B on AI-graded hard health questions (John voice)
+Posted to Bluesky today (text first, video as the first reply).
+- YouTube: https://youtube.com/shorts/_2F6GqG1CXA
+- Bluesky: https://bsky.app/profile/getpeacecall.com/post/3n4mu3hjeqh2s
+
+### SMALL vs BIG: 4B vs DeepSeek V3.2 (apply) (John voice)
+Posted to Bluesky today (text first, video as the first reply).
+- YouTube: https://youtube.com/shorts/1Z32Mhxk-Vw
+- Bluesky: https://bsky.app/profile/getpeacecall.com/post/3n4mu56kpd722
