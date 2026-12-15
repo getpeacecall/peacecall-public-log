@@ -274,3 +274,14 @@ Posted to Bluesky today (text first, video as the first reply).
 Posted to Bluesky today (text first, video as the first reply).
 - YouTube: https://youtube.com/shorts/1Z32Mhxk-Vw
 - Bluesky: https://bsky.app/profile/getpeacecall.com/post/3n4mu56kpd722
+## 2026-12-15
+
+### Facebook traffic: 40 of 41 Meta checks were robots, not people (John voice)
+Posted to Bluesky today (text first, video as the first reply).
+- YouTube: https://youtube.com/shorts/FfoHCsWBH_M
+- Bluesky: https://bsky.app/profile/getpeacecall.com/post/3n4pepaortv2n
+
+### Voicemail vs text-back: 205 of 311 (John voice)
+Posted to Bluesky today (text first, video as the first reply).
+- YouTube: https://youtube.com/shorts/86ZbeyqhBxE
+- Bluesky: https://bsky.app/profile/getpeacecall.com/post/3n4peq4tsuo2j
