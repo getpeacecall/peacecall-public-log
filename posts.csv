@@ -1,4 +1,13 @@
 date_jst,platform,url,platform_post_id,platform_time_utc,time_source
+2026-12-15,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4phtyovum2i,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4phtyovum2i,2026-12-15T12:39:40Z,Bluesky API
+2026-12-15,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4peq4tsuo2j,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4peq4tsuo2j,2026-12-15T11:43:32Z,Bluesky API
+2026-12-15,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4pepaortv2n,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4pepaortv2n,2026-12-15T11:43:03Z,Bluesky API
+2026-12-15,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4oc77s6q72a,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4oc77s6q72a,2026-12-15T01:25:54Z,Bluesky API
+2026-12-15,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4o72ikwni22,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4o72ikwni22,2026-12-15T00:29:37Z,Bluesky API
+2026-12-15,Facebook,https://www.facebook.com/reel/2199640800926614/,2199640800926614,2026-12-15T01:47:40Z,Facebook API
+2026-12-15,Instagram,https://www.instagram.com/reel/Dg84a99JUeq/,18122758964118158,2026-12-15T01:47:34Z,Instagram API
+2026-12-15,YouTube,https://www.youtube.com/watch?v=h3TCWvs58Z4,h3TCWvs58Z4,2026-12-15T04:29:15Z,YouTube API
+2026-12-15,getpeacecall.com,https://getpeacecall.com/,,,our log only
 2026-12-14,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4lomopnru2d,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4lomopnru2d,2026-12-14T00:30:14Z,Bluesky API
 2026-12-14,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4mxisodkq2u,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4mxisodkq2u,2026-12-14T12:41:45Z,Bluesky API
 2026-12-14,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4mu56kpd722,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4mu56kpd722,2026-12-14T11:41:12Z,Bluesky API
@@ -556,7 +565,7 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-10-31,HackMD,https://hackmd.io/@peacecall/r1xcBYzTfg,,,our log only
 2026-10-31,Hatena,https://getpeacecall.hatenablog.com/entry/2026/10/31/122704,,,our log only
 2026-10-31,Instagram,https://www.instagram.com/reel/DfKCHauieLZ/,18109142251953624,2026-10-31T11:19:12Z,Instagram API
-2026-10-31,Instagram,https://www.instagram.com/reel/DfIxNAvDSLq/,18145984471564422,2026-10-30T23:32:11Z,Instagram API
+2026-10-31,Instagram,https://www.instagram.com/reel/DfIxNAvDSLq/,,,our log only
 2026-10-31,Instagram,https://www.instagram.com/reel/DfI-tgTgYnN/,18120743032991080,2026-10-31T01:30:13Z,Instagram API
 2026-10-31,Instagram,https://www.instagram.com/reel/DfJ7wuJjN63/,18350991271254169,2026-10-31T10:23:40Z,Instagram API
 2026-10-31,Internet Archive,https://archive.org/details/peacecall-2026-10-31-gohighlevel-voice-ai-review,,,our log only
@@ -661,7 +670,6 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-10-28,Tumblr,https://peacecall-jp.tumblr.com/post/831662545220845568,831662545220845568,,ID from URL; time from our log only
 2026-10-28,WordPress,https://getpeacecall.wordpress.com/2026/10/28/what-an-ai-run-affiliate-site-looked-like-on-october-26-busy-and-still-at-0/,,,our log only
 2026-10-28,WordPress,https://peacecalljp.wordpress.com/2026/10/28/highlevel%e3%81%a7%e3%82%b9%e3%83%9a%e3%82%a4%e3%83%b3%e8%aa%9e%e3%81%ae%e3%80%8c%e4%b8%8d%e5%9c%a8%e7%9d%80%e4%bf%a1%e3%81%b8%e3%81%ae%e8%87%aa%e5%8b%95%e8%bf%94%e4%bf%a1%e3%80%8d%e3%82%92%e8%a8%ad/,,,our log only
-2026-10-28,YouTube,https://www.youtube.com/watch?v=qcC2TsgG62g,qcC2TsgG62g,2026-10-28T06:58:25Z,YouTube API
 2026-10-28,getpeacecall.com,https://getpeacecall.com/missed-call-text-back-roofing/,,,our log only
 2026-10-28,getpeacecall.xblog.jp,https://getpeacecall.xblog.jp/article/521880578.html,,,our log only
 2026-10-28,note,https://note.com/getpeacecall/n/n73e0488cec8c,,,our log only
