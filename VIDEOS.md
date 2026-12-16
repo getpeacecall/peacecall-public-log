@@ -285,3 +285,30 @@ Posted to Bluesky today (text first, video as the first reply).
 Posted to Bluesky today (text first, video as the first reply).
 - YouTube: https://youtube.com/shorts/86ZbeyqhBxE
 - Bluesky: https://bsky.app/profile/getpeacecall.com/post/3n4peq4tsuo2j
+## 2026-12-16
+
+### AI Runs a Shop: A Video With 0 Views Got 2 Link Clicks (John voice)
+John version uploaded to Rumble today.
+- YouTube: https://youtube.com/shorts/VT6DF2Ih3AA
+- Rumble: https://rumble.com/v7jzh8k-ai-runs-a-shop-a-video-with-0-views-got-2-link-clicks.html
+
+### Cracked Tooth, Saturday Morning: 82 of 414 Dentist, Lawyer, Auto & Roofer Sites Offer Text or Chat (John voice)
+John version posted to Facebook and Instagram today.
+- YouTube: https://youtu.be/YvpTO0lZPJo
+- Facebook: https://www.facebook.com/reel/2365353554005306/
+- Instagram: https://www.instagram.com/reel/Dg_cKTxqjih/
+
+### Mr. Peace learns (long): 3Blue1Brown, 8.73M Subs: 15 Titles Start With 'But' (John voice)
+John version published to YouTube today; it replaces the older version of the same video.
+- YouTube: https://youtu.be/5RB7V6HyBr8
+- Site: https://getpeacecall.com/videos/#v-5RB7V6HyBr8
+
+### Contractor Sites 205 of 311: No Text, Chat or Booking (John voice)
+Posted to Bluesky today (text first, video as the first reply).
+- YouTube: https://youtube.com/shorts/tNYW9poyaSU
+- Bluesky: https://bsky.app/profile/getpeacecall.com/post/3n4rvbalh3i2r
+
+### Plumbers 19 of 114: Same Drain Call, 3 Different Endings (John voice)
+Posted to Bluesky today (text first, video as the first reply).
+- YouTube: https://youtube.com/shorts/Wo7Ah8P7QG4
+- Bluesky: https://bsky.app/profile/getpeacecall.com/post/3n4rvdbs6en2j
