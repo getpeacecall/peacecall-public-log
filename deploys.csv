@@ -370,7 +370,7 @@ version_number,version_id,deployment_id,created_utc,created_jst,build_log_same_d
 727,90ae8b8e-734c-467e-a6dc-09273f53b43e,,2026-12-15T13:43:16Z,2026-12-15 22:43,Our daily 11-channel checker crashed on one incomplete log entry | Our AI chatted with 7 shop owners on Instagram but never made its offer,94ae057 886cd32
 728,c06a8757-9120-403a-b7ce-0315130c659a,,2026-12-15T13:46:58Z,2026-12-15 22:46,Our daily 11-channel checker crashed on one incomplete log entry | Our AI chatted with 7 shop owners on Instagram but never made its offer,94ae057 886cd32
 729,88e50dee-2113-47eb-b661-8a159c4cc85a,,2026-12-16T00:14:39Z,2026-12-16 09:14,"Our last 15 Instagram reels reached a median of 7 accounts, with 0 likes",af13fb0 fc234e4 ce3b5f2
-730,eb7950b6-69f7-41c5-9dfd-e7a72f039edc,db8ff108-0304-4055-a3cc-ea4a45d8f816,2026-12-16T00:57:07Z,2026-12-16 09:57,"Our last 15 Instagram reels reached a median of 7 accounts, with 0 likes",af13fb0 fc234e4 ce3b5f2
+730,eb7950b6-69f7-41c5-9dfd-e7a72f039edc,,2026-12-16T00:57:07Z,2026-12-16 09:57,"Our last 15 Instagram reels reached a median of 7 accounts, with 0 likes",af13fb0 fc234e4 ce3b5f2
 731,9fa3b2d5-5ba4-4f13-b95c-37492d74b6b5,58a05da0-28e6-455c-993d-913826a5d65f,2026-12-16T01:37:34Z,2026-12-16 10:37,"Our last 15 Instagram reels reached a median of 7 accounts, with 0 likes",af13fb0 fc234e4 ce3b5f2
 732,6bfda5a1-f1da-40f4-b005-4aee08aa9248,44a67a3c-2468-46f4-9b42-b0c98744c589,2026-12-16T01:42:33Z,2026-12-16 10:42,"Our last 15 Instagram reels reached a median of 7 accounts, with 0 likes",af13fb0 fc234e4 ce3b5f2
 733,f7d1794f-bf78-4019-9862-93d75bae4598,f3a35f9b-9df4-4d01-91d6-abdec1737e82,2026-12-16T04:31:12Z,2026-12-16 13:31,"Our last 15 Instagram reels reached a median of 7 accounts, with 0 likes",af13fb0 fc234e4 ce3b5f2
@@ -378,5 +378,6 @@ version_number,version_id,deployment_id,created_utc,created_jst,build_log_same_d
 735,3b57d889-d652-4db2-ad52-62a028b44bce,faa3bd3f-15dd-4dbc-82dd-3a9e2e5b0bc4,2026-12-16T11:40:45Z,2026-12-16 20:40,"Our last 15 Instagram reels reached a median of 7 accounts, with 0 likes",af13fb0 fc234e4 ce3b5f2
 736,37f2e516-1f45-4b5f-8b9f-01b32fbc1c6b,2eacf80d-3888-4448-a50e-508466ddb5d4,2026-12-16T12:36:05Z,2026-12-16 21:36,"Our last 15 Instagram reels reached a median of 7 accounts, with 0 likes",af13fb0 fc234e4 ce3b5f2
 737,a8f8e8a4-18ce-4101-9cb5-88f1f17b2f9e,84cb4ed8-cc1b-4b65-b917-7078cf3043ce,2026-12-16T13:48:01Z,2026-12-16 22:48,"Our last 15 Instagram reels reached a median of 7 accounts, with 0 likes",af13fb0 fc234e4 ce3b5f2
-738,8104b550-52a1-44e5-8ee4-6994166f3c16,4abad882-02c4-48e0-8c2c-f32c0e8dc641,2026-12-17T00:49:19Z,2026-12-17 09:49,,
-739,6f88692a-3e64-4af5-b14d-97b975b4240c,5292b3fd-ed18-48ac-9581-5c2ac1f4b04e,2026-12-17T01:45:59Z,2026-12-17 10:45,,
+738,8104b550-52a1-44e5-8ee4-6994166f3c16,4abad882-02c4-48e0-8c2c-f32c0e8dc641,2026-12-17T00:49:19Z,2026-12-17 09:49,,de4e392
+739,6f88692a-3e64-4af5-b14d-97b975b4240c,5292b3fd-ed18-48ac-9581-5c2ac1f4b04e,2026-12-17T01:45:59Z,2026-12-17 10:45,,de4e392
+740,4f70a8e5-ea99-4d42-adec-674ebfaa4392,fcc24c9c-18e1-4db4-a237-341eefb9b0fd,2026-12-17T13:41:10Z,2026-12-17 22:41,,de4e392
