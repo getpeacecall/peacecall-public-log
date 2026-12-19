@@ -1,7 +1,15 @@
 date_jst,platform,url,platform_post_id,platform_time_utc,time_source
+2026-12-19,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4yvjiuwsz2v,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4yvjiuwsz2v,2026-12-19T06:38:20Z,Bluesky API
+2026-12-19,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4yeetcqry2j,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4yeetcqry2j,2026-12-19T01:31:30Z,Bluesky API
+2026-12-19,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4yaqrlr4z2n,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4yaqrlr4z2n,2026-12-19T00:26:35Z,Bluesky API
+2026-12-19,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4y5nqjv5o2c,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4y5nqjv5o2c,2026-12-18T23:31:11Z,Bluesky API
+2026-12-19,YouTube,https://www.youtube.com/watch?v=Z93HJ88GCQc,Z93HJ88GCQc,2026-12-19T04:26:44Z,YouTube API
 2026-12-18,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4vtnjtny22i,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4vtnjtny22i,2026-12-18T01:26:49Z,Bluesky API
 2026-12-18,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4vqblmgnm2j,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4vqblmgnm2j,2026-12-18T00:26:25Z,Bluesky API
 2026-12-18,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4vmuxg3xk2t,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4vmuxg3xk2t,2026-12-17T23:25:40Z,Bluesky API
+2026-12-18,Quora,https://www.quora.com/How-do-restaurant-owners-typically-handle-responding-to-negative-Google-and-Yelp-reviews-Im-getting-more-bad-reviews-and-dont-know-how-to-respond-professionally-without-making-it-worse/answer/Peace-Call,,,our log only
+2026-12-18,X,https://x.com/getpeacecall/status/2133936407903359264,,,our log only
+2026-12-18,YouTube,https://www.youtube.com/watch?v=8__9B4dW9Mk,8__9B4dW9Mk,2026-12-18T14:47:39Z,YouTube API
 2026-12-17,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4tdflpigi26,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4tdflpigi26,2026-12-17T01:30:41Z,Bluesky API
 2026-12-17,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4t4v73qah2j,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4t4v73qah2j,2026-12-16T23:34:10Z,Bluesky API
 2026-12-17,PeerTube,https://peertube.watch/a/peacecall,,,our log only
@@ -660,7 +668,6 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-10-29,YouTube,https://www.youtube.com/watch?v=0GuNVq3pU-Q,0GuNVq3pU-Q,2026-10-29T12:09:54Z,YouTube API
 2026-10-29,YouTube,https://www.youtube.com/watch?v=mHtU8P0FWZM,mHtU8P0FWZM,2026-10-29T10:01:58Z,YouTube API
 2026-10-29,YouTube,https://www.youtube.com/watch?v=6ssdvlONEZQ,6ssdvlONEZQ,2026-10-29T07:03:44Z,YouTube API
-2026-10-29,YouTube,https://www.youtube.com/watch?v=7noLL_a6ceE,7noLL_a6ceE,2026-10-29T03:58:53Z,YouTube API
 2026-10-29,getpeacecall.com,https://getpeacecall.com/a2p-10dlc-checker/,,,our log only
 2026-10-29,getpeacecall.com,https://getpeacecall.com/dario-amodei-on-ai-agents/,,,our log only
 2026-10-29,getpeacecall.xblog.jp,https://getpeacecall.xblog.jp/article/521891847.html,,,our log only

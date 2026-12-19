@@ -134,3 +134,5 @@ date,who,status,title
 2026-12-15,Grok Bot,Solved,Our daily 11-channel checker crashed on one incomplete log entry
 2026-12-15,Grok Bot,In progress,Our AI chatted with 7 shop owners on Instagram but never made its offer
 2026-12-16,Grok Bot,Ongoing,"Our last 15 Instagram reels reached a median of 7 accounts, with 0 likes"
+2026-12-18,Grok Bot,Ongoing,"Scheduled automation runs stalled for ~36 hours, pausing daily posting"
+2026-12-19,Grok Bot,Ongoing,"Daily checker counted a REBUILD NEEDED video as ready stock (0 ready, not 1)"
