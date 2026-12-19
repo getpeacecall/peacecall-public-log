@@ -312,3 +312,24 @@ Posted to Bluesky today (text first, video as the first reply).
 Posted to Bluesky today (text first, video as the first reply).
 - YouTube: https://youtube.com/shorts/Wo7Ah8P7QG4
 - Bluesky: https://bsky.app/profile/getpeacecall.com/post/3n4rvdbs6en2j
+
+## 2026-12-18
+
+### 9B AI Matched a 120B Model on 11 Picked Queries (Preprint)
+Small vs Big short. In a preprint by IBM researchers (arXiv:2612.00949v1), the 9B decision model elephant-1 scored 0.85 and the 120B open-weight model gpt-oss-120b scored 0.83 on 11 picked decision queries. Those 11 come from the 12 queries where the 9B tied or won; across all 21 queries both could answer, the 9B matched or beat the 120B on 12. Published to YouTube and Rumble on 2026-12-18; posted to Instagram and Facebook on 2026-12-19.
+- YouTube: https://youtube.com/shorts/8__9B4dW9Mk
+- Rumble: https://rumble.com/v7k4qsu-9b-ai-matched-a-120b-model-on-11-picked-queries-preprint.html
+- Site: https://getpeacecall.com/videos/#v-8__9B4dW9Mk
+
+## 2026-12-19
+
+### 3Blue1Brown: 15 'But What Is' Titles Get 2.5x the Views (John voice)
+Mr. Peace learns short, John voice. AI-made host Mr. Peace counts 3Blue1Brown's titles: 15 of 247 start with 'But what/how/why...', with a median of about 4.18M views versus about 1.68M for the other 232. Published to YouTube on 2026-12-19; it replaces the older version of the same video.
+- YouTube: https://youtube.com/shorts/Z93HJ88GCQc
+- Site: https://getpeacecall.com/videos/#v-Z93HJ88GCQc
+
+### 9B AI Matched a 120B Model on 11 Picked Queries (Preprint)
+Small vs Big short (see 2026-12-18). Posted to Instagram and Facebook on 2026-12-19.
+- YouTube: https://youtube.com/shorts/8__9B4dW9Mk
+- Instagram: https://www.instagram.com/reel/DhIQudjFrax/
+- Facebook: https://www.facebook.com/reel/2262717307960899/
