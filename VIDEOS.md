@@ -333,3 +333,16 @@ Small vs Big short (see 2026-12-18). Posted to Instagram and Facebook on 2026-12
 - YouTube: https://youtube.com/shorts/8__9B4dW9Mk
 - Instagram: https://www.instagram.com/reel/DhIQudjFrax/
 - Facebook: https://www.facebook.com/reel/2262717307960899/
+
+## 2026-12-20
+
+### 3Blue1Brown Posted 1 Title Twice. The 52-Min One Won 4.2x (John voice)
+Mr. Peace learns short, John voice. AI-made host Mr. Peace compares 3Blue1Brown's same-title pair from September 2026, 'The last IMO problem AI could not solve': the 52-minute version about 3.05M views vs the 100-second version about 723K (4.2x). On Peace Call's channel it is the opposite: 2 Fireship Shorts 112 views vs the full episode 7. Published to YouTube on 2026-12-20; it replaces the older version of the same video. Listed on the site videos page.
+- YouTube: https://youtube.com/shorts/EQUDLDOe61g
+- Site: https://getpeacecall.com/videos/#v-EQUDLDOe61g
+
+### Demo: AI summarized public DNS checks of our own domain (John voice)
+Demo video, John voice. Shows fixed public DNS lookups by script on a domain Peace Call operates, with a short AI-written report. Public information only; no login attempts, no scans. The John version was posted to Instagram on 2026-12-20 and replaces the older version of the same video.
+- Instagram: https://www.instagram.com/reel/DhJiGlMBXGu/
+- YouTube (earlier version): https://youtube.com/shorts/f7hE3Ykl7Nc
+- Free DIY kit: https://getpeacecall.com/kits/dns-self-check/
