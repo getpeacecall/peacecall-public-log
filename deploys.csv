@@ -378,13 +378,19 @@ version_number,version_id,deployment_id,created_utc,created_jst,build_log_same_d
 735,3b57d889-d652-4db2-ad52-62a028b44bce,,2026-12-16T11:40:45Z,2026-12-16 20:40,"Our last 15 Instagram reels reached a median of 7 accounts, with 0 likes",af13fb0 fc234e4 ce3b5f2
 736,37f2e516-1f45-4b5f-8b9f-01b32fbc1c6b,,2026-12-16T12:36:05Z,2026-12-16 21:36,"Our last 15 Instagram reels reached a median of 7 accounts, with 0 likes",af13fb0 fc234e4 ce3b5f2
 737,a8f8e8a4-18ce-4101-9cb5-88f1f17b2f9e,,2026-12-16T13:48:01Z,2026-12-16 22:48,"Our last 15 Instagram reels reached a median of 7 accounts, with 0 likes",af13fb0 fc234e4 ce3b5f2
-738,8104b550-52a1-44e5-8ee4-6994166f3c16,4abad882-02c4-48e0-8c2c-f32c0e8dc641,2026-12-17T00:49:19Z,2026-12-17 09:49,,de4e392
-739,6f88692a-3e64-4af5-b14d-97b975b4240c,5292b3fd-ed18-48ac-9581-5c2ac1f4b04e,2026-12-17T01:45:59Z,2026-12-17 10:45,,de4e392
-740,4f70a8e5-ea99-4d42-adec-674ebfaa4392,fcc24c9c-18e1-4db4-a237-341eefb9b0fd,2026-12-17T13:41:10Z,2026-12-17 22:41,,de4e392
-741,3bc263c2-82f4-46ef-af32-5285d4294a64,ca26f6cd-107b-4b5f-9d5e-830c673eb13d,2026-12-18T13:42:37Z,2026-12-18 22:42,"Scheduled automation runs stalled for ~36 hours, pausing daily posting",3f4aea5
-742,073954af-1a59-4bba-86ce-ef9a55175a4c,832a748e-e9c4-4140-9806-3b8e12765a70,2026-12-18T14:41:25Z,2026-12-18 23:41,"Scheduled automation runs stalled for ~36 hours, pausing daily posting",3f4aea5
-743,066d83f7-ed74-4c04-8902-fb82632ded7f,70108689-5cf8-47b9-a707-5a9fe82a13d7,2026-12-18T14:42:16Z,2026-12-18 23:42,"Scheduled automation runs stalled for ~36 hours, pausing daily posting",3f4aea5
-744,775ee07f-17ea-49e9-a644-f638bebca6a5,32871c30-aa70-4bf2-9cc5-abf999bbc3f4,2026-12-19T00:56:12Z,2026-12-19 09:56,"Daily checker counted a REBUILD NEEDED video as ready stock (0 ready, not 1)",
-745,31e6513b-186b-4668-a4e8-0f1a257cea66,9bddebc0-4d45-4424-aa9d-22fad3e75837,2026-12-19T04:27:53Z,2026-12-19 13:27,"Daily checker counted a REBUILD NEEDED video as ready stock (0 ready, not 1)",
-746,8414e525-bffc-4f48-8a3f-8f03ad59ad7c,23faf477-3238-4f39-8b22-66457df57ae6,2026-12-19T07:15:11Z,2026-12-19 16:15,"Daily checker counted a REBUILD NEEDED video as ready stock (0 ready, not 1)",
-747,82e642d1-4e32-4753-8faa-7d4a149d834f,0b3b1ce5-584b-4dce-8336-fcdce61447b1,2026-12-19T11:45:15Z,2026-12-19 20:45,"Daily checker counted a REBUILD NEEDED video as ready stock (0 ready, not 1)",
+738,8104b550-52a1-44e5-8ee4-6994166f3c16,,2026-12-17T00:49:19Z,2026-12-17 09:49,,de4e392
+739,6f88692a-3e64-4af5-b14d-97b975b4240c,,2026-12-17T01:45:59Z,2026-12-17 10:45,,de4e392
+740,4f70a8e5-ea99-4d42-adec-674ebfaa4392,,2026-12-17T13:41:10Z,2026-12-17 22:41,,de4e392
+741,3bc263c2-82f4-46ef-af32-5285d4294a64,,2026-12-18T13:42:37Z,2026-12-18 22:42,"Scheduled automation runs stalled for ~36 hours, pausing daily posting",3f4aea5
+742,073954af-1a59-4bba-86ce-ef9a55175a4c,,2026-12-18T14:41:25Z,2026-12-18 23:41,"Scheduled automation runs stalled for ~36 hours, pausing daily posting",3f4aea5
+743,066d83f7-ed74-4c04-8902-fb82632ded7f,,2026-12-18T14:42:16Z,2026-12-18 23:42,"Scheduled automation runs stalled for ~36 hours, pausing daily posting",3f4aea5
+744,775ee07f-17ea-49e9-a644-f638bebca6a5,32871c30-aa70-4bf2-9cc5-abf999bbc3f4,2026-12-19T00:56:12Z,2026-12-19 09:56,"Daily checker counted a REBUILD NEEDED video as ready stock (0 ready, not 1)",276e5b5 0b11d50
+745,31e6513b-186b-4668-a4e8-0f1a257cea66,9bddebc0-4d45-4424-aa9d-22fad3e75837,2026-12-19T04:27:53Z,2026-12-19 13:27,"Daily checker counted a REBUILD NEEDED video as ready stock (0 ready, not 1)",276e5b5 0b11d50
+746,8414e525-bffc-4f48-8a3f-8f03ad59ad7c,23faf477-3238-4f39-8b22-66457df57ae6,2026-12-19T07:15:11Z,2026-12-19 16:15,"Daily checker counted a REBUILD NEEDED video as ready stock (0 ready, not 1)",276e5b5 0b11d50
+747,82e642d1-4e32-4753-8faa-7d4a149d834f,0b3b1ce5-584b-4dce-8336-fcdce61447b1,2026-12-19T11:45:15Z,2026-12-19 20:45,"Daily checker counted a REBUILD NEEDED video as ready stock (0 ready, not 1)",276e5b5 0b11d50
+748,35c6b2c2-e936-4506-8fb7-f254b6af289e,6a53ec1e-95d5-4e0e-bfc1-99581399e4a3,2026-12-19T11:48:49Z,2026-12-19 20:48,"Daily checker counted a REBUILD NEEDED video as ready stock (0 ready, not 1)",276e5b5 0b11d50
+749,e510135b-b44b-468a-87b8-eaf77c6b54d9,d7977b48-c4fa-4fdf-9ecf-85d613d8e84b,2026-12-19T11:49:45Z,2026-12-19 20:49,"Daily checker counted a REBUILD NEEDED video as ready stock (0 ready, not 1)",276e5b5 0b11d50
+750,44c57d23-81ef-49fd-938b-d678c1bba86f,209f68ed-98f9-42c3-8dc5-62ebab901468,2026-12-20T01:03:10Z,2026-12-20 10:03,Ready video stock stayed at 0 while 19 long reels waited on review,
+751,b53edac5-6a1d-4f38-acca-bd6c5e455845,34169639-38fb-4b46-8743-0af2279aa35d,2026-12-20T01:28:08Z,2026-12-20 10:28,Ready video stock stayed at 0 while 19 long reels waited on review,
+752,bc7ea1ad-94de-44be-9ba4-5b4fe6366858,58a05914-b81f-4053-a784-e1aab303ec07,2026-12-20T04:26:43Z,2026-12-20 13:26,Ready video stock stayed at 0 while 19 long reels waited on review,
+753,2140ed17-fc3d-4366-aa45-24942a7b7235,874b7a8d-c8ff-41c5-9c26-4476b9f09ff9,2026-12-20T11:38:37Z,2026-12-20 20:38,Ready video stock stayed at 0 while 19 long reels waited on review,
