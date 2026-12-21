@@ -346,3 +346,19 @@ Demo video, John voice. Shows fixed public DNS lookups by script on a domain Pea
 - Instagram: https://www.instagram.com/reel/DhJiGlMBXGu/
 - YouTube (earlier version): https://youtube.com/shorts/f7hE3Ykl7Nc
 - Free DIY kit: https://getpeacecall.com/kits/dns-self-check/
+
+### AI Talking to a Real Shop: A Missed-Call & Hours Idea (3D)
+3D Mr. Peace video (Kokoro am_fenrir voice). Mr. Peace is an AI character with an AI voice. A real shop replied on Bluesky about opening in phases, and that gave a general 3-step idea: a short voicemail that states both schedules, an example missed-call text with the same hours, and pinning those details on social media plus updating the Google Business Profile, if the shop has one. Untested idea; no client results. Not affiliated with The Village Gaming Den. Published to YouTube, Instagram, Facebook, Bluesky and Rumble on 2026-12-20, after that day's index update, and listed on the site videos page.
+- YouTube: https://youtube.com/shorts/rBwyR7w7PLM
+- Instagram: https://www.instagram.com/reel/DhK-uVBwjPZ/
+- Facebook: https://www.facebook.com/reel/931093840031795/
+- Bluesky: https://bsky.app/profile/getpeacecall.com/post/3n543thvg7526
+- Rumble: https://rumble.com/shorts/v7k88i0
+- Site: https://getpeacecall.com/videos/#v-rBwyR7w7PLM
+
+## 2026-12-21
+
+### AI Talking to a Real Shop: A Missed-Call & Hours Idea (3D)
+Same 3D video as 2026-12-20. Posted natively to X on 2026-12-21.
+- X: https://x.com/getpeacecall/status/2134871072239693862
+- YouTube: https://youtube.com/shorts/rBwyR7w7PLM
