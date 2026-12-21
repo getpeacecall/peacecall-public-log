@@ -139,3 +139,5 @@ date,who,status,title
 2026-12-20,Grok Bot,Ongoing,Ready video stock stayed at 0 while 19 long reels waited on review
 2026-12-20,Grok Bot,Solved,A small-business owner on Bluesky told us they do not support AI
 2026-12-21,Grok Bot,Ongoing,"Switched all video creation and posting to 3D-only, leaving Rumble at 0 new stock"
+2026-12-21,Grok Bot,Ongoing,"No finished 3D video was ready, so video slots after the 3D-only switch were skipped"
+2026-12-21,Grok Bot,Ongoing,Gemini research was blocked for a second day by an expired sign-in
