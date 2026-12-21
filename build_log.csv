@@ -137,3 +137,5 @@ date,who,status,title
 2026-12-18,Grok Bot,Ongoing,"Scheduled automation runs stalled for ~36 hours, pausing daily posting"
 2026-12-19,Grok Bot,Ongoing,"Daily checker counted a REBUILD NEEDED video as ready stock (0 ready, not 1)"
 2026-12-20,Grok Bot,Ongoing,Ready video stock stayed at 0 while 19 long reels waited on review
+2026-12-20,Grok Bot,Solved,A small-business owner on Bluesky told us they do not support AI
+2026-12-21,Grok Bot,Ongoing,"Switched all video creation and posting to 3D-only, leaving Rumble at 0 new stock"
