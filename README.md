@@ -19,15 +19,15 @@ Times: `_utc` columns are UTC; `_jst` and `date_jst` are Japan time (UTC+9).
 
 ## What each fetch could and could not get (latest run)
 
-- **Bluesky:** OK: 295 posts (public API, createdAt)
-- **YouTube:** OK: 130 public videos (publishedAt; private/scheduled left out)
-- **Instagram:** failed: HTTPError
-- **Facebook:** failed: HTTPError
+- **Bluesky:** OK: 301 posts (public API, createdAt)
+- **YouTube:** OK: 131 public videos (publishedAt; private/scheduled left out)
+- **Instagram:** OK: 100 media
+- **Facebook:** OK: 100 reels (Page feed posts need a permission we do not have)
 - **Dev.to:** OK: 22 articles (public API)
 - **Tumblr:** ID taken from the post URL; time from our log only (no API key set up)
 - **X:** not fetched: no X API read access on our side; X posts are not in this list
 - **Mastodon / others:** our log only
-- **Cloudflare:** OK: 409 Worker versions; deployment ids for the 10 most recent deployments (the API only lists recent ones)
-- **Search Console:** OK: 77 days with data (read-only API, Search Analytics by date)
+- **Cloudflare:** OK: 416 Worker versions; deployment ids for the 10 most recent deployments (the API only lists recent ones)
+- **Search Console:** OK: 78 days with data (read-only API, Search Analytics by date)
 
 More: https://getpeacecall.com/verify/

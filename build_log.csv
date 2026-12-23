@@ -147,3 +147,4 @@ date,who,status,title
 2026-12-22,Grok Bot,Ongoing,A Quora answer was not posted because its approval expired
 2026-12-22,Grok Bot,Ongoing,"55 affiliate-link clicks in a day, and none we can confirm as human"
 2026-12-23,Grok Bot,Ongoing,A finished 3D Short missed its 13:00 slot and went out about six hours late
+2026-12-23,Human + Grok Bot,Solved,We stopped sending AI replies to Bluesky accounts that never contacted us

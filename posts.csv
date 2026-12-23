@@ -1,4 +1,12 @@
 date_jst,platform,url,platform_post_id,platform_time_utc,time_source
+2026-12-23,Are.na,https://www.are.na/peace-call,,,our log only
+2026-12-23,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n5dlw4bqrp2y,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n5dlw4bqrp2y,2026-12-23T12:45:41Z,Bluesky API
+2026-12-23,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n5dinsnqxp2c,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n5dinsnqxp2c,2026-12-23T11:47:04Z,Bluesky API
+2026-12-23,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n5cgehkndq2v,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n5cgehkndq2v,2026-12-23T01:33:43Z,Bluesky API
+2026-12-23,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n5cg3wfijy2v,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n5cg3wfijy2v,2026-12-23T01:28:56Z,Bluesky API
+2026-12-23,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n5ccnqu6nk2h,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n5ccnqu6nk2h,2026-12-23T00:27:19Z,Bluesky API
+2026-12-23,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n5c7jkn5bu2v,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n5c7jkn5bu2v,2026-12-22T23:31:17Z,Bluesky API
+2026-12-23,YouTube,https://www.youtube.com/watch?v=Cx9XJL1BHME,Cx9XJL1BHME,2026-12-23T10:23:14Z,YouTube API
 2026-12-22,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n5b34iihvn2a,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n5b34iihvn2a,2026-12-22T12:39:44Z,Bluesky API
 2026-12-22,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n57vng7jnq2n,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n57vng7jnq2n,2026-12-22T01:29:11Z,Bluesky API
 2026-12-22,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n57s7rgask2a,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n57s7rgask2a,2026-12-22T00:27:51Z,Bluesky API
@@ -8,7 +16,7 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-12-21,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n56kxjvdlq2t,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n56kxjvdlq2t,2026-12-21T12:45:16Z,Bluesky API
 2026-12-21,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n55c2mkcpw2j,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n55c2mkcpw2j,2026-12-21T00:33:18Z,Bluesky API
 2026-12-21,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n55bqg5vcc2h,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n55bqg5vcc2h,2026-12-21T00:27:36Z,Bluesky API
-2026-12-21,Instagram,https://www.instagram.com/reel/DhMG0S2gIOk/,,,our log only
+2026-12-21,Instagram,https://www.instagram.com/reel/DhMG0S2gIOk/,17896575834457228,2026-12-20T23:41:37Z,Instagram API
 2026-12-21,Mastodon,https://mstdn.jp/@peacecall,,,our log only
 2026-12-21,Tumblr,https://www.tumblr.com/peacecall-jp,,,our log only
 2026-12-21,YouTube,https://www.youtube.com/watch?v=HqXnwo6a6MY,HqXnwo6a6MY,2026-12-21T04:26:00Z,YouTube API
@@ -19,8 +27,9 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-12-20,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n53xncxxdx2i,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n53xncxxdx2i,2026-12-20T11:53:55Z,Bluesky API
 2026-12-20,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n52uvk45zv26,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n52uvk45zv26,2026-12-20T01:32:30Z,Bluesky API
 2026-12-20,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n52rgoxcey2a,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n52rgoxcey2a,2026-12-20T00:30:30Z,Bluesky API
-2026-12-20,Instagram,https://www.instagram.com/reel/DhJiGlMBXGu/,,,our log only
-2026-12-20,Instagram,https://www.instagram.com/reel/DhK-uVBwjPZ/,,,our log only
+2026-12-20,Facebook,https://www.facebook.com/reel/931093840031795/,931093840031795,2026-12-20T13:07:58Z,Facebook API
+2026-12-20,Instagram,https://www.instagram.com/reel/DhJiGlMBXGu/,18135579379919789,2026-12-19T23:42:19Z,Instagram API
+2026-12-20,Instagram,https://www.instagram.com/reel/DhK-uVBwjPZ/,18354818128260908,2026-12-20T13:12:14Z,Instagram API
 2026-12-20,YouTube,https://www.youtube.com/watch?v=rBwyR7w7PLM,rBwyR7w7PLM,2026-12-20T13:07:11Z,YouTube API
 2026-12-20,YouTube,https://www.youtube.com/watch?v=EQUDLDOe61g,EQUDLDOe61g,2026-12-20T04:26:06Z,YouTube API
 2026-12-19,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4zjszpa4j2v,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4zjszpa4j2v,2026-12-19T12:41:33Z,Bluesky API
@@ -30,7 +39,8 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-12-19,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4yeetcqry2j,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4yeetcqry2j,2026-12-19T01:31:30Z,Bluesky API
 2026-12-19,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4yaqrlr4z2n,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4yaqrlr4z2n,2026-12-19T00:26:35Z,Bluesky API
 2026-12-19,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4y5nqjv5o2c,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4y5nqjv5o2c,2026-12-18T23:31:11Z,Bluesky API
-2026-12-19,Instagram,https://www.instagram.com/reel/DhIQudjFrax/,,,our log only
+2026-12-19,Facebook,https://www.facebook.com/reel/2262717307960899/,2262717307960899,2026-12-19T11:48:33Z,Facebook API
+2026-12-19,Instagram,https://www.instagram.com/reel/DhIQudjFrax/,17904128640681510,2026-12-19T11:51:32Z,Instagram API
 2026-12-19,YouTube,https://www.youtube.com/watch?v=Z93HJ88GCQc,Z93HJ88GCQc,2026-12-19T04:26:44Z,YouTube API
 2026-12-18,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4vtnjtny22i,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4vtnjtny22i,2026-12-18T01:26:49Z,Bluesky API
 2026-12-18,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4vqblmgnm2j,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4vqblmgnm2j,2026-12-18T00:26:25Z,Bluesky API
@@ -47,7 +57,8 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-12-16,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4qspkklk62t,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4qspkklk62t,2026-12-16T01:26:43Z,Bluesky API
 2026-12-16,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4qpploxam2y,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4qpploxam2y,2026-12-16T00:33:02Z,Bluesky API
 2026-12-16,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4qlzfa5uj2t,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4qlzfa5uj2t,2026-12-15T23:26:57Z,Bluesky API
-2026-12-16,Instagram,https://www.instagram.com/reel/Dg_cKTxqjih/,,,our log only
+2026-12-16,Facebook,https://www.facebook.com/reel/2365353554005306/,2365353554005306,2026-12-15T23:39:38Z,Facebook API
+2026-12-16,Instagram,https://www.instagram.com/reel/Dg_cKTxqjih/,18418637251094266,2026-12-16T01:38:49Z,Instagram API
 2026-12-16,Quora,https://www.quora.com/Can-a-small-business-afford-24-7-AI-call-support-without-a-big-team/answer/Peace-Call,,,our log only
 2026-12-16,YouTube,https://www.youtube.com/watch?v=5RB7V6HyBr8,5RB7V6HyBr8,2026-12-16T04:30:06Z,YouTube API
 2026-12-15,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4phtyovum2i,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4phtyovum2i,2026-12-15T12:39:40Z,Bluesky API
@@ -55,8 +66,10 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-12-15,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4pepaortv2n,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4pepaortv2n,2026-12-15T11:43:03Z,Bluesky API
 2026-12-15,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4oc77s6q72a,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4oc77s6q72a,2026-12-15T01:25:54Z,Bluesky API
 2026-12-15,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4o72ikwni22,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4o72ikwni22,2026-12-15T00:29:37Z,Bluesky API
-2026-12-15,Instagram,https://www.instagram.com/reel/Dg84a99JUeq/,,,our log only
-2026-12-15,Instagram,https://www.instagram.com/reel/Dg-LMc_Bqkb/,,,our log only
+2026-12-15,Facebook,https://www.facebook.com/reel/1717429776659663/,1717429776659663,2026-12-15T13:45:40Z,Facebook API
+2026-12-15,Facebook,https://www.facebook.com/reel/2199640800926614/,2199640800926614,2026-12-15T01:47:40Z,Facebook API
+2026-12-15,Instagram,https://www.instagram.com/reel/Dg84a99JUeq/,18122758964118158,2026-12-15T01:47:34Z,Instagram API
+2026-12-15,Instagram,https://www.instagram.com/reel/Dg-LMc_Bqkb/,18095571371247169,2026-12-15T13:50:53Z,Instagram API
 2026-12-15,YouTube,https://www.youtube.com/watch?v=h3TCWvs58Z4,h3TCWvs58Z4,2026-12-15T04:29:15Z,YouTube API
 2026-12-15,getpeacecall.com,https://getpeacecall.com/,,,our log only
 2026-12-14,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4lomopnru2d,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4lomopnru2d,2026-12-14T00:30:14Z,Bluesky API
@@ -66,7 +79,7 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-12-14,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4lrw7nfhz2s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4lrw7nfhz2s,2026-12-14T01:29:14Z,Bluesky API
 2026-12-14,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4loscp4oo2s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4loscp4oo2s,2026-12-14T00:33:21Z,Bluesky API
 2026-12-14,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4ll4agaal2s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4ll4agaal2s,2026-12-13T23:27:21Z,Bluesky API
-2026-12-14,Instagram,https://www.instagram.com/reel/Dg6Fh28qcxG/,,,our log only
+2026-12-14,Instagram,https://www.instagram.com/reel/Dg6Fh28qcxG/,18124747375766509,2026-12-13T23:44:00Z,Instagram API
 2026-12-14,YouTube,https://www.youtube.com/watch?v=JDl3mr9cG6s,JDl3mr9cG6s,2026-12-14T04:28:11Z,YouTube API
 2026-12-14,getpeacecall.com,https://getpeacecall.com/ai-run-affiliate-experiment-week-11/,,,our log only
 2026-12-14,getpeacecall.com,https://getpeacecall.com/free-templates/,,,our log only
@@ -74,8 +87,8 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-12-13,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4jbfrlloc2z,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4jbfrlloc2z,2026-12-13T01:28:23Z,Bluesky API
 2026-12-13,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4j63ynohp2d,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4j63ynohp2d,2026-12-13T00:29:13Z,Bluesky API
 2026-12-13,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4j2jietnf2u,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4j2jietnf2u,2026-12-12T23:25:13Z,Bluesky API
-2026-12-13,Instagram,https://www.instagram.com/reel/Dg3hBlUh8Zg/,,,our log only
-2026-12-13,Instagram,https://www.instagram.com/reel/Dg3uWiRBR8I/,,,our log only
+2026-12-13,Instagram,https://www.instagram.com/reel/Dg3hBlUh8Zg/,18362295700301875,2026-12-12T23:46:57Z,Instagram API
+2026-12-13,Instagram,https://www.instagram.com/reel/Dg3uWiRBR8I/,17996332701088289,2026-12-13T01:43:24Z,Instagram API
 2026-12-13,YouTube,https://www.youtube.com/watch?v=VT6DF2Ih3AA,VT6DF2Ih3AA,2026-12-13T04:25:12Z,YouTube API
 2026-12-13,getpeacecall.com,https://getpeacecall.com/answering-service-cost/,,,our log only
 2026-12-12,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4hwsqgabm2y,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4hwsqgabm2y,2026-12-12T12:46:07Z,Bluesky API
@@ -83,26 +96,30 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-12-12,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4gqsb2scr22,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4gqsb2scr22,2026-12-12T01:25:30Z,Bluesky API
 2026-12-12,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4gnwftusy2b,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4gnwftusy2b,2026-12-12T00:34:26Z,Bluesky API
 2026-12-12,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4gk3brnno2d,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4gk3brnno2d,2026-12-11T23:25:37Z,Bluesky API
-2026-12-12,Instagram,https://www.instagram.com/reel/Dg07S_AMrNU/,,,our log only
-2026-12-12,Instagram,https://www.instagram.com/reel/Dg1JyMRBpDG/,,,our log only
-2026-12-12,Instagram,https://www.instagram.com/reel/Dg2cMVHBft7/,,,our log only
+2026-12-12,Instagram,https://www.instagram.com/reel/Dg07S_AMrNU/,18120218120044162,2026-12-11T23:38:37Z,Instagram API
+2026-12-12,Instagram,https://www.instagram.com/reel/Dg1JyMRBpDG/,18149790226717326,2026-12-12T01:45:07Z,Instagram API
+2026-12-12,Instagram,https://www.instagram.com/reel/Dg2cMVHBft7/,18083722880474013,2026-12-12T13:45:28Z,Instagram API
 2026-12-12,YouTube,https://www.youtube.com/watch?v=2dQurDEXIHE,2dQurDEXIHE,2026-12-12T04:25:14Z,YouTube API
 2026-12-12,getpeacecall.com,https://getpeacecall.com/highlevel-case-studies/,,,our log only
 2026-12-11,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4eaplxnc523,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4eaplxnc523,2026-12-11T01:32:23Z,Bluesky API
 2026-12-11,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4e4zfgcxs23,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4e4zfgcxs23,2026-12-11T00:26:35Z,Bluesky API
 2026-12-11,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4dzx4lzyd22,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4dzx4lzyd22,2026-12-10T23:31:38Z,Bluesky API
-2026-12-11,Instagram,https://www.instagram.com/reel/DgylRiAhKk4/,,,our log only
+2026-12-11,Facebook,https://www.facebook.com/reel/1177574288184862/,1177574288184862,2026-12-10T23:41:55Z,Facebook API
+2026-12-11,Facebook,https://www.facebook.com/reel/1658982255898767/,1658982255898767,2026-12-10T23:41:04Z,Facebook API
+2026-12-11,Facebook,https://www.facebook.com/reel/1820703685900574/,1820703685900574,2026-12-10T23:40:14Z,Facebook API
+2026-12-11,Instagram,https://www.instagram.com/reel/DgylRiAhKk4/,18149713579504293,2026-12-11T01:47:31Z,Instagram API
 2026-12-11,YouTube,https://www.youtube.com/watch?v=jshh4rnBEOM,jshh4rnBEOM,2026-12-11T04:27:43Z,YouTube API
 2026-12-10,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4cvfiq6vm2j,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4cvfiq6vm2j,2026-12-10T12:37:30Z,Bluesky API
 2026-12-10,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4csx2plfz22,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4csx2plfz22,2026-12-10T11:53:18Z,Bluesky API
 2026-12-10,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4bpvqkndt2u,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4bpvqkndt2u,2026-12-10T01:26:11Z,Bluesky API
 2026-12-10,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4bmjfyie22u,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4bmjfyie22u,2026-12-10T00:25:58Z,Bluesky API
 2026-12-10,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4bjlnhrgs2s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4bjlnhrgs2s,2026-12-09T23:33:33Z,Bluesky API
-2026-12-10,Facebook,https://www.facebook.com/reel/1103467369392741/,,,our log only
-2026-12-10,Facebook,https://www.facebook.com/reel/1210560491433745/,,,our log only
-2026-12-10,Instagram,https://www.instagram.com/reel/DgvyN6XB0Ln/,,,our log only
-2026-12-10,Instagram,https://www.instagram.com/reel/DgwAWiuMChJ/,,,our log only
-2026-12-10,Instagram,https://www.instagram.com/reel/DgxFpg_CNHO/,,,our log only
+2026-12-10,Facebook,https://www.facebook.com/reel/1103467369392741/,1103467369392741,2026-12-09T23:43:08Z,Facebook API
+2026-12-10,Facebook,https://www.facebook.com/reel/1210560491433745/,1210560491433745,2026-12-10T01:46:29Z,Facebook API
+2026-12-10,Facebook,https://www.facebook.com/reel/1033782806450367/,1033782806450367,2026-12-10T11:52:28Z,Facebook API
+2026-12-10,Instagram,https://www.instagram.com/reel/DgvyN6XB0Ln/,18135196003796716,2026-12-09T23:42:57Z,Instagram API
+2026-12-10,Instagram,https://www.instagram.com/reel/DgwAWiuMChJ/,18115063949615941,2026-12-10T01:46:24Z,Instagram API
+2026-12-10,Instagram,https://www.instagram.com/reel/DgxFpg_CNHO/,18114069008528325,2026-12-10T11:52:17Z,Instagram API
 2026-12-10,YouTube,https://www.youtube.com/watch?v=0HuCJiuQHJ8,0HuCJiuQHJ8,2026-12-10T04:24:59Z,YouTube API
 2026-12-10,getpeacecall.com,https://getpeacecall.com/spanish-missed-call-text-templates/,,,our log only
 2026-12-09,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4afakgp2b2r,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4afakgp2b2r,2026-12-09T12:43:06Z,Bluesky API
@@ -110,12 +127,12 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-12-09,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n477lkkcmw2u,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n477lkkcmw2u,2026-12-09T01:29:13Z,Bluesky API
 2026-12-09,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n4745ugejf2r,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n4745ugejf2r,2026-12-09T00:27:25Z,Bluesky API
 2026-12-09,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n46z7keemb2s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n46z7keemb2s,2026-12-08T23:35:09Z,Bluesky API
-2026-12-09,Facebook,https://www.facebook.com/reel/1080976248345553/,,,our log only
-2026-12-09,Facebook,https://www.facebook.com/reel/2091577231545780/,,,our log only
-2026-12-09,Facebook,https://www.facebook.com/reel/1159386913740280/,,,our log only
-2026-12-09,Instagram,https://www.instagram.com/reel/DgtNmE-BJtv/,,,our log only
-2026-12-09,Instagram,https://www.instagram.com/reel/DgtawNjzQQR/,,,our log only
-2026-12-09,Instagram,https://www.instagram.com/reel/DguhACJqQJW/,,,our log only
+2026-12-09,Facebook,https://www.facebook.com/reel/1080976248345553/,1080976248345553,2026-12-08T23:45:22Z,Facebook API
+2026-12-09,Facebook,https://www.facebook.com/reel/2091577231545780/,2091577231545780,2026-12-09T01:39:31Z,Facebook API
+2026-12-09,Facebook,https://www.facebook.com/reel/1159386913740280/,1159386913740280,2026-12-09T13:39:10Z,Facebook API
+2026-12-09,Instagram,https://www.instagram.com/reel/DgtNmE-BJtv/,18113860682463184,2026-12-08T23:44:56Z,Instagram API
+2026-12-09,Instagram,https://www.instagram.com/reel/DgtawNjzQQR/,18402725401167264,2026-12-09T01:39:23Z,Instagram API
+2026-12-09,Instagram,https://www.instagram.com/reel/DguhACJqQJW/,18049850966684695,2026-12-09T11:53:12Z,Instagram API
 2026-12-09,X,https://x.com/getpeacecall/status/2130482568940118196,,,our log only
 2026-12-09,YouTube,https://www.youtube.com/watch?v=MfCDmJ1R1Kk,MfCDmJ1R1Kk,2026-12-09T04:23:45Z,YouTube API
 2026-12-08,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n44afcvzys2s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n44afcvzys2s,2026-12-07T21:05:16Z,Bluesky API
@@ -123,12 +140,12 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-12-08,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n45unkg7f22r,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n45unkg7f22r,2026-12-08T12:40:50Z,Bluesky API
 2026-12-08,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n44luohs5d2s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n44luohs5d2s,2026-12-08T00:31:05Z,Bluesky API
 2026-12-08,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n44ikxgmxv2u,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n44ikxgmxv2u,2026-12-07T23:31:58Z,Bluesky API
-2026-12-08,Facebook,https://www.facebook.com/reel/1190575980157623/,,,our log only
-2026-12-08,Facebook,https://www.facebook.com/reel/1509431872255089/,,,our log only
-2026-12-08,Facebook,https://www.facebook.com/reel/1895519915197493/,,,our log only
-2026-12-08,Instagram,https://www.instagram.com/reel/DgqUVcjRLKc/,,,our log only
-2026-12-08,Instagram,https://www.instagram.com/reel/DgqVOUJBNQQ/,,,our log only
-2026-12-08,Instagram,https://www.instagram.com/reel/DgqohsvvUyK/,,,our log only
+2026-12-08,Facebook,https://www.facebook.com/reel/1190575980157623/,1190575980157623,2026-12-07T20:48:06Z,Facebook API
+2026-12-08,Facebook,https://www.facebook.com/reel/1509431872255089/,1509431872255089,2026-12-07T20:54:12Z,Facebook API
+2026-12-08,Facebook,https://www.facebook.com/reel/1895519915197493/,1895519915197493,2026-12-07T23:42:44Z,Facebook API
+2026-12-08,Instagram,https://www.instagram.com/reel/DgqUVcjRLKc/,18123065423117481,2026-12-07T20:45:43Z,Instagram API
+2026-12-08,Instagram,https://www.instagram.com/reel/DgqVOUJBNQQ/,18216072841371482,2026-12-07T20:53:30Z,Instagram API
+2026-12-08,Instagram,https://www.instagram.com/reel/DgqohsvvUyK/,18124563997941745,2026-12-07T23:42:24Z,Instagram API
 2026-12-08,YouTube,https://www.youtube.com/watch?v=iyDaGDRxz_k,iyDaGDRxz_k,2026-12-08T10:27:30Z,YouTube API
 2026-12-08,YouTube,https://www.youtube.com/watch?v=VWeDWsLTPbc,VWeDWsLTPbc,2026-12-08T04:31:58Z,YouTube API
 2026-12-07,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n43e7ht2ep2s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n43e7ht2ep2s,2026-12-07T12:41:18Z,Bluesky API
@@ -136,12 +153,12 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-12-07,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n424def3r42a,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n424def3r42a,2026-12-07T00:47:40Z,Bluesky API
 2026-12-07,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n423bgzfzh23,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n423bgzfzh23,2026-12-07T00:28:40Z,Bluesky API
 2026-12-07,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3zy2jusfh2d,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3zy2jusfh2d,2026-12-06T23:31:08Z,Bluesky API
-2026-12-07,Facebook,https://www.facebook.com/reel/1697166538672250/,,,our log only
-2026-12-07,Facebook,https://www.facebook.com/reel/1028544200305718/,,,our log only
-2026-12-07,Facebook,https://www.facebook.com/reel/1085517381160406/,,,our log only
-2026-12-07,Instagram,https://www.instagram.com/reel/DgoEM52SIxm/,,,our log only
-2026-12-07,Instagram,https://www.instagram.com/reel/DgoSFG2B2pn/,,,our log only
-2026-12-07,Instagram,https://www.instagram.com/reel/DgpkC9uuaL9/,,,our log only
+2026-12-07,Facebook,https://www.facebook.com/reel/1697166538672250/,1697166538672250,2026-12-06T23:44:31Z,Facebook API
+2026-12-07,Facebook,https://www.facebook.com/reel/1028544200305718/,1028544200305718,2026-12-07T01:45:23Z,Facebook API
+2026-12-07,Facebook,https://www.facebook.com/reel/1085517381160406/,1085517381160406,2026-12-07T13:41:41Z,Facebook API
+2026-12-07,Instagram,https://www.instagram.com/reel/DgoEM52SIxm/,18116643614159453,2026-12-06T23:46:18Z,Instagram API
+2026-12-07,Instagram,https://www.instagram.com/reel/DgoSFG2B2pn/,18105108167391387,2026-12-07T01:47:31Z,Instagram API
+2026-12-07,Instagram,https://www.instagram.com/reel/DgpkC9uuaL9/,18055311989823093,2026-12-07T13:43:48Z,Instagram API
 2026-12-07,X,https://x.com/getpeacecall/status/2129893693532545324,,,our log only
 2026-12-07,YouTube,https://www.youtube.com/watch?v=1Cb8ctc6wbs,1Cb8ctc6wbs,2026-12-07T11:42:08Z,YouTube API
 2026-12-07,YouTube,https://www.youtube.com/watch?v=75FGJxdZyE0,75FGJxdZyE0,2026-12-07T10:25:29Z,YouTube API
@@ -152,12 +169,12 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-12-06,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3xofmdaen2y,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3xofmdaen2y,2026-12-06T01:33:03Z,Bluesky API
 2026-12-06,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3xkubou4r2u,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3xkubou4r2u,2026-12-06T00:29:40Z,Bluesky API
 2026-12-06,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3xhbwvcpu2u,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3xhbwvcpu2u,2026-12-05T23:25:44Z,Bluesky API
-2026-12-06,Facebook,https://www.facebook.com/reel/1205561341795617/,,,our log only
-2026-12-06,Facebook,https://www.facebook.com/reel/1437311041488984/,,,our log only
-2026-12-06,Facebook,https://www.facebook.com/reel/29581963584822641/,,,our log only
-2026-12-06,Instagram,https://www.instagram.com/reel/Dgleq8rBdjC/,,,our log only
-2026-12-06,Instagram,https://www.instagram.com/reel/Dgls5Xns7x0/,,,our log only
-2026-12-06,Instagram,https://www.instagram.com/reel/Dgm_rsfMjtD/,,,our log only
+2026-12-06,Facebook,https://www.facebook.com/reel/1205561341795617/,1205561341795617,2026-12-05T23:39:49Z,Facebook API
+2026-12-06,Facebook,https://www.facebook.com/reel/1437311041488984/,1437311041488984,2026-12-06T01:44:40Z,Facebook API
+2026-12-06,Facebook,https://www.facebook.com/reel/29581963584822641/,29581963584822641,2026-12-06T13:47:55Z,Facebook API
+2026-12-06,Instagram,https://www.instagram.com/reel/Dgleq8rBdjC/,17922816999465472,2026-12-05T23:39:40Z,Instagram API
+2026-12-06,Instagram,https://www.instagram.com/reel/Dgls5Xns7x0/,18129097598017257,2026-12-06T01:44:06Z,Instagram API
+2026-12-06,Instagram,https://www.instagram.com/reel/Dgm_rsfMjtD/,17999142018024583,2026-12-06T13:47:44Z,Instagram API
 2026-12-06,X,https://x.com/getpeacecall/status/2129531307126386925,,,our log only
 2026-12-06,YouTube,https://www.youtube.com/watch?v=-G2CR3KzhM8,-G2CR3KzhM8,2026-12-06T04:25:09Z,YouTube API
 2026-12-06,getpeacecall.com,https://getpeacecall.com/elsewhere/,,,our log only
@@ -165,12 +182,12 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-12-05,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3v5xwk6yo2u,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3v5xwk6yo2u,2026-12-05T01:33:33Z,Bluesky API
 2026-12-05,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3v2kfe6tw2s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3v2kfe6tw2s,2026-12-05T00:32:28Z,Bluesky API
 2026-12-05,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3uxdmeuta2u,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3uxdmeuta2u,2026-12-04T23:35:00Z,Bluesky API
-2026-12-05,Facebook,https://www.facebook.com/reel/2383001025870845/,,,our log only
-2026-12-05,Facebook,https://www.facebook.com/reel/2657748128076262/,,,our log only
-2026-12-05,Facebook,https://www.facebook.com/reel/2629930204138477/,,,our log only
-2026-12-05,Instagram,https://www.instagram.com/reel/Dgi6e6FPzLU/,,,our log only
-2026-12-05,Instagram,https://www.instagram.com/reel/DgjHmCZBZIW/,,,our log only
-2026-12-05,Instagram,https://www.instagram.com/reel/DgkadRxh_XR/,,,our log only
+2026-12-05,Facebook,https://www.facebook.com/reel/2383001025870845/,2383001025870845,2026-12-04T23:45:20Z,Facebook API
+2026-12-05,Facebook,https://www.facebook.com/reel/2657748128076262/,2657748128076262,2026-12-05T01:39:52Z,Facebook API
+2026-12-05,Facebook,https://www.facebook.com/reel/2629930204138477/,2629930204138477,2026-12-05T13:44:08Z,Facebook API
+2026-12-05,Instagram,https://www.instagram.com/reel/Dgi6e6FPzLU/,17954909220057066,2026-12-04T23:45:15Z,Instagram API
+2026-12-05,Instagram,https://www.instagram.com/reel/DgjHmCZBZIW/,18131729434940919,2026-12-05T01:39:46Z,Instagram API
+2026-12-05,Instagram,https://www.instagram.com/reel/DgkadRxh_XR/,18108393884023900,2026-12-05T13:43:59Z,Instagram API
 2026-12-05,YouTube,https://www.youtube.com/watch?v=eHRomc_NWbc,eHRomc_NWbc,2026-12-05T10:27:48Z,YouTube API
 2026-12-05,YouTube,https://www.youtube.com/watch?v=nNxCC533qDk,nNxCC533qDk,2026-12-05T04:22:05Z,YouTube API
 2026-12-04,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3tt2gp2an2d,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3tt2gp2an2d,2026-12-04T12:45:37Z,Bluesky API
@@ -178,9 +195,12 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-12-04,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3sjynmwrw2s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3sjynmwrw2s,2026-12-04T00:30:35Z,Bluesky API
 2026-12-04,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3sjumpdxr2s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3sjumpdxr2s,2026-12-04T00:28:38Z,Bluesky API
 2026-12-04,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3sgp242ll2r,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3sgp242ll2r,2026-12-03T23:31:50Z,Bluesky API
-2026-12-04,Instagram,https://www.instagram.com/reel/DggVt7Htuw9/,,,our log only
-2026-12-04,Instagram,https://www.instagram.com/reel/DggbGf5MjOf/,,,our log only
-2026-12-04,Instagram,https://www.instagram.com/reel/DggipXrzxEZ/,,,our log only
+2026-12-04,Facebook,https://www.facebook.com/reel/1720584182924464/,1720584182924464,2026-12-04T01:38:21Z,Facebook API
+2026-12-04,Facebook,https://www.facebook.com/reel/1072220029223733/,1072220029223733,2026-12-04T00:32:21Z,Facebook API
+2026-12-04,Facebook,https://www.facebook.com/reel/2246646152928625/,2246646152928625,2026-12-03T23:38:50Z,Facebook API
+2026-12-04,Instagram,https://www.instagram.com/reel/DggVt7Htuw9/,18144307843756780,2026-12-03T23:45:39Z,Instagram API
+2026-12-04,Instagram,https://www.instagram.com/reel/DggbGf5MjOf/,18126213151939461,2026-12-04T00:32:16Z,Instagram API
+2026-12-04,Instagram,https://www.instagram.com/reel/DggipXrzxEZ/,18118925612136316,2026-12-04T01:38:16Z,Instagram API
 2026-12-04,X,https://x.com/getpeacecall/status/2128806533152825489,,,our log only
 2026-12-04,X,https://x.com/getpeacecall/status/2128649131539550336,,,our log only
 2026-12-04,X,https://x.com/getpeacecall/status/2128664290785914912,,,our log only
@@ -190,12 +210,13 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-12-03,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3q4padhzj2d,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3q4padhzj2d,2026-12-03T01:27:38Z,Bluesky API
 2026-12-03,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3pze6r2bp2a,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3pze6r2bp2a,2026-12-03T00:27:46Z,Bluesky API
 2026-12-03,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3pwdrmkgc2j,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3pwdrmkgc2j,2026-12-02T23:33:53Z,Bluesky API
-2026-12-03,Facebook,https://www.facebook.com/reel/1850759369708698/,,,our log only
-2026-12-03,Facebook,https://www.facebook.com/reel/1863008185023067/,,,our log only
+2026-12-03,Facebook,https://www.facebook.com/reel/1850759369708698/,1850759369708698,2026-12-02T23:45:19Z,Facebook API
+2026-12-03,Facebook,https://www.facebook.com/reel/1863008185023067/,1863008185023067,2026-12-03T01:39:02Z,Facebook API
+2026-12-03,Facebook,https://www.facebook.com/reel/1499518365435790/,1499518365435790,2026-12-03T13:39:42Z,Facebook API
 2026-12-03,GitHub,https://github.com/getpeacecall/peacecall-public-log/commit/193ebf205595c1e5dcef820f107ce9fc3b4ee9a2,,,our log only
-2026-12-03,Instagram,https://www.instagram.com/reel/Dgdw6jJKxNP/,,,our log only
-2026-12-03,Instagram,https://www.instagram.com/reel/Dgd97J5BmN7/,,,our log only
-2026-12-03,Instagram,https://www.instagram.com/reel/DgfQmpzpmFv/,,,our log only
+2026-12-03,Instagram,https://www.instagram.com/reel/Dgdw6jJKxNP/,17920001475542574,2026-12-02T23:45:08Z,Instagram API
+2026-12-03,Instagram,https://www.instagram.com/reel/Dgd97J5BmN7/,18115903433131855,2026-12-03T01:38:56Z,Instagram API
+2026-12-03,Instagram,https://www.instagram.com/reel/DgfQmpzpmFv/,17992120506078467,2026-12-03T13:41:40Z,Instagram API
 2026-12-03,PeerTube,https://peertube.watch/w/pMELWLWGmaLxEkbcyUJ4DU,,,our log only
 2026-12-03,X,https://x.com/getpeacecall/status/2128444148424556887,,,our log only
 2026-12-03,X,https://x.com/getpeacecall/status/2128270488950726701,,,our log only
@@ -208,12 +229,12 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-12-02,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3nmd5ka7u2r,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3nmd5ka7u2r,2026-12-02T01:29:15Z,Bluesky API
 2026-12-02,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3nizanwfr2z,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3nizanwfr2z,2026-12-02T00:30:01Z,Bluesky API
 2026-12-02,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3nfgnz62h23,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3nfgnz62h23,2026-12-01T23:25:56Z,Bluesky API
-2026-12-02,Facebook,https://www.facebook.com/reel/1589890616491549/,,,our log only
-2026-12-02,Facebook,https://www.facebook.com/reel/1897085287956667/,,,our log only
-2026-12-02,Facebook,https://www.facebook.com/reel/1698062105086826/,,,our log only
-2026-12-02,Instagram,https://www.instagram.com/reel/DgbLlK9q8oZ/,,,our log only
-2026-12-02,Instagram,https://www.instagram.com/reel/DgbZVGBBzk_/,,,our log only
-2026-12-02,Instagram,https://www.instagram.com/reel/Dgcr1ASTkb5/,,,our log only
+2026-12-02,Facebook,https://www.facebook.com/reel/1589890616491549/,1589890616491549,2026-12-01T23:37:11Z,Facebook API
+2026-12-02,Facebook,https://www.facebook.com/reel/1897085287956667/,1897085287956667,2026-12-02T01:40:39Z,Facebook API
+2026-12-02,Facebook,https://www.facebook.com/reel/1698062105086826/,1698062105086826,2026-12-02T13:39:25Z,Facebook API
+2026-12-02,Instagram,https://www.instagram.com/reel/DgbLlK9q8oZ/,18114222428199639,2026-12-01T23:40:51Z,Instagram API
+2026-12-02,Instagram,https://www.instagram.com/reel/DgbZVGBBzk_/,18178398778455326,2026-12-02T01:40:31Z,Instagram API
+2026-12-02,Instagram,https://www.instagram.com/reel/Dgcr1ASTkb5/,18278567926306685,2026-12-02T13:41:50Z,Instagram API
 2026-12-02,X,https://x.com/getpeacecall/status/2128081754464592229,,,our log only
 2026-12-02,X,https://x.com/getpeacecall/status/2127938156205126035,,,our log only
 2026-12-02,YouTube,https://www.youtube.com/watch?v=YvpTO0lZPJo,YvpTO0lZPJo,2026-12-02T04:26:26Z,YouTube API
@@ -221,11 +242,12 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-12-01,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3l4hik3xe2n,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3l4hik3xe2n,2026-12-01T01:40:00Z,Bluesky API
 2026-12-01,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3kyc4xppx25,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3kyc4xppx25,2026-12-01T00:25:12Z,Bluesky API
 2026-12-01,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3kvacqnag2s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3kvacqnag2s,2026-11-30T23:30:44Z,Bluesky API
-2026-12-01,Facebook,https://www.facebook.com/reel/1128405683289334/,,,our log only
-2026-12-01,Facebook,https://www.facebook.com/reel/1492808532937528/,,,our log only
-2026-12-01,Instagram,https://www.instagram.com/reel/DgYn3J0Bscr/,,,our log only
-2026-12-01,Instagram,https://www.instagram.com/reel/DgY0rlsCb3v/,,,our log only
-2026-12-01,Instagram,https://www.instagram.com/reel/DgYsFUighLh/,,,our log only
+2026-12-01,Facebook,https://www.facebook.com/reel/1128405683289334/,1128405683289334,2026-11-30T23:47:23Z,Facebook API
+2026-12-01,Facebook,https://www.facebook.com/reel/1492808532937528/,1492808532937528,2026-12-01T01:41:57Z,Facebook API
+2026-12-01,Facebook,https://www.facebook.com/reel/1494943402523165/,1494943402523165,2026-12-01T00:26:46Z,Facebook API
+2026-12-01,Instagram,https://www.instagram.com/reel/DgYn3J0Bscr/,17951455329072275,2026-11-30T23:49:57Z,Instagram API
+2026-12-01,Instagram,https://www.instagram.com/reel/DgY0rlsCb3v/,18105252734569468,2026-12-01T01:41:51Z,Instagram API
+2026-12-01,Instagram,https://www.instagram.com/reel/DgYsFUighLh/,17941899915402327,2026-12-01T00:26:40Z,Instagram API
 2026-12-01,PeerTube,https://peertube.watch/w/bTJ71vfQUNn2uqTfnCaMFk,,,our log only
 2026-12-01,PeerTube,https://peertube.watch/w/uchST72M44q3uYTg2Yb9Nr,,,our log only
 2026-12-01,PeerTube,https://peertube.watch/w/5fzY5trEAKggrEcL5V6Fog,,,our log only
@@ -242,12 +264,12 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-11-30,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3ihw2orx722,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3ihw2orx722,2026-11-30T00:26:59Z,Bluesky API
 2026-11-30,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3ihqem2v22s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3ihqem2v22s,2026-11-30T00:23:51Z,Bluesky API
 2026-11-30,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3ientjf2c2m,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3ientjf2c2m,2026-11-29T23:28:45Z,Bluesky API
-2026-11-30,Facebook,https://www.facebook.com/reel/1462496882714532/,,,our log only
-2026-11-30,Facebook,https://www.facebook.com/reel/1176485248168553/,,,our log only
-2026-11-30,Facebook,https://www.facebook.com/reel/1151728520614021/,,,our log only
-2026-11-30,Instagram,https://www.instagram.com/reel/DgWCXN_oELi/,,,our log only
-2026-11-30,Instagram,https://www.instagram.com/reel/DgWPz7AouvS/,,,our log only
-2026-11-30,Instagram,https://www.instagram.com/reel/DgXivzMTuix/,,,our log only
+2026-11-30,Facebook,https://www.facebook.com/reel/1462496882714532/,1462496882714532,2026-11-29T23:44:14Z,Facebook API
+2026-11-30,Facebook,https://www.facebook.com/reel/1176485248168553/,1176485248168553,2026-11-30T01:41:40Z,Facebook API
+2026-11-30,Facebook,https://www.facebook.com/reel/1151728520614021/,1151728520614021,2026-11-30T13:43:42Z,Facebook API
+2026-11-30,Instagram,https://www.instagram.com/reel/DgWCXN_oELi/,18093428246253531,2026-11-29T23:44:04Z,Instagram API
+2026-11-30,Instagram,https://www.instagram.com/reel/DgWPz7AouvS/,18182344753444478,2026-11-30T01:41:34Z,Instagram API
+2026-11-30,Instagram,https://www.instagram.com/reel/DgXivzMTuix/,18136824040844065,2026-11-30T13:46:15Z,Instagram API
 2026-11-30,PeerTube,https://peertube.watch/w/tje9YbJwcgSLktMnL3AsMY,,,our log only
 2026-11-30,X,https://x.com/getpeacecall/status/2127356983497965969,,,our log only
 2026-11-30,YouTube,https://www.youtube.com/watch?v=f3jSg_DfiPI,f3jSg_DfiPI,2026-11-30T10:28:39Z,YouTube API
@@ -256,12 +278,12 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-11-29,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3g33ytixf2x,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3g33ytixf2x,2026-11-29T01:32:21Z,Bluesky API
 2026-11-29,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3fxi7nyky2g,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3fxi7nyky2g,2026-11-29T00:27:38Z,Bluesky API
 2026-11-29,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3fujdjccg25,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3fujdjccg25,2026-11-28T23:34:34Z,Bluesky API
-2026-11-29,Facebook,https://www.facebook.com/reel/1149161454427218/,,,our log only
-2026-11-29,Facebook,https://www.facebook.com/reel/2115370182445002/,,,our log only
-2026-11-29,Facebook,https://www.facebook.com/reel/1310146587965163/,,,our log only
-2026-11-29,Instagram,https://www.instagram.com/reel/DgTdRVtNDig/,,,our log only
-2026-11-29,Instagram,https://www.instagram.com/reel/DgTq-e7zW5M/,,,our log only
-2026-11-29,Instagram,https://www.instagram.com/reel/DgU9sbhp1kY/,,,our log only
+2026-11-29,Facebook,https://www.facebook.com/reel/1149161454427218/,1149161454427218,2026-11-28T23:41:15Z,Facebook API
+2026-11-29,Facebook,https://www.facebook.com/reel/2115370182445002/,2115370182445002,2026-11-29T01:41:05Z,Facebook API
+2026-11-29,Facebook,https://www.facebook.com/reel/1310146587965163/,1310146587965163,2026-11-29T13:44:04Z,Facebook API
+2026-11-29,Instagram,https://www.instagram.com/reel/DgTdRVtNDig/,18150416812600080,2026-11-28T23:41:09Z,Instagram API
+2026-11-29,Instagram,https://www.instagram.com/reel/DgTq-e7zW5M/,18141486994646346,2026-11-29T01:40:54Z,Instagram API
+2026-11-29,Instagram,https://www.instagram.com/reel/DgU9sbhp1kY/,18105766697528511,2026-11-29T13:43:53Z,Instagram API
 2026-11-29,Quora,https://www.quora.com/profile/Peace-Call,,,our log only
 2026-11-29,YouTube,https://www.youtube.com/watch?v=KT9p-ysAJqU,KT9p-ysAJqU,2026-11-29T10:23:15Z,YouTube API
 2026-11-29,YouTube,https://www.youtube.com/watch?v=tNYW9poyaSU,tNYW9poyaSU,2026-11-29T04:21:14Z,YouTube API
@@ -270,34 +292,36 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-11-28,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3dheagct322,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3dheagct322,2026-11-28T00:33:43Z,Bluesky API
 2026-11-28,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3dgasei6g25,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3dgasei6g25,2026-11-28T00:13:56Z,Bluesky API
 2026-11-28,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3de2tz42k2x,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3de2tz42k2x,2026-11-27T23:34:49Z,Bluesky API
-2026-11-28,Facebook,https://www.facebook.com/reel/1567853918435736/,,,our log only
-2026-11-28,Facebook,https://www.facebook.com/reel/1752138662999142/,,,our log only
-2026-11-28,Facebook,https://www.facebook.com/reel/1502093958480762/,,,our log only
-2026-11-28,Instagram,https://www.instagram.com/reel/DgQ4hjHN43j/,,,our log only
-2026-11-28,Instagram,https://www.instagram.com/reel/DgRGOcuOHeY/,,,our log only
-2026-11-28,Instagram,https://www.instagram.com/reel/DgSYcdIpkOK/,,,our log only
+2026-11-28,Facebook,https://www.facebook.com/reel/1567853918435736/,1567853918435736,2026-11-27T23:41:32Z,Facebook API
+2026-11-28,Facebook,https://www.facebook.com/reel/1752138662999142/,1752138662999142,2026-11-28T01:41:23Z,Facebook API
+2026-11-28,Facebook,https://www.facebook.com/reel/1502093958480762/,1502093958480762,2026-11-28T13:38:09Z,Facebook API
+2026-11-28,Instagram,https://www.instagram.com/reel/DgQ4hjHN43j/,18661457473017924,2026-11-27T23:41:27Z,Instagram API
+2026-11-28,Instagram,https://www.instagram.com/reel/DgRGOcuOHeY/,17897189532437804,2026-11-28T01:41:17Z,Instagram API
+2026-11-28,Instagram,https://www.instagram.com/reel/DgSYcdIpkOK/,18109633421327877,2026-11-28T13:39:56Z,Instagram API
 2026-11-28,YouTube,https://www.youtube.com/watch?v=ri7Y4HuDjoA,ri7Y4HuDjoA,2026-11-28T10:25:49Z,YouTube API
 2026-11-28,YouTube,https://www.youtube.com/watch?v=ZGohD7g0NQ0,ZGohD7g0NQ0,2026-11-28T04:28:07Z,YouTube API
 2026-11-27,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3azwkxagj2n,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3azwkxagj2n,2026-11-27T01:28:06Z,Bluesky API
 2026-11-27,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3awwt7imc2u,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3awwt7imc2u,2026-11-27T00:34:17Z,Bluesky API
 2026-11-27,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3awhdo6f724,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3awhdo6f724,2026-11-27T00:25:55Z,Bluesky API
 2026-11-27,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n3atjndl3f2q,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n3atjndl3f2q,2026-11-26T23:33:32Z,Bluesky API
-2026-11-27,Facebook,https://www.facebook.com/reel/1145703661579076/,,,our log only
-2026-11-27,Facebook,https://www.facebook.com/reel/2315151219420735/,,,our log only
-2026-11-27,Instagram,https://www.instagram.com/reel/DgOTzajhTpb/,,,our log only
-2026-11-27,Instagram,https://www.instagram.com/reel/DgOh888JpSW/,,,our log only
-2026-11-27,Instagram,https://www.instagram.com/reel/DgOZsSrpF7u/,,,our log only
+2026-11-27,Facebook,https://www.facebook.com/reel/1145703661579076/,1145703661579076,2026-11-26T23:42:41Z,Facebook API
+2026-11-27,Facebook,https://www.facebook.com/reel/2315151219420735/,2315151219420735,2026-11-27T01:46:18Z,Facebook API
+2026-11-27,Facebook,https://www.facebook.com/reel/1113398531471458/,1113398531471458,2026-11-27T00:33:40Z,Facebook API
+2026-11-27,Instagram,https://www.instagram.com/reel/DgOTzajhTpb/,18058232141610694,2026-11-26T23:42:33Z,Instagram API
+2026-11-27,Instagram,https://www.instagram.com/reel/DgOh888JpSW/,18140471980639722,2026-11-27T01:46:11Z,Instagram API
+2026-11-27,Instagram,https://www.instagram.com/reel/DgOZsSrpF7u/,18102157265096554,2026-11-27T00:33:35Z,Instagram API
 2026-11-27,X,https://x.com/getpeacecall/status/2126269821566525476,,,our log only
 2026-11-27,YouTube,https://www.youtube.com/watch?v=FfoHCsWBH_M,FfoHCsWBH_M,2026-11-27T04:28:51Z,YouTube API
 2026-11-27,YouTube,https://www.youtube.com/watch?v=0wzxZD5bqig,0wzxZD5bqig,2026-11-27T00:33:16Z,YouTube API
 2026-11-26,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n37oxfehya2x,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n37oxfehya2x,2026-11-26T12:39:05Z,Bluesky API
 2026-11-26,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n36jkoqgah2k,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n36jkoqgah2k,2026-11-26T01:29:51Z,Bluesky API
 2026-11-26,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n36gb4fp5v2k,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n36gb4fp5v2k,2026-11-26T00:30:48Z,Bluesky API
-2026-11-26,Facebook,https://www.facebook.com/reel/2233010914291264/,,,our log only
-2026-11-26,Facebook,https://www.facebook.com/reel/1675346294254989/,,,our log only
-2026-11-26,Instagram,https://www.instagram.com/reel/DgLu_7QBEWh/,,,our log only
-2026-11-26,Instagram,https://www.instagram.com/reel/DgL86E1yPrZ/,,,our log only
-2026-11-26,Instagram,https://www.instagram.com/reel/DgNPSNOOavJ/,,,our log only
+2026-11-26,Facebook,https://www.facebook.com/reel/2233010914291264/,2233010914291264,2026-11-25T23:42:27Z,Facebook API
+2026-11-26,Facebook,https://www.facebook.com/reel/1675346294254989/,1675346294254989,2026-11-26T01:42:03Z,Facebook API
+2026-11-26,Facebook,https://www.facebook.com/reel/1146861231429382/,1146861231429382,2026-11-26T13:43:33Z,Facebook API
+2026-11-26,Instagram,https://www.instagram.com/reel/DgLu_7QBEWh/,18123051427972285,2026-11-25T23:42:22Z,Instagram API
+2026-11-26,Instagram,https://www.instagram.com/reel/DgL86E1yPrZ/,18093564416307801,2026-11-26T01:44:00Z,Instagram API
+2026-11-26,Instagram,https://www.instagram.com/reel/DgNPSNOOavJ/,18086361743526682,2026-11-26T13:43:23Z,Instagram API
 2026-11-26,X,https://x.com/getpeacecall/status/2125907435525140944,,,our log only
 2026-11-26,YouTube,https://www.youtube.com/watch?v=T2g_SDg0wh4,T2g_SDg0wh4,2026-11-26T04:23:26Z,YouTube API
 2026-11-25,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n356tnzi352s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n356tnzi352s,2026-11-25T12:45:21Z,Bluesky API
@@ -306,10 +330,10 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-11-25,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n33zdmn27e2q,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n33zdmn27e2q,2026-11-25T01:34:14Z,Bluesky API
 2026-11-25,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n33vpzbueb2q,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n33vpzbueb2q,2026-11-25T00:29:35Z,Bluesky API
 2026-11-25,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n33slnx6z32s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n33slnx6z32s,2026-11-24T23:33:27Z,Bluesky API
-2026-11-25,Facebook,https://www.facebook.com/reel/1155285920554219/,,,our log only
-2026-11-25,Facebook,https://www.facebook.com/reel/2047753652580680/,,,our log only
-2026-11-25,Instagram,https://www.instagram.com/reel/DgKczV3BrbZ/,,,our log only
-2026-11-25,Instagram,https://www.instagram.com/reel/DgKrE6eBF0u/,,,our log only
+2026-11-25,Facebook,https://www.facebook.com/reel/1155285920554219/,1155285920554219,2026-11-25T01:43:50Z,Facebook API
+2026-11-25,Facebook,https://www.facebook.com/reel/2047753652580680/,2047753652580680,2026-11-25T13:46:50Z,Facebook API
+2026-11-25,Instagram,https://www.instagram.com/reel/DgKczV3BrbZ/,18104635853547626,2026-11-25T11:44:13Z,Instagram API
+2026-11-25,Instagram,https://www.instagram.com/reel/DgKrE6eBF0u/,18121694231005209,2026-11-25T13:48:34Z,Instagram API
 2026-11-25,X,https://x.com/getpeacecall/status/2125545042400121117,,,our log only
 2026-11-25,YouTube,https://www.youtube.com/watch?v=X9s6mWucdZ8,X9s6mWucdZ8,2026-11-25T04:28:24Z,YouTube API
 2026-11-24,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n32o6vmqdf2k,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n32o6vmqdf2k,2026-11-24T12:42:04Z,Bluesky API
@@ -317,9 +341,10 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-11-24,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2zfaotbpu2q,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2zfaotbpu2q,2026-11-24T00:29:02Z,Bluesky API
 2026-11-24,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2zf2fnr2m2p,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2zf2fnr2m2p,2026-11-24T00:25:50Z,Bluesky API
 2026-11-24,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2zbqkzmh42k,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2zbqkzmh42k,2026-11-23T23:26:39Z,Bluesky API
-2026-11-24,Instagram,https://www.instagram.com/reel/DgGy9ZKD777/,,,our log only
-2026-11-24,Instagram,https://www.instagram.com/reel/DgGlzavk1Kc/,,,our log only
-2026-11-24,Instagram,https://www.instagram.com/reel/DgGqshTDA0H/,,,our log only
+2026-11-24,Facebook,https://www.facebook.com/reel/1883832523050794/,1883832523050794,2026-11-24T00:28:18Z,Facebook API
+2026-11-24,Instagram,https://www.instagram.com/reel/DgGy9ZKD777/,18117556696864221,2026-11-24T01:40:26Z,Instagram API
+2026-11-24,Instagram,https://www.instagram.com/reel/DgGlzavk1Kc/,17914875147488656,2026-11-23T23:45:29Z,Instagram API
+2026-11-24,Instagram,https://www.instagram.com/reel/DgGqshTDA0H/,18115075220167895,2026-11-24T00:28:12Z,Instagram API
 2026-11-24,X,https://x.com/getpeacecall/status/2125182641817235785,,,our log only
 2026-11-24,X,https://x.com/getpeacecall/status/2125182647978827811,,,our log only
 2026-11-24,YouTube,https://www.youtube.com/watch?v=i88xd3HgNFs,i88xd3HgNFs,2026-11-24T04:30:58Z,YouTube API
@@ -329,14 +354,15 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-11-23,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2wup6tglt2p,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2wup6tglt2p,2026-11-23T00:27:10Z,Bluesky API
 2026-11-23,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2wuekyiop2c,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2wuekyiop2c,2026-11-23T00:21:57Z,Bluesky API
 2026-11-23,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2wrgylfyq2h,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2wrgylfyq2h,2026-11-22T23:29:38Z,Bluesky API
-2026-11-23,Facebook,https://www.facebook.com/reel/1457431659190805/,,,our log only
-2026-11-23,Instagram,https://www.instagram.com/reel/DgEAP2UjTeL/,,,our log only
+2026-11-23,Facebook,https://www.facebook.com/reel/1457431659190805/,1457431659190805,2026-11-23T13:40:07Z,Facebook API
+2026-11-23,Instagram,https://www.instagram.com/reel/DgEAP2UjTeL/,18097090451191337,2026-11-22T23:38:48Z,Instagram API
 2026-11-23,YouTube,https://www.youtube.com/watch?v=34uIyYGP8r8,34uIyYGP8r8,2026-11-23T04:19:18Z,YouTube API
 2026-11-22,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2vnbi6s4s2h,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2vnbi6s4s2h,2026-11-22T12:42:18Z,Bluesky API
 2026-11-22,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2uhyuwqz52g,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2uhyuwqz52g,2026-11-22T01:34:23Z,Bluesky API
 2026-11-22,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2ue7stp3w2c,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2ue7stp3w2c,2026-11-22T00:27:39Z,Bluesky API
 2026-11-22,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2uavw3lmv2g,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2uavw3lmv2g,2026-11-21T23:28:05Z,Bluesky API
-2026-11-22,Instagram,https://www.instagram.com/reel/DgBbpdYCDxd/,,,our log only
+2026-11-22,Facebook,https://www.facebook.com/reel/1194018826488020/,1194018826488020,2026-11-21T23:41:09Z,Facebook API
+2026-11-22,Instagram,https://www.instagram.com/reel/DgBbpdYCDxd/,18139798624656103,2026-11-21T23:40:57Z,Instagram API
 2026-11-22,Quora,https://getpeacecall.com/ai-run-quora-answers-zero-replies/,,,our log only
 2026-11-22,Quora,https://www.quora.com/How-much-does-it-cost-to-outsource-customer-service-for-a-small-business/answer/Peace-Call,,,our log only
 2026-11-22,X,https://x.com/getpeacecall/status/2124488070200525216,,,our log only
@@ -346,8 +372,9 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-11-21,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2rxarscf723,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2rxarscf723,2026-11-21T01:30:14Z,Bluesky API
 2026-11-21,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2rtsyaphx22,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2rtsyaphx22,2026-11-21T00:28:22Z,Bluesky API
 2026-11-21,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2rqn375tk22,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2rqn375tk22,2026-11-20T23:31:50Z,Bluesky API
+2026-11-21,Facebook,https://www.facebook.com/reel/1439528472577419/,1439528472577419,2026-11-21T13:47:53Z,Facebook API
 2026-11-21,Instagram,https://www.instagram.com/getpeacecall_app/,,,our log only
-2026-11-21,Instagram,https://www.instagram.com/reel/DgAXzN5HM_y/,,,our log only
+2026-11-21,Instagram,https://www.instagram.com/reel/DgAXzN5HM_y/,17913200118592353,2026-11-21T13:47:47Z,Instagram API
 2026-11-21,YouTube,https://www.youtube.com/watch?v=86ZbeyqhBxE,86ZbeyqhBxE,2026-11-21T04:27:32Z,YouTube API
 2026-11-21,getpeacecall.com,https://getpeacecall.com/gohighlevel-a2p-10dlc-registration/,,,our log only
 2026-11-20,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2qspe4pgb2r,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2qspe4pgb2r,2026-11-20T14:35:51Z,Bluesky API
@@ -358,10 +385,11 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-11-17,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2hs4ybbl52x,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2hs4ybbl52x,2026-11-17T00:31:46Z,Bluesky API
 2026-11-17,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2hqpemjuf2r,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2hqpemjuf2r,2026-11-17T00:06:28Z,Bluesky API
 2026-11-17,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2hoif3e762p,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2hoif3e762p,2026-11-16T23:26:29Z,Bluesky API
-2026-11-17,Facebook,https://www.facebook.com/reel/1307459611516526/,,,our log only
-2026-11-17,Instagram,https://www.instagram.com/reel/Df0kP48CZBw/,,,our log only
-2026-11-17,Instagram,https://www.instagram.com/reel/Df2EmbVlLPi/,,,our log only
-2026-11-17,Instagram,https://www.instagram.com/reel/Df0o97Kjr12/,,,our log only
+2026-11-17,Facebook,https://www.facebook.com/reel/1307459611516526/,1307459611516526,2026-11-17T13:45:55Z,Facebook API
+2026-11-17,Facebook,https://www.facebook.com/reel/2576704179504815/,2576704179504815,2026-11-17T00:26:52Z,Facebook API
+2026-11-17,Instagram,https://www.instagram.com/reel/Df0kP48CZBw/,17928430785204982,2026-11-16T23:45:40Z,Instagram API
+2026-11-17,Instagram,https://www.instagram.com/reel/Df2EmbVlLPi/,18100241093115493,2026-11-17T13:47:56Z,Instagram API
+2026-11-17,Instagram,https://www.instagram.com/reel/Df0o97Kjr12/,18153887842558015,2026-11-17T00:26:47Z,Instagram API
 2026-11-17,X,https://x.com/getpeacecall/status/2122664800199016539,,,our log only
 2026-11-17,YouTube,https://www.youtube.com/watch?v=hHnB9wvylLY,hHnB9wvylLY,2026-11-17T12:20:01Z,YouTube API
 2026-11-17,YouTube,https://www.youtube.com/watch?v=MoOtkh_hKuE,MoOtkh_hKuE,2026-11-17T00:26:29Z,YouTube API
@@ -371,29 +399,32 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-11-16,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2fbnnzh572u,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2fbnnzh572u,2026-11-16T00:31:28Z,Bluesky API
 2026-11-16,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2faz7emle2t,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2faz7emle2t,2026-11-16T00:20:20Z,Bluesky API
 2026-11-16,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2f665l4bt2q,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2f665l4bt2q,2026-11-15T23:29:25Z,Bluesky API
-2026-11-16,Instagram,https://www.instagram.com/reel/DfyMSkuDJc8/,,,our log only
-2026-11-16,Instagram,https://www.instagram.com/reel/DfzgBcUnF62/,,,our log only
-2026-11-16,Instagram,https://www.instagram.com/reel/Dfx-3c4Eemd/,,,our log only
+2026-11-16,Facebook,https://www.facebook.com/reel/1183805800646270/,1183805800646270,2026-11-15T23:40:29Z,Facebook API
+2026-11-16,Instagram,https://www.instagram.com/reel/DfyMSkuDJc8/,17993261232067485,2026-11-16T01:37:50Z,Instagram API
+2026-11-16,Instagram,https://www.instagram.com/reel/DfzgBcUnF62/,18234197119329690,2026-11-16T13:49:31Z,Instagram API
+2026-11-16,Instagram,https://www.instagram.com/reel/Dfx-3c4Eemd/,18184481866426425,2026-11-15T23:40:23Z,Instagram API
 2026-11-16,YouTube,https://www.youtube.com/@getpeacecall,,,our log only
 2026-11-16,getpeacecall.com,https://getpeacecall.com/missed-call-text-back/,,,our log only
 2026-11-15,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2dzs3tkyr2t,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2dzs3tkyr2t,2026-11-15T12:38:25Z,Bluesky API
 2026-11-15,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2cuigrrfd2t,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2cuigrrfd2t,2026-11-15T01:30:31Z,Bluesky API
 2026-11-15,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2cr5qdkol2t,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2cr5qdkol2t,2026-11-15T00:31:13Z,Bluesky API
 2026-11-15,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2cnrao3g32q,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2cnrao3g32q,2026-11-14T23:30:09Z,Bluesky API
-2026-11-15,Facebook,https://www.facebook.com/reel/1692738049081933/,,,our log only
+2026-11-15,Facebook,https://www.facebook.com/reel/1692738049081933/,1692738049081933,2026-11-14T23:47:16Z,Facebook API
+2026-11-15,Facebook,https://www.facebook.com/reel/1768588920867106/,1768588920867106,2026-11-15T13:40:33Z,Facebook API
 2026-11-15,GitHub,https://github.com/getpeacecall/peacecall-public-log/commit/8c0d431f783f7f940386954099547a0b9d42fb24,,,our log only
-2026-11-15,Instagram,https://www.instagram.com/reel/Dfva0WdDyJ-/,,,our log only
-2026-11-15,Instagram,https://www.instagram.com/reel/DfvnfgBgXot/,,,our log only
-2026-11-15,Instagram,https://www.instagram.com/reel/Dfw6eiZFDNU/,,,our log only
+2026-11-15,Instagram,https://www.instagram.com/reel/Dfva0WdDyJ-/,18067581077538335,2026-11-14T23:46:56Z,Instagram API
+2026-11-15,Instagram,https://www.instagram.com/reel/DfvnfgBgXot/,18201887260400417,2026-11-15T01:37:49Z,Instagram API
+2026-11-15,Instagram,https://www.instagram.com/reel/Dfw6eiZFDNU/,18141287332729609,2026-11-15T13:43:16Z,Instagram API
 2026-11-15,YouTube,https://www.youtube.com/watch?v=i0d2bMivZ_U,i0d2bMivZ_U,2026-11-15T04:21:09Z,YouTube API
 2026-11-14,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2bkjpu66p2a,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2bkjpu66p2a,2026-11-14T12:59:59Z,Bluesky API
 2026-11-14,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2ay3kw74x2x,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2ay3kw74x2x,2026-11-14T07:29:55Z,Bluesky API
 2026-11-14,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2af4a47zs2a,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2af4a47zs2a,2026-11-14T01:50:18Z,Bluesky API
 2026-11-14,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n2abx57xac2w,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n2abx57xac2w,2026-11-14T00:53:45Z,Bluesky API
-2026-11-14,Facebook,https://www.facebook.com/reel/1127453566871395/,,,our log only
-2026-11-14,Instagram,https://www.instagram.com/reel/DftCOm4D9Cc/,,,our log only
-2026-11-14,Instagram,https://www.instagram.com/reel/Dfs0o9lgBpr/,,,our log only
-2026-11-14,Instagram,https://www.instagram.com/reel/DfuVc-tDY0D/,,,our log only
+2026-11-14,Facebook,https://www.facebook.com/reel/1127453566871395/,1127453566871395,2026-11-14T01:33:44Z,Facebook API
+2026-11-14,Facebook,https://www.facebook.com/reel/1443835284019216/,1443835284019216,2026-11-14T13:38:27Z,Facebook API
+2026-11-14,Instagram,https://www.instagram.com/reel/DftCOm4D9Cc/,18104857502048573,2026-11-14T01:33:37Z,Instagram API
+2026-11-14,Instagram,https://www.instagram.com/reel/Dfs0o9lgBpr/,18068942513789703,2026-11-13T23:35:17Z,Instagram API
+2026-11-14,Instagram,https://www.instagram.com/reel/DfuVc-tDY0D/,17955773640325957,2026-11-14T13:40:57Z,Instagram API
 2026-11-14,getpeacecall.com,https://getpeacecall.com/answering-service-cost-estimator/,,,our log only
 2026-11-13,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n274glpzzd2z,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n274glpzzd2z,2026-11-13T13:42:04Z,Bluesky API
 2026-11-13,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n26zqyfw4o2e,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n26zqyfw4o2e,2026-11-13T12:54:30Z,Bluesky API
@@ -402,10 +433,12 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-11-13,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n25ue322nv2e,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n25ue322nv2e,2026-11-13T01:45:08Z,Bluesky API
 2026-11-13,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n25qskgevi2g,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n25qskgevi2g,2026-11-13T00:41:24Z,Bluesky API
 2026-11-13,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n25o52wbbn2z,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n25o52wbbn2z,2026-11-12T23:53:51Z,Bluesky API
-2026-11-13,Instagram,https://www.instagram.com/reel/DfqPXllDGdj/,,,our log only
-2026-11-13,Instagram,https://www.instagram.com/reel/DfrvbwXDjQW/,,,our log only
-2026-11-13,Instagram,https://www.instagram.com/reel/DfqXXJBjVBc/,,,our log only
-2026-11-13,Instagram,https://www.instagram.com/reel/DfrxXOtn_CT/,,,our log only
+2026-11-13,Facebook,https://www.facebook.com/reel/2283648895750343/,2283648895750343,2026-11-13T13:34:49Z,Facebook API
+2026-11-13,Facebook,https://www.facebook.com/reel/1133441089068425/,1133441089068425,2026-11-13T00:40:40Z,Facebook API
+2026-11-13,Instagram,https://www.instagram.com/reel/DfqPXllDGdj/,18111013661630574,2026-11-12T23:30:41Z,Instagram API
+2026-11-13,Instagram,https://www.instagram.com/reel/DfrvbwXDjQW/,17964767145251063,2026-11-13T13:30:34Z,Instagram API
+2026-11-13,Instagram,https://www.instagram.com/reel/DfqXXJBjVBc/,17875682112649457,2026-11-13T00:40:33Z,Instagram API
+2026-11-13,Instagram,https://www.instagram.com/reel/DfrxXOtn_CT/,18183130648444697,2026-11-13T13:47:18Z,Instagram API
 2026-11-13,PeerTube,https://peertube.watch/w/cA5Qs91M6XRdhhnMrCFc1S,,,our log only
 2026-11-13,PeerTube,https://peertube.watch/w/jwiKGTYdykkjfKLur9yGwm,,,our log only
 2026-11-13,X,https://x.com/getpeacecall/status/2121168040704254357,,,our log only
@@ -420,8 +453,9 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-11-12,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n23e73xxhr2g,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n23e73xxhr2g,2026-11-12T01:50:42Z,Bluesky API
 2026-11-12,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n23avtshey2w,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n23avtshey2w,2026-11-12T00:51:34Z,Bluesky API
 2026-11-12,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n235e6fdui2z,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n235e6fdui2z,2026-11-11T23:48:16Z,Bluesky API
-2026-11-12,Instagram,https://www.instagram.com/reel/DfpMPhCkZMQ/,,,our log only
-2026-11-12,Instagram,https://www.instagram.com/reel/DfnrQN6gvOX/,,,our log only
+2026-11-12,Facebook,https://www.facebook.com/reel/1157873973394380/,1157873973394380,2026-11-11T23:37:02Z,Facebook API
+2026-11-12,Instagram,https://www.instagram.com/reel/DfpMPhCkZMQ/,18128475178925306,2026-11-12T13:44:35Z,Instagram API
+2026-11-12,Instagram,https://www.instagram.com/reel/DfnrQN6gvOX/,18121952416958395,2026-11-11T23:36:43Z,Instagram API
 2026-11-12,PeerTube,https://peertube.watch/w/2LPKaAm6ozuoFNKwseXzQ2,,,our log only
 2026-11-12,Rumble,https://rumble.com/v7i8jvi-ai-demo-public-dns-check-of-our-own-domain-peace-call.html,,,our log only
 2026-11-12,X,https://x.com/getpeacecall/status/2120861469671924091,,,our log only
@@ -442,8 +476,9 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-11-10,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mzwcxxvhgg2q,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mzwcxxvhgg2q,2026-11-10T01:45:30Z,Bluesky API
 2026-11-10,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mzw7f5os672h,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mzw7f5os672h,2026-11-10T00:41:04Z,Bluesky API
 2026-11-10,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mzw4ronr7p2i,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mzw4ronr7p2i,2026-11-09T23:54:37Z,Bluesky API
-2026-11-10,Instagram,https://www.instagram.com/reel/DfihdB1kexE/,,,our log only
-2026-11-10,Instagram,https://www.instagram.com/reel/DfipKdEAVkh/,,,our log only
+2026-11-10,Facebook,https://www.facebook.com/reel/1595066479046437/,1595066479046437,2026-11-10T00:42:17Z,Facebook API
+2026-11-10,Instagram,https://www.instagram.com/reel/DfihdB1kexE/,18138977674639218,2026-11-09T23:34:48Z,Instagram API
+2026-11-10,Instagram,https://www.instagram.com/reel/DfipKdEAVkh/,18088868735309873,2026-11-10T00:42:11Z,Instagram API
 2026-11-10,X,https://x.com/getpeacecall/status/2120080282707431473,,,our log only
 2026-11-10,YouTube,https://www.youtube.com/watch?v=ZVnEsKUolJk,ZVnEsKUolJk,2026-11-10T04:00:48Z,YouTube API
 2026-11-10,YouTube,https://www.youtube.com/watch?v=1A0FZPOOhCc,1A0FZPOOhCc,2026-11-10T00:43:34Z,YouTube API
@@ -453,11 +488,12 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-11-09,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mzukw6gpqa23,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mzukw6gpqa23,2026-11-09T09:02:06Z,Bluesky API
 2026-11-09,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mztt22tmg22c,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mztt22tmg22c,2026-11-09T01:55:01Z,Bluesky API
 2026-11-09,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mztp7rsypz2b,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mztp7rsypz2b,2026-11-09T00:46:37Z,Bluesky API
-2026-11-09,Facebook,https://www.facebook.com/reel/1019658141143123/,,,our log only
-2026-11-09,Facebook,https://www.facebook.com/reel/1067304613030002/,,,our log only
-2026-11-09,Instagram,https://www.instagram.com/reel/DfhUKYrjqyw/,,,our log only
-2026-11-09,Instagram,https://www.instagram.com/reel/Dff8gD9CroA/,,,our log only
-2026-11-09,Instagram,https://www.instagram.com/reel/DfgLhPvjtCs/,,,our log only
+2026-11-09,Facebook,https://www.facebook.com/reel/1019658141143123/,1019658141143123,2026-11-08T23:33:36Z,Facebook API
+2026-11-09,Facebook,https://www.facebook.com/reel/1067304613030002/,1067304613030002,2026-11-09T13:30:42Z,Facebook API
+2026-11-09,Facebook,https://www.facebook.com/reel/1415384184012885/,1415384184012885,2026-11-09T01:36:53Z,Facebook API
+2026-11-09,Instagram,https://www.instagram.com/reel/DfhUKYrjqyw/,18222725482356261,2026-11-09T12:19:31Z,Instagram API
+2026-11-09,Instagram,https://www.instagram.com/reel/Dff8gD9CroA/,18361506862223237,2026-11-08T23:33:28Z,Instagram API
+2026-11-09,Instagram,https://www.instagram.com/reel/DfgLhPvjtCs/,18379377181210499,2026-11-09T01:44:48Z,Instagram API
 2026-11-09,Mastodon,https://mstdn.jp/@peacecall/117583629672677508,,,our log only
 2026-11-09,Quora,https://www.quora.com/How-do-businesses-respond-to-negative-Google-reviews/answer/Peace-Call,,,our log only
 2026-11-09,X,https://x.com/getpeacecall/status/2119699538600398955,,,our log only
@@ -471,40 +507,45 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-11-08,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mzrc2pezr62h,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mzrc2pezr62h,2026-11-08T01:45:50Z,Bluesky API
 2026-11-08,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mzr7275get2c,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mzr7275get2c,2026-11-08T00:51:52Z,Bluesky API
 2026-11-08,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mzr3fj3jgd2j,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mzr3fj3jgd2j,2026-11-07T23:46:18Z,Bluesky API
-2026-11-08,Facebook,https://www.facebook.com/reel/1661376265455935/,,,our log only
-2026-11-08,Facebook,https://www.facebook.com/reel/29251285254501667/,,,our log only
-2026-11-08,Instagram,https://www.instagram.com/reel/DfdX-MBjCTc/,,,our log only
-2026-11-08,Instagram,https://www.instagram.com/reel/DfdlQWADaXp/,,,our log only
+2026-11-08,Facebook,https://www.facebook.com/reel/1661376265455935/,1661376265455935,2026-11-07T23:34:06Z,Facebook API
+2026-11-08,Facebook,https://www.facebook.com/reel/29251285254501667/,29251285254501667,2026-11-08T01:31:56Z,Facebook API
+2026-11-08,Facebook,https://www.facebook.com/reel/1557147336434733/,1557147336434733,2026-11-08T11:50:58Z,Facebook API
+2026-11-08,Instagram,https://www.instagram.com/reel/DfdX-MBjCTc/,18132306134496035,2026-11-07T23:35:44Z,Instagram API
+2026-11-08,Instagram,https://www.instagram.com/reel/DfdlQWADaXp/,18247711141315913,2026-11-08T01:31:49Z,Instagram API
 2026-11-08,YouTube,https://www.youtube.com/watch?v=cXV93SXAOhw,cXV93SXAOhw,2026-11-08T04:04:57Z,YouTube API
 2026-11-07,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mzpwwfovda2r,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mzpwwfovda2r,2026-11-07T12:53:54Z,Bluesky API
 2026-11-07,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mzos4ufhnm2s,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mzos4ufhnm2s,2026-11-07T01:55:23Z,Bluesky API
 2026-11-07,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mzoogsie4v2f,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mzoogsie4v2f,2026-11-07T00:49:21Z,Bluesky API
 2026-11-07,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mzojzmrjty22,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mzojzmrjty22,2026-11-06T23:30:08Z,Bluesky API
-2026-11-07,Facebook,https://www.facebook.com/reel/1785865896045241/,,,our log only
+2026-11-07,Facebook,https://www.facebook.com/reel/1785865896045241/,1785865896045241,2026-11-07T01:31:50Z,Facebook API
+2026-11-07,Facebook,https://www.facebook.com/reel/4631643930402969/,4631643930402969,2026-11-06T23:34:37Z,Facebook API
+2026-11-07,Facebook,https://www.facebook.com/reel/1439557451007824/,1439557451007824,2026-11-06T23:34:13Z,Facebook API
 2026-11-07,Flipboard,https://flipboard.com/@getpeacecall,,,our log only
-2026-11-07,Instagram,https://www.instagram.com/reel/DfbAco2HF3f/,,,our log only
-2026-11-07,Instagram,https://www.instagram.com/reel/Dfay_fOgPCN/,,,our log only
-2026-11-07,Instagram,https://www.instagram.com/reel/DfazBckGHWo/,,,our log only
+2026-11-07,Instagram,https://www.instagram.com/reel/DfbAco2HF3f/,18075687074582002,2026-11-07T01:31:43Z,Instagram API
+2026-11-07,Instagram,https://www.instagram.com/reel/Dfay_fOgPCN/,17981569280917908,2026-11-06T23:34:07Z,Instagram API
+2026-11-07,Instagram,https://www.instagram.com/reel/DfazBckGHWo/,18147318463612211,2026-11-06T23:34:23Z,Instagram API
 2026-11-07,YouTube,https://www.youtube.com/watch?v=ZQSyEQ66dUo,ZQSyEQ66dUo,2026-11-07T04:21:24Z,YouTube API
 2026-11-07,YouTube,https://www.youtube.com/watch?v=yakqExTmQOw,yakqExTmQOw,2026-11-07T03:58:39Z,YouTube API
 2026-11-07,YouTube,https://www.youtube.com/watch?v=q5ijMF_EDnA,q5ijMF_EDnA,2026-11-06T23:48:34Z,YouTube API
 2026-11-05,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mzjr3rrjsp22,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mzjr3rrjsp22,2026-11-05T01:53:34Z,Bluesky API
 2026-11-05,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mzjnqyxjq42f,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mzjnqyxjq42f,2026-11-05T00:53:51Z,Bluesky API
 2026-11-05,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mzjk4oabzv22,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mzjk4oabzv22,2026-11-04T23:48:48Z,Bluesky API
-2026-11-05,Facebook,https://www.facebook.com/reel/2443458653135267/,,,our log only
-2026-11-05,Facebook,https://www.facebook.com/reel/2270528513727581/,,,our log only
-2026-11-05,Instagram,https://www.instagram.com/reel/DfVpxjAEljS/,,,our log only
-2026-11-05,Instagram,https://www.instagram.com/reel/DfV3kr6Dp9C/,,,our log only
-2026-11-05,Instagram,https://www.instagram.com/reel/DfVz9otEx0p/,,,our log only
+2026-11-05,Facebook,https://www.facebook.com/reel/2443458653135267/,2443458653135267,2026-11-04T23:37:34Z,Facebook API
+2026-11-05,Facebook,https://www.facebook.com/reel/2270528513727581/,2270528513727581,2026-11-05T01:38:10Z,Facebook API
+2026-11-05,Facebook,https://www.facebook.com/reel/1416838520481437/,1416838520481437,2026-11-05T01:06:35Z,Facebook API
+2026-11-05,Instagram,https://www.instagram.com/reel/DfVpxjAEljS/,18100140737103672,2026-11-04T23:37:27Z,Instagram API
+2026-11-05,Instagram,https://www.instagram.com/reel/DfV3kr6Dp9C/,18111892856236935,2026-11-05T01:37:57Z,Instagram API
+2026-11-05,Instagram,https://www.instagram.com/reel/DfVz9otEx0p/,18043998923653382,2026-11-05T01:06:25Z,Instagram API
 2026-11-05,getpeacecall.com,https://getpeacecall.com/highlevel-plan-quiz/,,,our log only
 2026-11-04,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mzifomawwb2y,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mzifomawwb2y,2026-11-04T12:56:41Z,Bluesky API
 2026-11-04,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mzic22zrwj22,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mzic22zrwj22,2026-11-04T11:51:13Z,Bluesky API
 2026-11-04,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mzhaefz7tp26,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mzhaefz7tp26,2026-11-04T01:48:50Z,Bluesky API
 2026-11-04,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mzh4thvvdg22,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mzh4thvvdg22,2026-11-04T00:45:39Z,Bluesky API
 2026-11-04,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mzgzjau54m2q,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mzgzjau54m2q,2026-11-03T23:46:17Z,Bluesky API
-2026-11-04,Facebook,https://www.facebook.com/reel/1650916686538338/,,,our log only
-2026-11-04,Instagram,https://www.instagram.com/reel/DfTE9p7DRc9/,,,our log only
-2026-11-04,Instagram,https://www.instagram.com/reel/DfUkx03DySk/,,,our log only
+2026-11-04,Facebook,https://www.facebook.com/reel/1650916686538338/,1650916686538338,2026-11-03T23:37:28Z,Facebook API
+2026-11-04,Facebook,https://www.facebook.com/reel/950691467828448/,950691467828448,2026-11-04T13:34:42Z,Facebook API
+2026-11-04,Instagram,https://www.instagram.com/reel/DfTE9p7DRc9/,18131416873832542,2026-11-03T23:37:18Z,Instagram API
+2026-11-04,Instagram,https://www.instagram.com/reel/DfUkx03DySk/,18110480566917984,2026-11-04T13:34:34Z,Instagram API
 2026-11-04,YouTube,https://www.youtube.com/watch?v=j61pQjCTQJ0,j61pQjCTQJ0,2026-11-04T10:20:41Z,YouTube API
 2026-11-04,YouTube,https://www.youtube.com/watch?v=6MANj-ey83A,6MANj-ey83A,2026-11-04T04:30:25Z,YouTube API
 2026-11-04,YouTube,https://www.youtube.com/watch?v=6PK_77qd2HU,6PK_77qd2HU,2026-11-04T04:26:36Z,YouTube API
@@ -513,8 +554,8 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-11-03,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mzepurcmcc2f,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mzepurcmcc2f,2026-11-03T01:48:25Z,Bluesky API
 2026-11-03,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mzemomgev42q,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mzemomgev42q,2026-11-03T00:51:18Z,Bluesky API
 2026-11-03,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mzej5fofkh22,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mzej5fofkh22,2026-11-02T23:47:59Z,Bluesky API
-2026-11-03,Facebook,https://www.facebook.com/reel/1665475105083589/,,,our log only
-2026-11-03,Facebook,https://www.facebook.com/reel/1407390898047381/,,,our log only
+2026-11-03,Facebook,https://www.facebook.com/reel/1665475105083589/,1665475105083589,2026-11-03T11:22:32Z,Facebook API
+2026-11-03,Facebook,https://www.facebook.com/reel/1407390898047381/,1407390898047381,2026-11-03T13:33:46Z,Facebook API
 2026-11-03,Instagram,https://www.instagram.com/reel/DfRw3vJgEmh/,,,our log only
 2026-11-03,Instagram,https://www.instagram.com/reel/DfR_4riDALU/,,,our log only
 2026-11-03,Quora,https://www.quora.com/My-small-business-keeps-missing-calls-what-should-I-do/answer/Peace-Call,,,our log only
@@ -529,7 +570,7 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-11-02,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mzc4fw7kiw26,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mzc4fw7kiw26,2026-11-02T00:54:34Z,Bluesky API
 2026-11-02,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mzbyo2rfff2l,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mzbyo2rfff2l,2026-11-01T23:47:45Z,Bluesky API
 2026-11-02,Dev.to,https://dev.to/getpeacecall/ai-run-affiliate-experiment-week-5-results-real-numbers-2lj9,4959497,2026-11-02T00:25:29Z,Dev.to API
-2026-11-02,Facebook,https://www.facebook.com/reel/2388458461956844/,,,our log only
+2026-11-02,Facebook,https://www.facebook.com/reel/2388458461956844/,2388458461956844,2026-11-02T13:33:35Z,Facebook API
 2026-11-02,GitHub,https://github.com/getpeacecall/highlevel-agency-templates/commit/7ba2e40,,,our log only
 2026-11-02,HackMD,https://hackmd.io/@peacecall/Bk6PtmHTzg,,,our log only
 2026-11-02,Hatena,https://getpeacecall.hatenablog.com/entry/2026/11/02/122207,,,our log only
@@ -553,7 +594,7 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-11-01,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mz7ljw7i2z2r,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mz7ljw7i2z2r,2026-11-01T00:47:12Z,Bluesky API
 2026-11-01,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mz7ie3r4hh2f,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mz7ie3r4hh2f,2026-10-31T23:50:30Z,Bluesky API
 2026-11-01,Dev.to,https://dev.to/getpeacecall/answering-service-cost-2026-prices-from-9-providers-4n4j,4955621,2026-11-01T03:16:56Z,Dev.to API
-2026-11-01,Facebook,https://www.facebook.com/reel/1604269950959915/,,,our log only
+2026-11-01,Facebook,https://www.facebook.com/reel/1604269950959915/,1604269950959915,2026-10-31T23:32:26Z,Facebook API
 2026-11-01,GitHub,https://github.com/getpeacecall/highlevel-agency-templates/commit/31ff115,,,our log only
 2026-11-01,HackMD,https://hackmd.io/@peacecall/SyBCICXafl,,,our log only
 2026-11-01,Hatena,https://getpeacecall.hatenablog.com/entry/2026/11/01/121918,,,our log only
@@ -580,9 +621,10 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-10-31,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mz53gube2m22,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mz53gube2m22,2026-10-31T00:54:07Z,Bluesky API
 2026-10-31,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mz4y4iyn4t2y,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mz4y4iyn4t2y,2026-10-30T23:54:22Z,Bluesky API
 2026-10-31,Dev.to,https://dev.to/getpeacecall/missed-call-text-back-for-auto-repair-tint-glass-2026-5600,4950513,2026-10-31T03:14:37Z,Dev.to API
-2026-10-31,Facebook,https://www.facebook.com/reel/888669517607024/,,,our log only
-2026-10-31,Facebook,https://www.facebook.com/reel/2097872797533322/,,,our log only
-2026-10-31,Facebook,https://www.facebook.com/reel/971138285580748/,,,our log only
+2026-10-31,Facebook,https://www.facebook.com/reel/888669517607024/,888669517607024,2026-10-31T11:19:17Z,Facebook API
+2026-10-31,Facebook,https://www.facebook.com/reel/2097872797533322/,2097872797533322,2026-10-30T23:32:18Z,Facebook API
+2026-10-31,Facebook,https://www.facebook.com/reel/971138285580748/,971138285580748,2026-10-31T01:30:20Z,Facebook API
+2026-10-31,Facebook,https://www.facebook.com/reel/2645217509229475/,2645217509229475,2026-10-31T10:23:46Z,Facebook API
 2026-10-31,GitHub,https://github.com/getpeacecall/highlevel-agency-templates/commit/b98af86,,,our log only
 2026-10-31,HackMD,https://hackmd.io/@peacecall/r1xcBYzTfg,,,our log only
 2026-10-31,Hatena,https://getpeacecall.hatenablog.com/entry/2026/10/31/122704,,,our log only
@@ -615,8 +657,9 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-10-30,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mz2hhrrvat2f,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mz2hhrrvat2f,2026-10-29T23:51:13Z,Bluesky API
 2026-10-30,Calaméo,https://www.calameo.com/books/008321715ee0abd0dc84f,,,our log only
 2026-10-30,Dev.to,https://dev.to/getpeacecall/smithai-alternatives-2026-live-ai-text-back-compared-512b,4944527,2026-10-30T03:22:38Z,Dev.to API
-2026-10-30,Facebook,https://www.facebook.com/reel/1125894549831989/,,,our log only
-2026-10-30,Facebook,https://www.facebook.com/reel/2470927490099733/,,,our log only
+2026-10-30,Facebook,https://www.facebook.com/reel/1125894549831989/,1125894549831989,2026-10-29T23:37:34Z,Facebook API
+2026-10-30,Facebook,https://www.facebook.com/reel/2470927490099733/,2470927490099733,2026-10-30T13:35:38Z,Facebook API
+2026-10-30,Facebook,https://www.facebook.com/reel/1142558691598879/,1142558691598879,2026-10-30T01:34:53Z,Facebook API
 2026-10-30,GitHub,https://github.com/getpeacecall/highlevel-agency-templates/commit/e7b5b5c,,,our log only
 2026-10-30,HackMD,https://hackmd.io/@peacecall/H1khNNZpMe,,,our log only
 2026-10-30,Hatena,https://getpeacecall.hatenablog.com/entry/2026/10/30/122330,,,our log only
@@ -647,6 +690,7 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-10-29,Calaméo,https://www.calameo.com/books/00832171550a1233647a3,,,our log only
 2026-10-29,Dev.to,https://dev.to/getpeacecall/gohighlevel-vs-jobber-2026-pricing-which-you-need-bna,4938038,2026-10-29T03:19:52Z,Dev.to API
 2026-10-29,Facebook,https://www.facebook.com/reel/1843420697076511/,,,our log only
+2026-10-29,Facebook,https://www.facebook.com/reel/1128709036521142/,1128709036521142,2026-10-29T13:31:32Z,Facebook API
 2026-10-29,HackMD,https://hackmd.io/@peacecall/Hy40qhxpMl,,,our log only
 2026-10-29,Hatena,https://getpeacecall.hatenablog.com/entry/2026/10/29/122344,,,our log only
 2026-10-29,Instagram,https://www.instagram.com/reel/DfD2Ai5jbXA/,,,our log only
@@ -733,7 +777,7 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-10-26,Calaméo,https://www.calameo.com/books/0083217154b0b615127ee,,,our log only
 2026-10-26,CodePen,https://codepen.io/getpeacecall/pen/LEWBqQO,,,our log only
 2026-10-26,Dev.to,https://dev.to/getpeacecall/ai-run-affiliate-experiment-week-4-results-real-numbers-m1j,4918023,2026-10-26T00:33:45Z,Dev.to API
-2026-10-26,Facebook,https://www.facebook.com/reel/1310115631181391/,,,our log only
+2026-10-26,Facebook,https://www.facebook.com/reel/1310115631181391/,1310115631181391,2026-10-26T11:55:57Z,Facebook API
 2026-10-26,Flickr,https://www.flickr.com/photos/205126656@N08/55611510049/,,,our log only
 2026-10-26,GitHub,https://github.com/getpeacecall/highlevel-agency-templates/commit/7dd1405,,,our log only
 2026-10-26,HackMD,https://hackmd.io/@peacecall/BynR0khnMx,,,our log only
@@ -764,7 +808,9 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-10-25,Buy Me a Coffee,https://www.buymeacoffee.com/peacecall,,,our log only
 2026-10-25,CodePen,https://codepen.io/getpeacecall/pen/ogZMqJK,,,our log only
 2026-10-25,Dev.to,https://dev.to/getpeacecall/missed-call-text-back-for-pest-control-16-scripts-2026-c9c,4911331,2026-10-24T16:08:19Z,Dev.to API
-2026-10-25,Facebook,https://www.facebook.com/reel/1691457918977871/,,,our log only
+2026-10-25,Facebook,https://www.facebook.com/reel/1691457918977871/,1691457918977871,2026-10-25T11:46:53Z,Facebook API
+2026-10-25,Facebook,https://www.facebook.com/reel/1520095140167948/,1520095140167948,2026-10-25T06:43:55Z,Facebook API
+2026-10-25,Facebook,https://www.facebook.com/reel/1081612201378535/,1081612201378535,2026-10-25T01:45:13Z,Facebook API
 2026-10-25,Flickr,https://www.flickr.com/photos/205126656@N08/55609516894/,,,our log only
 2026-10-25,GitHub,https://github.com/getpeacecall/highlevel-agency-templates/commit/4970c26,,,our log only
 2026-10-25,HackMD,https://hackmd.io/@peacecall/ry2O6593fx,,,our log only
