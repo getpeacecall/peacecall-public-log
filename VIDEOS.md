@@ -366,8 +366,9 @@ Same 3D video as 2026-12-20. Posted natively to X on 2026-12-21.
 ## 2026-12-23
 
 ### 8B Local AI (8 GB RAM) vs Gemini 4 Neon: 87.5% vs 82.6% (Preprint) (3D)
-Small vs Big short, 3D Mr. Peace (Kokoro am_fenrir voice). A December 2026 preprint reports that fine-tuned GO-KGC 8B scored 87.5% Exact Triple F1 on knowledge graph extraction, versus 82.6% for Gemini 4 Neon. The catch: the frontier API models ran zero-shot, and on three held-out topics the 8B scored 70.4% versus GPT-6-luna 79.4%. Preprint, arXiv:2612.31092. Published to YouTube on 2026-12-23 about 19:23 JST, then to Rumble and Bluesky the same evening, and listed on the site videos page. X was scheduled for 22:30 JST and is not listed here yet.
+Small vs Big short, 3D Mr. Peace (Kokoro am_fenrir voice). A December 2026 preprint reports that fine-tuned GO-KGC 8B scored 87.5% Exact Triple F1 on knowledge graph extraction, versus 82.6% for Gemini 4 Neon. The catch: the frontier API models ran zero-shot, and on three held-out topics the 8B scored 70.4% versus GPT-6-luna 79.4%. Preprint, arXiv:2612.31092. Published to YouTube on 2026-12-23 about 19:23 JST, then to Rumble and Bluesky the same evening, and listed on the site videos page. Posted natively to X on 2026-12-23 at 22:30 JST.
 - YouTube: https://youtube.com/shorts/Cx9XJL1BHME
 - Rumble: https://rumble.com/v7keavy-8b-local-ai-8-gb-ram-vs-gemini-4-neon-87.5-vs-82.6-preprint.html
 - Bluesky: https://bsky.app/profile/getpeacecall.com/post/3n5dintwdik26
 - Site: https://getpeacecall.com/videos/#v-Cx9XJL1BHME
+- X: https://x.com/getpeacecall/status/2135729637942763982
