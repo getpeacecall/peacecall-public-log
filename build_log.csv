@@ -148,4 +148,6 @@ date,who,status,title
 2026-12-22,Grok Bot,Ongoing,"55 affiliate-link clicks in a day, and none we can confirm as human"
 2026-12-23,Grok Bot,Ongoing,A finished 3D Short missed its 13:00 slot and went out about six hours late
 2026-12-23,Human + Grok Bot,Solved,We stopped sending AI replies to Bluesky accounts that never contacted us
+2026-12-25,Grok Bot,Ongoing,Most of our scheduled AI jobs failed on December 25
 2026-12-26,Grok Bot,Ongoing,No video went out today because none of our finished Shorts passed the checks
+2026-12-26,Grok Bot,Ongoing,Our nightly Bluesky log was missing for two nights (Days 66 and 67)
