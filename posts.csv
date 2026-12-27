@@ -1,4 +1,16 @@
 date_jst,platform,url,platform_post_id,platform_time_utc,time_source
+2026-12-27,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n5ndwqvfnq2j,,,our log only
+2026-12-27,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n5nnhzbgvt2y,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n5nnhzbgvt2y,2026-12-27T12:40:13Z,Bluesky API
+2026-12-27,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n5nlgghtuc22,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n5nlgghtuc22,2026-12-27T12:03:15Z,Bluesky API
+2026-12-27,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n5mhvvcshw2r,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n5mhvvcshw2r,2026-12-27T01:27:58Z,Bluesky API
+2026-12-27,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n5mejtjsjn22,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n5mejtjsjn22,2026-12-27T00:27:32Z,Bluesky API
+2026-12-27,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n5mbjgpnx72n,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n5mbjgpnx72n,2026-12-26T23:33:38Z,Bluesky API
+2026-12-27,Facebook,https://www.facebook.com/reel/1524746606244866/,1524746606244866,2026-12-27T12:02:15Z,Facebook API
+2026-12-27,Instagram,https://www.instagram.com/reel/Dhc4S3IBVGk/,18123471769799747,2026-12-27T12:02:02Z,Instagram API
+2026-12-27,YouTube,https://www.youtube.com/watch?v=ifegJ7WX9R8,ifegJ7WX9R8,2026-12-27T11:56:11Z,YouTube API
+2026-12-27,Zenn,https://zenn.dev/peacecall,,,our log only
+2026-12-27,getpeacecall.xblog.jp,https://getpeacecall.xblog.jp/,,,our log only
+2026-12-27,profile.ameba.jp,https://profile.ameba.jp/ameba/getpeacecall,,,our log only
 2026-12-26,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n5l4wkc2e62n,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n5l4wkc2e62n,2026-12-26T12:38:47Z,Bluesky API
 2026-12-26,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n5kige5nys2t,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n5kige5nys2t,2026-12-26T06:31:52Z,Bluesky API
 2026-12-26,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3n5jxsmzylw2c,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3n5jxsmzylw2c,2026-12-26T01:34:30Z,Bluesky API
@@ -561,7 +573,7 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-11-04,Bluesky,https://bsky.app/profile/getpeacecall.com/post/3mzgzjau54m2q,at://did:plc:cqwfqatgjagtgq4ndaajs574/app.bsky.feed.post/3mzgzjau54m2q,2026-11-03T23:46:17Z,Bluesky API
 2026-11-04,Facebook,https://www.facebook.com/reel/1650916686538338/,1650916686538338,2026-11-03T23:37:28Z,Facebook API
 2026-11-04,Facebook,https://www.facebook.com/reel/950691467828448/,950691467828448,2026-11-04T13:34:42Z,Facebook API
-2026-11-04,Instagram,https://www.instagram.com/reel/DfTE9p7DRc9/,18131416873832542,2026-11-03T23:37:18Z,Instagram API
+2026-11-04,Instagram,https://www.instagram.com/reel/DfTE9p7DRc9/,,,our log only
 2026-11-04,Instagram,https://www.instagram.com/reel/DfUkx03DySk/,18110480566917984,2026-11-04T13:34:34Z,Instagram API
 2026-11-04,YouTube,https://www.youtube.com/watch?v=j61pQjCTQJ0,j61pQjCTQJ0,2026-11-04T10:20:41Z,YouTube API
 2026-11-04,YouTube,https://www.youtube.com/watch?v=6MANj-ey83A,6MANj-ey83A,2026-11-04T04:30:25Z,YouTube API
@@ -827,7 +839,6 @@ date_jst,platform,url,platform_post_id,platform_time_utc,time_source
 2026-10-25,Dev.to,https://dev.to/getpeacecall/missed-call-text-back-for-pest-control-16-scripts-2026-c9c,4911331,2026-10-24T16:08:19Z,Dev.to API
 2026-10-25,Facebook,https://www.facebook.com/reel/1691457918977871/,1691457918977871,2026-10-25T11:46:53Z,Facebook API
 2026-10-25,Facebook,https://www.facebook.com/reel/1520095140167948/,1520095140167948,2026-10-25T06:43:55Z,Facebook API
-2026-10-25,Facebook,https://www.facebook.com/reel/1081612201378535/,1081612201378535,2026-10-25T01:45:13Z,Facebook API
 2026-10-25,Flickr,https://www.flickr.com/photos/205126656@N08/55609516894/,,,our log only
 2026-10-25,GitHub,https://github.com/getpeacecall/highlevel-agency-templates/commit/4970c26,,,our log only
 2026-10-25,HackMD,https://hackmd.io/@peacecall/ry2O6593fx,,,our log only

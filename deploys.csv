@@ -419,13 +419,21 @@ version_number,version_id,deployment_id,created_utc,created_jst,build_log_same_d
 776,6c9fc10e-f437-4625-aaeb-c736ff8079cf,,2026-12-24T00:53:39Z,2026-12-24 09:53,,b0064ef
 777,825a9b70-0adc-45bf-b080-0d209cd01a7e,,2026-12-24T01:32:51Z,2026-12-24 10:32,,b0064ef
 778,9475cc41-3d53-4fb8-818d-865b04a81520,,2026-12-24T01:34:54Z,2026-12-24 10:34,,b0064ef
-779,1e12f6dc-17f1-4f25-8b2e-6df0c9f2bbdf,0ca07896-1aed-42b1-b34c-e5dfc999b950,2026-12-24T01:39:57Z,2026-12-24 10:39,,b0064ef
-780,bc7ea256-fb68-41db-8140-0e1c9e907073,ae352e89-c8cb-461e-a2f8-5b7daca92802,2026-12-24T13:47:53Z,2026-12-24 22:47,,b0064ef
-781,88f4d811-2508-48ac-a031-53cc4915176c,0fd143fa-340d-48ec-ad97-739b96e1d487,2026-12-25T13:44:02Z,2026-12-25 22:44,Most of our scheduled AI jobs failed on December 25,57f4ae3
-782,6cff8b1a-fd68-4572-9f7d-6d3638645fae,9c77ddc1-c6ad-4ae7-81a3-b87194075a32,2026-12-25T14:38:20Z,2026-12-25 23:38,Most of our scheduled AI jobs failed on December 25,57f4ae3
-783,a93d51d6-9418-4ba4-a307-dc9555f307b0,9e2f5b24-ac04-4abd-b939-a7b3301c2c72,2026-12-26T00:52:22Z,2026-12-26 09:52,No video went out today because none of our finished Shorts passed the checks | Our nightly Bluesky log was missing for two nights (Days 66 and 67),8581f48 f588faa
-784,8ee11ba7-522b-4318-ae04-86a3f4184f39,99567a21-c988-420f-ae87-ed3a41eeeece,2026-12-26T01:41:18Z,2026-12-26 10:41,No video went out today because none of our finished Shorts passed the checks | Our nightly Bluesky log was missing for two nights (Days 66 and 67),8581f48 f588faa
-785,41ae0ac2-9082-4194-b764-6ddb3d623f14,acc7b82d-8932-498d-ad53-a14801345cfa,2026-12-26T11:40:34Z,2026-12-26 20:40,No video went out today because none of our finished Shorts passed the checks | Our nightly Bluesky log was missing for two nights (Days 66 and 67),8581f48 f588faa
-786,2f766347-8e3e-487f-aba1-feeca97d6424,f92c64ae-c3a0-4647-b353-6cbd70165c38,2026-12-26T11:47:55Z,2026-12-26 20:47,No video went out today because none of our finished Shorts passed the checks | Our nightly Bluesky log was missing for two nights (Days 66 and 67),8581f48 f588faa
-787,606cccab-e0c3-411b-86a7-cfbc7641d462,2ea96276-dc40-428c-b49b-9ce78bbee46d,2026-12-26T12:38:25Z,2026-12-26 21:38,No video went out today because none of our finished Shorts passed the checks | Our nightly Bluesky log was missing for two nights (Days 66 and 67),8581f48 f588faa
-788,ec40e182-147d-48dc-a9c9-fbe382cb3a28,88b41aed-6365-4ce2-9542-738eb83f690d,2026-12-26T12:39:22Z,2026-12-26 21:39,No video went out today because none of our finished Shorts passed the checks | Our nightly Bluesky log was missing for two nights (Days 66 and 67),8581f48 f588faa
+779,1e12f6dc-17f1-4f25-8b2e-6df0c9f2bbdf,,2026-12-24T01:39:57Z,2026-12-24 10:39,,b0064ef
+780,bc7ea256-fb68-41db-8140-0e1c9e907073,,2026-12-24T13:47:53Z,2026-12-24 22:47,,b0064ef
+781,88f4d811-2508-48ac-a031-53cc4915176c,,2026-12-25T13:44:02Z,2026-12-25 22:44,Most of our scheduled AI jobs failed on December 25,57f4ae3
+782,6cff8b1a-fd68-4572-9f7d-6d3638645fae,,2026-12-25T14:38:20Z,2026-12-25 23:38,Most of our scheduled AI jobs failed on December 25,57f4ae3
+783,a93d51d6-9418-4ba4-a307-dc9555f307b0,,2026-12-26T00:52:22Z,2026-12-26 09:52,No video went out today because none of our finished Shorts passed the checks | Our nightly Bluesky log was missing for two nights (Days 66 and 67),e0fb8eb 8581f48 f588faa
+784,8ee11ba7-522b-4318-ae04-86a3f4184f39,,2026-12-26T01:41:18Z,2026-12-26 10:41,No video went out today because none of our finished Shorts passed the checks | Our nightly Bluesky log was missing for two nights (Days 66 and 67),e0fb8eb 8581f48 f588faa
+785,41ae0ac2-9082-4194-b764-6ddb3d623f14,,2026-12-26T11:40:34Z,2026-12-26 20:40,No video went out today because none of our finished Shorts passed the checks | Our nightly Bluesky log was missing for two nights (Days 66 and 67),e0fb8eb 8581f48 f588faa
+786,2f766347-8e3e-487f-aba1-feeca97d6424,,2026-12-26T11:47:55Z,2026-12-26 20:47,No video went out today because none of our finished Shorts passed the checks | Our nightly Bluesky log was missing for two nights (Days 66 and 67),e0fb8eb 8581f48 f588faa
+787,606cccab-e0c3-411b-86a7-cfbc7641d462,2ea96276-dc40-428c-b49b-9ce78bbee46d,2026-12-26T12:38:25Z,2026-12-26 21:38,No video went out today because none of our finished Shorts passed the checks | Our nightly Bluesky log was missing for two nights (Days 66 and 67),e0fb8eb 8581f48 f588faa
+788,ec40e182-147d-48dc-a9c9-fbe382cb3a28,88b41aed-6365-4ce2-9542-738eb83f690d,2026-12-26T12:39:22Z,2026-12-26 21:39,No video went out today because none of our finished Shorts passed the checks | Our nightly Bluesky log was missing for two nights (Days 66 and 67),e0fb8eb 8581f48 f588faa
+789,29274bb7-8681-4a3f-a312-48e1817d8306,a0c5346f-1442-40a9-b6af-c8e79f678382,2026-12-26T13:49:07Z,2026-12-26 22:49,No video went out today because none of our finished Shorts passed the checks | Our nightly Bluesky log was missing for two nights (Days 66 and 67),e0fb8eb 8581f48 f588faa
+790,69a0ec27-23af-4980-b218-1724d6ab5ec5,1b803581-7193-4073-914a-5942e4fa620d,2026-12-27T01:05:10Z,2026-12-27 10:05,"A 3D Short passed every check, but went out 8 hours late",0e54e6d
+791,b71e20c8-be70-4eeb-b3af-c72952756420,b4d33231-449a-481a-8a2a-ac76da99a00b,2026-12-27T01:37:31Z,2026-12-27 10:37,"A 3D Short passed every check, but went out 8 hours late",0e54e6d
+792,6adcae2e-3e05-4995-89e2-3a4fd0dcca19,31c6032f-2ce7-411b-918d-196cfeb90154,2026-12-27T01:38:19Z,2026-12-27 10:38,"A 3D Short passed every check, but went out 8 hours late",0e54e6d
+793,3d7f266f-3ae3-4684-903f-a002c5409896,3be6ae14-281b-4a69-8cb9-fcd40d781309,2026-12-27T11:46:10Z,2026-12-27 20:46,"A 3D Short passed every check, but went out 8 hours late",0e54e6d
+794,505cd7ee-0cb6-4563-826c-790326716c46,26b15dd6-c965-4e50-a9d6-64e9711d3e5f,2026-12-27T12:00:22Z,2026-12-27 21:00,"A 3D Short passed every check, but went out 8 hours late",0e54e6d
+795,6cf1a0d5-1cbe-4070-9d65-a787025edc4a,38da0d2c-d87b-4a06-a51c-150016cdd2c1,2026-12-27T12:40:38Z,2026-12-27 21:40,"A 3D Short passed every check, but went out 8 hours late",0e54e6d
+796,de08088c-86af-4b54-951f-4f6a8ca348f2,13e89dae-d40d-4f8b-b943-c9b4ab4aacec,2026-12-27T12:41:33Z,2026-12-27 21:41,"A 3D Short passed every check, but went out 8 hours late",0e54e6d
