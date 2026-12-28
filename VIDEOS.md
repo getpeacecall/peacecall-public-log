@@ -372,3 +372,15 @@ Small vs Big short, 3D Mr. Peace (Kokoro am_fenrir voice). A December 2026 prepr
 - Bluesky: https://bsky.app/profile/getpeacecall.com/post/3n5dintwdik26
 - Site: https://getpeacecall.com/videos/#v-Cx9XJL1BHME
 - X: https://x.com/getpeacecall/status/2135729637942763982
+
+## 2026-12-27
+
+### 8B AI vs Gemini 3.1 Pro: Who Plans Routes? (Preprint) (3D)
+Small vs Big short, 3D Mr. Peace (Kokoro am_fenrir voice). A December 2026 preprint reports that MapVLM, an open 8B model (Qwen3-VL-8B) trained on map questions, scored 72.0% on Route Planning (493 test questions; the full route has to match), versus 55.8% for Gemini 3.1 Pro. The catch: MapVLM was trained on about 600,000 questions built with the same pipeline as the test, and the big models were tested zero-shot. Preprint, arXiv:2612.10468. Published to YouTube on 2026-12-27 about 20:55 JST, then to Rumble, Instagram, Facebook, Bluesky and X the same evening. Listed on the site videos page on 2026-12-28.
+- YouTube: https://youtube.com/shorts/ifegJ7WX9R8
+- Rumble: https://rumble.com/v7kmh7w-8b-ai-vs-gemini-3.1-pro-who-plans-routes-preprint.html
+- Instagram: https://www.instagram.com/reel/Dhc4S3IBVGk/
+- Facebook: https://www.facebook.com/reel/1524746606244866/
+- Bluesky: https://bsky.app/profile/getpeacecall.com/post/3n5nlgghtuc22
+- X: https://x.com/getpeacecall/status/2137158710418149558
+- Site: https://getpeacecall.com/videos/#v-ifegJ7WX9R8
