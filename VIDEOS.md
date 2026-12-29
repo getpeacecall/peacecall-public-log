@@ -384,3 +384,15 @@ Small vs Big short, 3D Mr. Peace (Kokoro am_fenrir voice). A December 2026 prepr
 - Bluesky: https://bsky.app/profile/getpeacecall.com/post/3n5nlgghtuc22
 - X: https://x.com/getpeacecall/status/2137158710418149558
 - Site: https://getpeacecall.com/videos/#v-ifegJ7WX9R8
+
+## 2026-12-29
+
+### Don't Be Cheesy: AI Answers a Pizza Review | Mr. Peace (3D)
+Stickman episode, 3D Mr. Peace (Kokoro am_fenrir voice; Pam is Kokoro af_bella). AI-generated / fictional demo. Pam's Pizza is a fictional pizzeria. A five-star review ("Best crust in town!") sits unanswered for two weeks. Mr. Peace offers a reply draft, and Pam asks him to thank them and "don't be cheesy." His draft removes the cheese ("Now it's just bread."), Pam catches it, and he fixes it. Pam decides the next step herself. You review every draft; nothing gets posted without your OK. Published to YouTube, Instagram, Facebook, Bluesky, X and Rumble on 2026-12-29, and listed on the site videos page the same morning. PeerTube was not uploaded (uploads disabled for our account).
+- YouTube: https://youtube.com/shorts/DJ6MOwcgQ08
+- Rumble: https://rumble.com/v7kqc42-dont-be-cheesy-ai-answers-a-pizza-review-mr.-peace.html
+- Instagram: https://www.instagram.com/reel/DhgymiRnmnB/
+- Facebook: https://www.facebook.com/reel/1897054424807471/
+- Bluesky: https://bsky.app/profile/getpeacecall.com/post/3n5rfnecavo2p
+- X: https://x.com/getpeacecall/status/2137710093085114660
+- Site: https://getpeacecall.com/videos/#v-DJ6MOwcgQ08
