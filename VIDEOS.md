@@ -396,3 +396,11 @@ Stickman episode, 3D Mr. Peace (Kokoro am_fenrir voice; Pam is Kokoro af_bella).
 - Bluesky: https://bsky.app/profile/getpeacecall.com/post/3n5rfnecavo2p
 - X: https://x.com/getpeacecall/status/2137710093085114660
 - Site: https://getpeacecall.com/videos/#v-DJ6MOwcgQ08
+
+## 2026-12-30
+
+### 4B AI vs GPT-6 Astra: Do Posts Match Listings? (3D)
+Small vs Big short, 3D Mr. Peace (Kokoro am_fenrir voice). A December 2026 preprint reports that, in thinking mode, the trained JoyAI-Retail-VL-4B scored 79.75% on product mismatch detection (whether a post differs from its linked listing in item identity, model, or price), versus 76.75% for GPT-6 Astra. The catch: the same company built the model and the benchmark, and trained the model on its own shopping data. Across all 59 tests, GPT-6 Astra had the higher average: 80.03 versus 78.66 for the 4B model. With thinking turned off, the 4B model scored 50.50% versus GPT-6 Astra's 76.50% on the same mismatch task. Preprint, arXiv:2612.16321v1. Published to YouTube on 2026-12-30 about 19:28 JST, then to Bluesky the same evening, and listed on the site videos page. Rumble and X were not yet posted at this update. Instagram and Facebook are held. PeerTube was not uploaded (uploads disabled for our account).
+- YouTube: https://youtube.com/shorts/cFgLW8ekH70
+- Bluesky: https://bsky.app/profile/getpeacecall.com/post/3n5uxqk5wkg2j
+- Site: https://getpeacecall.com/videos/#v-cFgLW8ekH70
