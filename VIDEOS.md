@@ -404,3 +404,28 @@ Small vs Big short, 3D Mr. Peace (Kokoro am_fenrir voice). A December 2026 prepr
 - YouTube: https://youtube.com/shorts/cFgLW8ekH70
 - Bluesky: https://bsky.app/profile/getpeacecall.com/post/3n5uxqk5wkg2j
 - Site: https://getpeacecall.com/videos/#v-cFgLW8ekH70
+
+## 2026-12-31
+
+### 4B AI vs GPT-6.2 Sol: Who Plays Better? (Preprint) (3D)
+Small vs Big short, 3D Mr. Peace (Kokoro am_fenrir voice). A December 2026 preprint reports that a trained 4B model, Qwen3-4B-Jev, scored 71.2 on average across nine games from the Orak benchmark, versus 68.9 for GPT-6.2 Sol. The catch: the 4B was trained on these games, using a bigger training set, and on two of the nine games GPT-6.2 Sol scored higher: 2048 (61.3 vs 19.7) and Slay the Spire (81.3 vs 52.6). Preprint, arXiv:2612.41022v1. Published to YouTube on 2026-12-31 at 13:26 JST, then to Rumble the same afternoon, and to Facebook and Instagram that evening. Listed on the site videos page. X and Bluesky were not yet posted at this update. PeerTube was not uploaded (uploads disabled for our account).
+- YouTube: https://youtube.com/shorts/lSIccGKGHZk
+- Rumble: https://rumble.com/shorts/v7kwc0q
+- Instagram: https://www.instagram.com/reel/DhnJCohBhFC/
+- Facebook: https://www.facebook.com/reel/1815387966861906/
+- Site: https://getpeacecall.com/videos/#v-lSIccGKGHZk
+
+### 1.7B AI vs Claude Fable — A Near Tie in a Wind Tunnel? (3D)
+Small vs Big short, 3D Mr. Peace (Kokoro am_fenrir voice). A December 2026 preprint reports that a trained 1.7B model (LFM3-1.7B) reached a median drag of 1.103 on a simulated wind-tunnel exam, versus 1.105 for Claude Fable. Lower drag is better. The catch: 30 of 64 tasks in the original training pool contained the exam's cargo, including 26 of the 54 tasks actually used for learning. When the model was retrained without those tasks, its median drag was 1.118, behind Claude Fable and close to GPT-6.2 Astra (1.117). Preprint, arXiv:2612.35076v2. Published to YouTube on 2026-12-31 at 19:21 JST, then to Facebook and Instagram that evening. Listed on the site videos page. Rumble, X and Bluesky were not yet posted at this update. PeerTube was not uploaded (uploads disabled for our account).
+- YouTube: https://youtube.com/shorts/vL4bIi1PbnE
+- Instagram: https://www.instagram.com/reel/DhnJyAFnhMQ/
+- Facebook: https://www.facebook.com/reel/2112688132753029/
+- Site: https://getpeacecall.com/videos/#v-vL4bIi1PbnE
+
+### 4B AI vs GPT-6 Astra: Do Posts Match Listings? (3D)
+Same 3D video as 2026-12-30. Later posts: Rumble on 2026-12-30, X on 2026-12-30 at 22:30 JST, and Facebook and Instagram on 2026-12-31 evening.
+- Rumble: https://rumble.com/v7ku5ac-4b-ai-vs-gpt-6-astra-do-posts-match-listings.html
+- X: https://x.com/getpeacecall/status/2138266357821001954
+- Instagram: https://www.instagram.com/reel/DhnKlnVlug5/
+- Facebook: https://www.facebook.com/reel/2847486688980641/
+- YouTube: https://youtube.com/shorts/cFgLW8ekH70
